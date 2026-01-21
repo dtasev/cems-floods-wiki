@@ -1,0 +1,839 @@
+    
+
+<!DOCTYPE html>
+<html lang="en-GB" >
+<head>
+                            <title>GloFAS v4 general hydrological model performance - Copernicus Emergency Management Service - CEMS - ECMWF Confluence Wiki</title>
+    
+        
+
+                        
+    
+                        
+    
+
+                
+    
+    <meta http-equiv="X-UA-Compatible" content="IE=EDGE,chrome=IE7">
+<meta charset="UTF-8">
+<meta id="confluence-context-path" name="confluence-context-path" content="">
+<meta id="confluence-base-url" name="confluence-base-url" content="https://confluence.ecmwf.int">
+
+    <meta id="atlassian-token" name="atlassian-token" content="0bcfc266367c454fa88d8c97b49ff8477ab75a5a">
+
+<meta id="confluence-cluster-node-id" name="confluence-cluster-node-id" value="546752f1">
+<meta id="confluence-cluster-node-name" name="confluence-cluster-node-name" value="confluence-1">
+
+<meta id="confluence-space-key" name="confluence-space-key" content="CEMS">
+<script type="text/javascript">
+        var contextPath = '';
+</script>
+
+    
+
+    <meta name="confluence-request-time" content="1768994130038">
+        
+    
+        
+            <meta name="ajs-use-keyboard-shortcuts" content="true">
+            <meta name="ajs-is-confluence-admin" content="false">
+            <meta name="ajs-connection-timeout" content="10000">
+            <meta name="ajs-k15t-cxp-pdf-native-export-available" content="false">
+            <script type="text/x-template" title="gliffy-webpanel-footer">
+        <div class="gliffy-webpanel-footer"><span></span></div>
+</script>
+
+
+            <style>.ia-fixed-sidebar, .ia-splitter-left {width: 285px;}.theme-default .ia-splitter #main {margin-left: 285px;}.ia-fixed-sidebar {visibility: hidden;}</style>
+            <meta name="ajs-discovered-plugin-features" content="$discoveredList">
+            <meta name="ajs-keyboardshortcut-hash" content="e04d7479382a33f846ca5f97f7044308">
+            <meta id="team-calendars-has-jira-link" content="true">
+            <meta name="ajs-team-calendars-display-time-format" content="displayTimeFormat12">
+            <meta id="team-calendars-display-week-number" content="false">
+            <meta id="team-calendars-user-timezone" content="Etc/UTC">
+            <script type="text/x-template" id="team-calendars-messages" title="team-calendars-messages"><fieldset class="i18n hidden"><input type="hidden" name="calendar3.month.long.july" value="July"><input type="hidden" name="calendar3.day.short.wednesday" value="Wed"><input type="hidden" name="calendar3.day.short.thursday" value="Thu"><input type="hidden" name="calendar3.month.short.march" value="Mar"><input type="hidden" name="calendar3.month.long.april" value="April"><input type="hidden" name="calendar3.month.long.october" value="October"><input type="hidden" name="calendar3.month.long.august" value="August"><input type="hidden" name="calendar3.month.short.july" value="Jul"><input type="hidden" name="calendar3.month.short.may" value="May"><input type="hidden" name="calendar3.month.short.november" value="Nov"><input type="hidden" name="calendar3.day.long.friday" value="Friday"><input type="hidden" name="calendar3.day.long.sunday" value="Sunday"><input type="hidden" name="calendar3.day.long.saturday" value="Saturday"><input type="hidden" name="calendar3.month.short.april" value="Apr"><input type="hidden" name="calendar3.day.long.wednesday" value="Wednesday"><input type="hidden" name="calendar3.month.long.december" value="December"><input type="hidden" name="calendar3.month.short.october" value="Oct"><input type="hidden" name="calendar3.day.long.monday" value="Monday"><input type="hidden" name="calendar3.month.short.june" value="Jun"><input type="hidden" name="calendar3.day.short.monday" value="Mon"><input type="hidden" name="calendar3.day.short.tuesday" value="Tue"><input type="hidden" name="calendar3.day.short.saturday" value="Sat"><input type="hidden" name="calendar3.month.long.march" value="March"><input type="hidden" name="calendar3.month.long.june" value="June"><input type="hidden" name="calendar3.month.short.february" value="Feb"><input type="hidden" name="calendar3.month.short.august" value="Aug"><input type="hidden" name="calendar3.month.short.december" value="Dec"><input type="hidden" name="calendar3.day.short.sunday" value="Sun"><input type="hidden" name="calendar3.month.long.february" value="February"><input type="hidden" name="calendar3.day.long.tuesday" value="Tuesday"><input type="hidden" name="calendar3.month.long.may" value="May"><input type="hidden" name="calendar3.month.long.september" value="September"><input type="hidden" name="calendar3.month.long.november" value="November"><input type="hidden" name="calendar3.month.short.january" value="Jan"><input type="hidden" name="calendar3.month.short.september" value="Sept"><input type="hidden" name="calendar3.day.long.thursday" value="Thursday"><input type="hidden" name="calendar3.month.long.january" value="January"><input type="hidden" name="calendar3.day.short.friday" value="Fri"></fieldset></script>
+            <meta name="ajs-emojis-allow-current-user-upload-emojis" content="true">
+<meta name="ajs-emojis-max-upload-file-size" content="1">
+
+            <meta name="ajs-k15t-cxp-word-native-export-available" content="false">
+            
+    
+    
+            <meta name="ajs-page-title" content="GloFAS v4 general hydrological model performance">
+            <meta name="ajs-latest-published-page-title" content="GloFAS v4 general hydrological model performance">
+            <meta name="ajs-space-name" content="Copernicus Emergency Management Service - CEMS">
+            <meta name="ajs-page-id" content="340778958">
+            <meta name="ajs-latest-page-id" content="340778958">
+            <meta name="ajs-content-type" content="page">
+            <meta name="ajs-parent-page-title" content="GloFAS v4.0">
+            <meta name="ajs-parent-page-id" content="388505179">
+            <meta name="ajs-space-key" content="CEMS">
+            <meta name="ajs-max-number-editors" content="12">
+            <meta name="ajs-macro-placeholder-timeout" content="5000">
+            <meta name="ajs-jira-metadata-count" content="-1">
+            <meta name="ajs-from-page-title" content="">
+            <meta name="ajs-can-remove-page" content="false">
+            <meta name="ajs-can-remove-page-hierarchy" content="false">
+            <meta name="ajs-browse-page-tree-mode" content="view">
+            <meta name="ajs-shared-drafts" content="true">
+            <meta name="ajs-context-path" content="">
+            <meta name="ajs-base-url" content="https://confluence.ecmwf.int">
+            <meta name="ajs-version-number" content="8.5.27">
+            <meta name="ajs-build-number" content="9012">
+            <meta name="ajs-remote-user" content="">
+            <meta name="ajs-remote-user-key" content="">
+            <meta name="ajs-remote-user-has-licensed-access" content="false">
+            <meta name="ajs-remote-user-has-browse-users-permission" content="false">
+            <meta name="ajs-current-user-fullname" content="">
+            <meta name="ajs-current-user-avatar-uri-reference" content="/images/icons/profilepics/anonymous.svg">
+            <meta name="ajs-static-resource-url-prefix" content="">
+            <meta name="ajs-global-settings-attachment-max-size" content="240857593">
+            <meta name="ajs-global-settings-quick-search-enabled" content="true">
+            <meta name="ajs-user-locale" content="en_GB">
+            <meta name="ajs-user-timezone-offset" content="0">
+            <meta name="ajs-enabled-dark-features" content="com.atlassian.profiling.ita.metrics.deny,confluence.in.product.diagnostics.deny,site-wide.shared-drafts,site-wide.synchrony,clc.quick.create,confluence.view.edit.transition,cql.search.screen,confluence-inline-comments-resolved,http.session.registrar,nps.survey.inline.dialog,confluence.efi.onboarding.new.templates,atlassian.cdn.static.assets,pdf-preview,previews.sharing,previews.versions,file-annotations,confluence.efi.onboarding.rich.space.content,collaborative-audit-log,confluence.reindex.improvements,previews.conversion-service,editor.ajax.save,crowd.sync.nested.groups.group.membership.changes.batching.enabled,read.only.mode,graphql,previews.trigger-all-file-types,atlassian.authentication.sso.fallback.to.cached.user.when.operation.failed,attachment.extracted.text.extractor,lucene.caching.filter,confluence.table.resizable,notification.batch,previews.sharing.pushstate,confluence-inline-comments-rich-editor,tc.tacca.dacca,topicEventPublisher,confluence.reindex.audit,site-wide.synchrony.opt-in,atlassian.webresource.twophase.js.i18n.disabled,confluence.denormalisedpermissions,file-annotations.likes,gatekeeper-ui-v2,v2.content.name.searcher,confluence.search.improvements.ranking,crowd.event.transformer.directory.manager.cache,mobile.supported.version,confluence.reindex.spaces,confluence.fast-xml-backup-restore,pulp,crowd.sync.delete.user.memberships.batching.enabled,confluence-inline-comments,confluence-inline-comments-dangling-comment,quick-reload-inline-comments-flags,confluence.retention.rules">
+            <meta name="ajs-atl-token" content="0bcfc266367c454fa88d8c97b49ff8477ab75a5a">
+            <meta name="ajs-confluence-flavour" content="VANILLA">
+            <meta name="ajs-user-date-pattern" content="dd MMM yyyy">
+            <meta name="ajs-access-mode" content="READ_WRITE">
+            <meta name="ajs-render-mode" content="READ_WRITE">
+            <meta name="ajs-same-site-cookie-default-policy" content="Lax">
+            <meta name="ajs-date.format" content="MMM dd, yyyy">
+    
+    <link rel="shortcut icon" href="/s/-669eyn/9012/5nz6x6/124/_/favicon.ico">
+    <link rel="icon" type="image/x-icon" href="/s/-669eyn/9012/5nz6x6/124/_/favicon.ico">
+
+<link rel="search" type="application/opensearchdescription+xml" href="/opensearch/osd.action" title="ECMWF Confluence Wiki"/>
+    
+                    
+            <meta name="ajs-create-issue-metadata-show-discovery" content="false">
+            
+
+    <script>
+window.WRM=window.WRM||{};window.WRM._unparsedData=window.WRM._unparsedData||{};window.WRM._unparsedErrors=window.WRM._unparsedErrors||{};
+WRM._unparsedData["com.atlassian.confluence.plugins.confluence-license-banner:confluence-license-banner-resources.license-details"]="{\u0022daysBeforeLicenseExpiry\u0022:0,\u0022daysBeforeMaintenanceExpiry\u0022:0,\u0022showLicenseExpiryBanner\u0022:false,\u0022showMaintenanceExpiryBanner\u0022:false,\u0022renewUrl\u0022:null,\u0022salesUrl\u0022:null}";
+WRM._unparsedData["com.onresolve.confluence.groovy.groovyrunner:pluginInfoSettingsWebResources.settings-data-provider"]="{\u0022helpBaseUrl\u0022:\u0022https://docs.adaptavist.com/sr4c/8.21.0/\u0022,\u0022pluginVersion\u0022:\u00228.21.0\u0022,\u0022buildNumber\u0022:19288,\u0022appKey\u0022:\u0022com.onresolve.confluence.groovy.groovyrunner\u0022,\u0022animationsEnabled\u0022:true,\u0022staticResourcePrefix\u0022:\u0022/s/-669eyn/9012/5nz6x6/_\u0022,\u0022editorSettings\u0022:{\u0022miniMapEnabled\u0022:true,\u0022hapiLinterEnabled\u0022:true}}";
+WRM._unparsedData["com.atlassian.applinks.applinks-plugin:applinks-common-exported.applinks-types"]="{\u0022crowd\u0022:\u0022Crowd\u0022,\u0022confluence\u0022:\u0022Confluence\u0022,\u0022fecru\u0022:\u0022FishEye / Crucible\u0022,\u0022stash\u0022:\u0022Stash\u0022,\u0022jiraMobile\u0022:\u0022Jira DC Mobile Application\u0022,\u0022jira\u0022:\u0022Jira\u0022,\u0022refapp\u0022:\u0022Reference Application\u0022,\u0022bamboo\u0022:\u0022Bamboo\u0022,\u0022confluenceMobile\u0022:\u0022Confluence DC Mobile Application\u0022,\u0022generic\u0022:\u0022Generic Application\u0022}";
+WRM._unparsedData["com.atlassian.confluence.plugins.confluence-feature-discovery-plugin:confluence-feature-discovery-plugin-resources.test-mode"]="false";
+WRM._unparsedData["com.onresolve.confluence.groovy.groovyrunner:enhancedSearchWebResources.enhanced-search-settings-data-provider"]="{\u0022enhancedSearchBinocularEnabled\u0022:true,\u0022enhancedSearchSectionMessagesEnabled\u0022:true}";
+WRM._unparsedData["com.atlassian.applinks.applinks-plugin:applinks-common-exported.entity-types"]="{\u0022singular\u0022:{\u0022refapp.charlie\u0022:\u0022Charlie\u0022,\u0022fecru.project\u0022:\u0022Crucible Project\u0022,\u0022fecru.repository\u0022:\u0022FishEye Repository\u0022,\u0022stash.project\u0022:\u0022Stash Project\u0022,\u0022generic.entity\u0022:\u0022Generic Project\u0022,\u0022confluence.space\u0022:\u0022Confluence Space\u0022,\u0022bamboo.project\u0022:\u0022Bamboo Project\u0022,\u0022jira.project\u0022:\u0022Jira Project\u0022},\u0022plural\u0022:{\u0022refapp.charlie\u0022:\u0022Charlies\u0022,\u0022fecru.project\u0022:\u0022Crucible Projects\u0022,\u0022fecru.repository\u0022:\u0022FishEye Repositories\u0022,\u0022stash.project\u0022:\u0022Stash Projects\u0022,\u0022generic.entity\u0022:\u0022Generic Projects\u0022,\u0022confluence.space\u0022:\u0022Confluence Spaces\u0022,\u0022bamboo.project\u0022:\u0022Bamboo Projects\u0022,\u0022jira.project\u0022:\u0022Jira Projects\u0022}}";
+WRM._unparsedData["com.onresolve.confluence.groovy.groovyrunner:web-item-response-renderer.web-item-actions-data-provider"]="[]";
+WRM._unparsedData["com.atlassian.analytics.analytics-client:programmatic-analytics-init.programmatic-analytics-data-provider"]="false";
+WRM._unparsedData["com.atlassian.plugins.atlassian-plugins-webresource-plugin:context-path.context-path"]="\u0022\u0022";
+WRM._unparsedData["com.atlassian.analytics.analytics-client:policy-update-init.policy-update-data-provider"]="false";
+WRM._unparsedData["com.atlassian.applinks.applinks-plugin:applinks-common-exported.authentication-types"]="{\u0022com.atlassian.applinks.api.auth.types.BasicAuthenticationProvider\u0022:\u0022Basic Access\u0022,\u0022com.atlassian.applinks.api.auth.types.TrustedAppsAuthenticationProvider\u0022:\u0022Trusted Applications\u0022,\u0022com.atlassian.applinks.api.auth.types.CorsAuthenticationProvider\u0022:\u0022CORS\u0022,\u0022com.atlassian.applinks.api.auth.types.OAuthAuthenticationProvider\u0022:\u0022OAuth\u0022,\u0022com.atlassian.applinks.api.auth.types.TwoLeggedOAuthAuthenticationProvider\u0022:\u0022OAuth\u0022,\u0022com.atlassian.applinks.api.auth.types.TwoLeggedOAuthWithImpersonationAuthenticationProvider\u0022:\u0022OAuth\u0022}";
+WRM._unparsedData["com.atlassian.confluence.plugins.confluence-search-ui-plugin:confluence-search-ui-plugin-resources.i18n-data"]="{\u0022search.ui.recent.link.text\u0022:\u0022View more recently visited\u0022,\u0022search.ui.search.results.empty\u0022:\u0022We couldn\u0027\u0027t find anything matching \u005C\u0022{0}\u005C\u0022.\u0022,\u0022search.ui.filter.clear.selected\u0022:\u0022Clear selected items\u0022,\u0022search.ui.content.name.search.items.panel.load.all.top.items.button.text\u0022:\u0022Show more app results...\u0022,\u0022search.ui.filter.contributor.button.text\u0022:\u0022Contributor\u0022,\u0022search.ui.filter.space.current.label\u0022:\u0022CURRENT\u0022,\u0022search.ui.clear.input.button.text\u0022:\u0022Clear text\u0022,\u0022search.ui.search.results.clear.button\u0022:\u0022clear your filters.\u0022,\u0022help.search.ui.link.title\u0022:\u0022Search tips\u0022,\u0022search.ui.container.close.text\u0022:\u0022Close\u0022,\u0022search.ui.filter.date.month.text\u0022:\u0022The past month\u0022,\u0022search.ui.infinite.scroll.button.text\u0022:\u0022More results\u0022,\u0022search.ui.filter.date.button.text\u0022:\u0022Date\u0022,\u0022search.ui.filter.date.week.text\u0022:\u0022The past week\u0022,\u0022search.ui.result.subtitle.calendar\u0022:\u0022Team calendar\u0022,\u0022search.ui.filter.date.heading\u0022:\u0022Last modified within\u0022,\u0022search.ui.filter.space.input.label\u0022:\u0022Find spaces...\u0022,\u0022search.ui.generic.error\u0022:\u0022Something went wrong. Refresh the page, or contact your admin if this keeps happening.\u0022,\u0022search.ui.recent.spaces\u0022:\u0022Recent Spaces\u0022,\u0022search.ui.result.subtitle.space\u0022:\u0022Space\u0022,\u0022search.ui.filter.space.category.input.label\u0022:\u0022Find space categories...\u0022,\u0022search.ui.filter.space.archive.label\u0022:\u0022Search archived spaces\u0022,\u0022search.ui.filter.label\u0022:\u0022filter\u0022,\u0022search.ui.filter.date.all.text\u0022:\u0022Any time\u0022,\u0022search.ui.filter.date.hour.text\u0022:\u0022The past day\u0022,\u0022search.ui.filters.heading\u0022:\u0022Filter by\u0022,\u0022search.ui.filter.label.input.label\u0022:\u0022Find labels...\u0022,\u0022search.ui.recent.items.anonymous\u0022:\u0022Start exploring. Your search results will appear here.\u0022,\u0022search.ui.input.label\u0022:\u0022Search\u0022,\u0022search.ui.input.aria.label\u0022:\u0022Search, when you type, your results will be displayed below.\u0022,\u0022search.ui.search.result\u0022:\u0022{0,choice,1#{0} search result|1\u003c{0} search results}\u0022,\u0022search.ui.filter.label.button.text\u0022:\u0022Label\u0022,\u0022search.ui.container.clear.ariaLabel\u0022:\u0022Clear\u0022,\u0022search.ui.input.alert\u0022:\u0022Hit enter to search\u0022,\u0022search.ui.filter.no.result.text\u0022:\u0022We can\u0027\u0027t find anything matching your search\u0022,\u0022search.ui.result.subtitle.user\u0022:\u0022User profile\u0022,\u0022search.ui.filter.contributor.input.label\u0022:\u0022Find people...\u0022,\u0022search.ui.filter.content.type.button.text\u0022:\u0022Type\u0022,\u0022search.ui.filter.date.year.text\u0022:\u0022The past year\u0022,\u0022search.ui.advanced.search.link.text\u0022:\u0022Advanced search\u0022,\u0022search.ui.filter.space.button.text\u0022:\u0022Space\u0022,\u0022search.ui.search.results.clear.line2\u0022:\u0022Try a different search term or\u0022,\u0022search.ui.filter.space.category.button.text\u0022:\u0022Space category\u0022,\u0022search.ui.search.results.clear.line1\u0022:\u0022We couldn\u0027\u0027t find anything matching your search.\u0022,\u0022search.ui.content.name.search.items.panel.load.all.top.items.admin.button.text\u0022:\u0022Show more settings and app results...\u0022,\u0022search.ui.recent.pages\u0022:\u0022Recently visited\u0022,\u0022search.ui.search.result.anonymous\u0022:\u0022{0,choice,1#{0} search result|1\u003c{0} search results}. Have an account? {1}Log in{2} to expand your search.\u0022,\u0022search.ui.recent.items.empty\u0022:\u0022Start exploring. Pages and spaces you\u0027\u0027ve visited recently will appear here.\u0022,\u0022search.ui.filter.space.init.heading\u0022:\u0022recent spaces\u0022}";
+WRM._unparsedData["com.atlassian.confluence.plugins.synchrony-interop:synchrony-status-banner-loader.synchrony-status"]="false";
+WRM._unparsedData["com.atlassian.applinks.applinks-plugin:applinks-common-exported.applinks-help-paths"]="{\u0022entries\u0022:{\u0022applinks.docs.root\u0022:\u0022https://confluence.atlassian.com/display/APPLINKS-091/\u0022,\u0022applinks.docs.diagnostics.troubleshoot.sslunmatched\u0022:\u0022SSL+and+application+link+troubleshooting+guide\u0022,\u0022applinks.docs.diagnostics.troubleshoot.oauthsignatureinvalid\u0022:\u0022OAuth+troubleshooting+guide\u0022,\u0022applinks.docs.diagnostics.troubleshoot.oauthtimestamprefused\u0022:\u0022OAuth+troubleshooting+guide\u0022,\u0022applinks.docs.delete.entity.link\u0022:\u0022Create+links+between+projects\u0022,\u0022applinks.docs.adding.application.link\u0022:\u0022Link+Atlassian+applications+to+work+together\u0022,\u0022applinks.docs.administration.guide\u0022:\u0022Application+Links+Documentation\u0022,\u0022applinks.docs.oauth.security\u0022:\u0022OAuth+security+for+application+links\u0022,\u0022applinks.docs.troubleshoot.application.links\u0022:\u0022Troubleshoot+application+links\u0022,\u0022applinks.docs.diagnostics.troubleshoot.unknownerror\u0022:\u0022Network+and+connectivity+troubleshooting+guide\u0022,\u0022applinks.docs.configuring.auth.trusted.apps\u0022:\u0022Configuring+Trusted+Applications+authentication+for+an+application+link\u0022,\u0022applinks.docs.diagnostics.troubleshoot.authlevelunsupported\u0022:\u0022OAuth+troubleshooting+guide\u0022,\u0022applinks.docs.diagnostics.troubleshoot.ssluntrusted\u0022:\u0022SSL+and+application+link+troubleshooting+guide\u0022,\u0022applinks.docs.diagnostics.troubleshoot.unknownhost\u0022:\u0022Network+and+connectivity+troubleshooting+guide\u0022,\u0022applinks.docs.delete.application.link\u0022:\u0022Link+Atlassian+applications+to+work+together\u0022,\u0022applinks.docs.adding.project.link\u0022:\u0022Configuring+Project+links+across+Applications\u0022,\u0022applinks.docs.link.applications\u0022:\u0022Link+Atlassian+applications+to+work+together\u0022,\u0022applinks.docs.diagnostics.troubleshoot.oauthproblem\u0022:\u0022OAuth+troubleshooting+guide\u0022,\u0022applinks.docs.diagnostics.troubleshoot.migration\u0022:\u0022Update+application+links+to+use+OAuth\u0022,\u0022applinks.docs.relocate.application.link\u0022:\u0022Link+Atlassian+applications+to+work+together\u0022,\u0022applinks.docs.administering.entity.links\u0022:\u0022Create+links+between+projects\u0022,\u0022applinks.docs.upgrade.application.link\u0022:\u0022OAuth+security+for+application+links\u0022,\u0022applinks.docs.diagnostics.troubleshoot.connectionrefused\u0022:\u0022Network+and+connectivity+troubleshooting+guide\u0022,\u0022applinks.docs.configuring.auth.oauth\u0022:\u0022OAuth+security+for+application+links\u0022,\u0022applinks.docs.insufficient.remote.permission\u0022:\u0022OAuth+security+for+application+links\u0022,\u0022applinks.docs.configuring.application.link.auth\u0022:\u0022OAuth+security+for+application+links\u0022,\u0022applinks.docs.diagnostics\u0022:\u0022Application+links+diagnostics\u0022,\u0022applinks.docs.configured.authentication.types\u0022:\u0022OAuth+security+for+application+links\u0022,\u0022applinks.docs.adding.entity.link\u0022:\u0022Create+links+between+projects\u0022,\u0022applinks.docs.diagnostics.troubleshoot.unexpectedresponse\u0022:\u0022Network+and+connectivity+troubleshooting+guide\u0022,\u0022applinks.docs.configuring.auth.basic\u0022:\u0022Configuring+Basic+HTTP+Authentication+for+an+Application+Link\u0022,\u0022applinks.docs.diagnostics.troubleshoot.authlevelmismatch\u0022:\u0022OAuth+troubleshooting+guide\u0022}}";
+if(window.WRM._dataArrived)window.WRM._dataArrived();</script>
+<link rel="stylesheet" href="/s/9209a9a3e59ab59605bc9ac817086224-CDN/-669eyn/9012/5nz6x6/a457db8c1e38eaf16523a263cbba0733/_/download/contextbatch/css/_super,-com.atlassian.plugins.atlassian-plugins-webresource-rest:data-collector-perf-observer/batch.css" data-wrm-key="_super,-com.atlassian.plugins.atlassian-plugins-webresource-rest:data-collector-perf-observer" data-wrm-batch-type="context" media="all">
+<link rel="stylesheet" href="/s/4467e4fcbca67a7b657822babb0a03da-CDN/-669eyn/9012/5nz6x6/2a6743a9941d117dc3194635cfdd3964/_/download/contextbatch/css/atl.confluence.plugins.pagetree-desktop,main,viewcontent,atl.general,page,atl.comments,-_super/batch.css?cefp_collab_enabled=true&amp;cefp_ed_perm=false&amp;cefp_is_admin=false&amp;highlightactions=true&amp;hostenabled=true" data-wrm-key="atl.confluence.plugins.pagetree-desktop,main,viewcontent,atl.general,page,atl.comments,-_super" data-wrm-batch-type="context" media="all">
+<link rel="stylesheet" href="/s/4467e4fcbca67a7b657822babb0a03da-CDN/-669eyn/9012/5nz6x6/2a6743a9941d117dc3194635cfdd3964/_/download/contextbatch/css/atl.confluence.plugins.pagetree-desktop,main,viewcontent,atl.general,page,atl.comments,-_super/batch.css?cefp_collab_enabled=true&amp;cefp_ed_perm=false&amp;cefp_is_admin=false&amp;highlightactions=true&amp;hostenabled=true&amp;media=print" media="print" data-wrm-key="atl.confluence.plugins.pagetree-desktop,main,viewcontent,atl.general,page,atl.comments,-_super" data-wrm-batch-type="context">
+<link rel="stylesheet" href="/s/-669eyn/9012/5nz6x6/3/_/styles/colors.css?spaceKey=CEMS" media="all">
+<script data-wrm-key="com.atlassian.plugins.atlassian-plugins-webresource-rest:data-collector-perf-observer" data-wrm-batch-type="resource" data-initially-rendered>
+!function(){"use strict";if("PerformanceObserver"in window){const e=[];window.__observedResources=e;const r=e=>"script"===e?"script":"css";new PerformanceObserver((n=>{n.getEntries().filter((({initiatorType:e,name:r})=>{const n="script"===e||((e,r)=>"link"===e&&"css"===new URL(r).pathname.split(".").pop())(e,r),i=new URL(location.href).origin===new URL(r).origin;return n&&i})).forEach((({name:n,transferSize:i,encodedBodySize:s,initiatorType:o})=>{e.push([i,s,n,r(o)])}))})).observe({type:"resource"})}}();
+
+</script>
+<script src="/s/3c97c2ee298ff2ecb825cb18c387d526-CDN/-669eyn/9012/5nz6x6/a457db8c1e38eaf16523a263cbba0733/_/download/contextbatch/js/_super,-com.atlassian.plugins.atlassian-plugins-webresource-rest:data-collector-perf-observer/batch.js?locale=en-GB" data-wrm-key="_super,-com.atlassian.plugins.atlassian-plugins-webresource-rest:data-collector-perf-observer" data-wrm-batch-type="context" data-initially-rendered></script>
+<script src="/s/35582587e4a8a5d24e66448bd8a8129a-CDN/-669eyn/9012/5nz6x6/2a6743a9941d117dc3194635cfdd3964/_/download/contextbatch/js/atl.confluence.plugins.pagetree-desktop,main,viewcontent,atl.general,page,atl.comments,-_super/batch.js?cefp_collab_enabled=true&amp;cefp_ed_perm=false&amp;cefp_is_admin=false&amp;highlightactions=true&amp;hostenabled=true&amp;locale=en-GB" data-wrm-key="atl.confluence.plugins.pagetree-desktop,main,viewcontent,atl.general,page,atl.comments,-_super" data-wrm-batch-type="context" data-initially-rendered></script>
+<script type="module">WRM.requireLazily(["wr!com.atlassian.plugins.atlassian-plugins-webresource-rest:data-collector-async"])</script>
+    
+
+        
+    
+
+        
+        <meta name="ajs-site-title" content="ECMWF Confluence Wiki" />
+            
+    <!-- Google Tag Manager -->
+<noscript>
+<iframe src="//www.googletagmanager.com/ns.html?id=GTM-P5T597" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-P5T597');</script>
+<!-- End Google Tag Manager -->
+
+    
+                <link rel="canonical" href="https://confluence.ecmwf.int/display/CEMS/GloFAS+v4+general+hydrological+model+performance">
+        <link rel="shortlink" href="https://confluence.ecmwf.int/x/zt9PF">
+    <meta name="wikilink" content="[CEMS:GloFAS v4 general hydrological model performance]">
+    <meta name="page-version" content="43">
+    <meta name="ajs-page-version" content="43">
+
+</head>
+
+    
+<body      id="com-atlassian-confluence" class="theme-default  aui-layout aui-theme-default">
+
+        
+            <div id='stp-licenseStatus-banner'></div>
+    <div id="page">
+<div id="full-height-container">
+    <div id="header-precursor">
+        <div class="cell">
+            
+                            </div>
+    </div>
+        
+
+
+
+
+
+<header id="header" role="banner">
+            <a class="aui-skip-link" href="https://confluence.ecmwf.int/login.action?os_destination=%2Fdisplay%2FCEMS%2FGloFAS%252Bv4%252Bgeneral%252Bhydrological%252Bmodel%252Bperformance" tabindex="1">Log in</a>
+        <nav class="aui-header aui-dropdown2-trigger-group" aria-label="Site"><div class="aui-header-inner"><div class="aui-header-before"><button class=" aui-dropdown2-trigger app-switcher-trigger aui-dropdown2-trigger-arrowless" aria-controls="app-switcher" aria-haspopup="true" role="button" data-aui-trigger href="#app-switcher"><span class="aui-icon aui-icon-small aui-iconfont-appswitcher">Linked Applications</span></button><div id="app-switcher" class="aui-dropdown2 aui-style-default" role="menu" hidden data-is-user-admin="false" data-is-switcher="true"><div class="app-switcher-loading">Loading&hellip;</div></div></div><div class="aui-header-primary"><span id="logo" class="aui-header-logo aui-header-logo-custom"><a href="/" aria-label="Go to home page"><img src="/download/attachments/425986/atl.site.logo?version=7&amp;modificationDate=1663254847993&amp;api=v2" alt="ECMWF Confluence Wiki" /></a></span><ul class="aui-nav">
+                            <li>
+            
+    
+        
+<a  id="space-directory-link" href="/spacedirectory/view.action"  class=" aui-nav-imagelink"   title="Spaces">
+            <span>Spaces</span>
+    </a>
+        </li>
+                                <li class="aui-buttons">
+            </li>
+</ul>
+</div><div class="aui-header-secondary"><ul class="aui-nav">
+                        <li>
+        <div id="search-ui" class="aui-quicksearch dont-default-focus header-quicksearch"><button id="quick-search-query-button" aria-label="Search" aria-haspopup= "dialog" aria-controls="search_drawer" ></button><input id="quick-search-query" title="Search" aria-label="Search" placeholder="Search" type="text" aria-haspopup= "dialog" aria-controls="search_drawer" /><div id="quick-search-alert" role="alert">Hit enter to search</div><aui-spinner size="small"></aui-spinner></div>
+    </li>
+        <li>
+            
+        <a id="help-menu-link" role="button" class="aui-nav-link aui-dropdown2-trigger aui-dropdown2-trigger-arrowless" href="#" aria-haspopup="true" aria-owns="help-menu-link-content" title="Help">
+        <span class="aui-icon aui-icon-small aui-iconfont-question-filled">Help</span>
+    </a>
+    <nav id="help-menu-link-content" class="aui-dropdown2 aui-style-default" >
+                    <div class="aui-dropdown2-section">
+                                    <strong></strong>
+                                <ul role="menu"
+                     role="menu"                    aria-label="Help"                    id="help-menu-link-pages"                    class="aui-list-truncate section-pages first">
+                                            <li role="presentation">
+        
+            
+<a role="menuitem"  id="confluence-help-link" href="https://docs.atlassian.com/confluence/docs-85/" class="    "      title="Visit the Confluence documentation home"  target="_blank"
+>
+        Online Help
+</a>
+</li>
+                                            <li role="presentation">
+    
+                
+<a role="menuitem"  id="keyboard-shortcuts-link" href="#" class="    "      title="View available keyboard shortcuts" >
+        Keyboard Shortcuts
+</a>
+</li>
+                                            <li role="presentation">
+    
+            
+<a role="menuitem"  id="feed-builder-link" href="/dashboard/configurerssfeed.action" class="    "      title="Create your custom RSS feed." >
+        Feed Builder
+</a>
+</li>
+                                            <li role="presentation">
+    
+            
+<a role="menuitem"  id="whats-new-menu-link" href="https://confluence.atlassian.com/display/DOC/Confluence+8.5+Release+Notes" class="    "      title="" >
+        What’s new
+</a>
+</li>
+                                            <li role="presentation">
+    
+                
+<a role="menuitem"  id="gadget-directory-link" href="#" class="   user-item administration-link "      title="Browse gadgets provided by Confluence" >
+        Available Gadgets
+</a>
+</li>
+                                            <li role="presentation">
+    
+            
+<a role="menuitem"  id="confluence-about-link" href="/aboutconfluencepage.action" class="    "      title="Get more information about Confluence" >
+        About Confluence
+</a>
+</li>
+                                    </ul>
+            </div>
+            </nav>
+    
+    </li>
+        <li>
+                
+    
+    </li>
+        <li>
+            
+    </li>
+        <li>
+                                            <li>
+        
+            
+<a role="menuitem"  id="login-link" href="/login.action?os_destination=%2Fdisplay%2FCEMS%2FGloFAS%252Bv4%252Bgeneral%252Bhydrological%252Bmodel%252Bperformance" class="   user-item login-link "      title="" >
+        Log in
+</a>
+</li>
+                        
+    </li>
+    </ul>
+</div></div><!-- .aui-header-inner--><aui-header-end></aui-header-end></nav><!-- .aui-header -->
+    <br class="clear">
+</header>
+    
+
+    
+    	<div class="ia-splitter">
+    		<div class="ia-splitter-left">
+    			<div class="ia-fixed-sidebar" role="complementary" aria-label=sidebar>
+                                            
+                            <div class="acs-side-bar ia-scrollable-section"><div class="acs-side-bar-space-info tipsy-enabled" data-configure-tooltip="Edit space details"><div class="avatar"><div class="space-logo" data-key="CEMS" data-name="Copernicus Emergency Management Service - CEMS" data-entity-type="confluence.space"><div class="avatar-img-container"><div class="avatar-img-wrapper"><a href="/display/CEMS/Copernicus+Emergency+Management+Service+-+CEMS+Home" title="Copernicus Emergency Management Service - CEMS"><img class="avatar-img" src="/download/attachments/235634505/CEMS?version=1&amp;modificationDate=1669723080550&amp;api=v2" alt="Copernicus Emergency Management Service - CEMS"></a></div></div></div></div><div class="space-information-container"><div class="name"><a href="/display/CEMS/Copernicus+Emergency+Management+Service+-+CEMS+Home" title="Copernicus Emergency Management Service - CEMS">Copernicus Emergency Management Service - CEMS</a></div><div class="flyout-handle icon aui-icon aui-icon-small aui-iconfont-edit"></div></div></div><div class="acs-side-bar-content"><div class="acs-nav-wrapper"><div class="acs-nav" data-has-create-permission="false" data-quick-links-state="null" data-page-tree-state="show" data-nav-type="page-tree"><div class="acs-nav-sections"><div class="main-links-section "><ul class="acs-nav-list"><li class="acs-nav-item wiki current-item" aria-current="true" data-collector-key="spacebar-pages"><a class="acs-nav-item-link tipsy-enabled" href="/collector/pages.action?key=CEMS" data-collapsed-tooltip="Pages"><span class="icon"></span><span class="acs-nav-item-label">Pages</span></a></li></ul></div><div class="quick-links-wrapper"></div></div></div></div><div class="ia-secondary-container tipsy-enabled" data-tree-type="page-tree"><div class="ia-secondary-header"><h2 class="ia-secondary-header-title page-tree"><span class="icon"></span><span class="label">Page tree</span></h2></div><div class="ia-secondary-content"><div class="plugin_pagetree conf-macro output-inline" data-hasbody="false" data-macro-name="pagetree">
+
+        
+        
+    <ul role="list" class="plugin_pagetree_children_list plugin_pagetree_children_list_noleftspace">
+        <div class="plugin_pagetree_children">
+        </div>
+    </ul>
+
+    <fieldset class="hidden">
+        <input type="hidden" name="treeId" value=""/>
+        <input type="hidden" name="treeRequestId" value="/plugins/pagetree/naturalchildren.action?decorator=none&amp;excerpt=false&amp;sort=position&amp;reverse=false&amp;disableLinks=false&amp;expandCurrent=true&amp;placement=sidebar"/>
+        <input type="hidden" name="treePageId" value="340778958"/>
+
+        <input type="hidden" name="noRoot" value="false"/>
+        <input type="hidden" name="rootPageId" value="235634506"/>
+
+        <input type="hidden" name="rootPage" value=""/>
+        <input type="hidden" name="startDepth" value="0"/>
+        <input type="hidden" name="spaceKey" value="CEMS"/>
+
+        <input type="hidden" name="i18n-pagetree.loading" value="Loading..."/>
+        <input type="hidden" name="i18n-pagetree.error.permission" value="Unable to load page tree. It seems that you do not have permission to view the root page."/>
+        <input type="hidden" name="i18n-pagetree.eeror.general" value="There was a problem retrieving the page tree. Please check the server log file for more information."/>
+        <input type="hidden" name="loginUrl" value="/login.action?os_destination=%2Fpages%2Fviewpage.action%3FspaceKey%3DCEMS%26title%3DGloFAS%2Bv4%2Bgeneral%2Bhydrological%2Bmodel%2Bperformance&amp;permissionViolation=true"/>
+        <input type="hidden" name="mobile" value="false"/>
+        <input type="hidden" name="placement" value="sidebar"/>
+
+                <fieldset class="hidden">
+                                                <input type="hidden" name="ancestorId" value="388505179"/>
+                                    <input type="hidden" name="ancestorId" value="265028624"/>
+                                    <input type="hidden" name="ancestorId" value="265028622"/>
+                                    <input type="hidden" name="ancestorId" value="265028594"/>
+                                    <input type="hidden" name="ancestorId" value="239344446"/>
+                                    <input type="hidden" name="ancestorId" value="235634506"/>
+                                    </fieldset>
+    </fieldset>
+</div></div></div></div><div class="hidden"><a href="/collector/pages.action?key=CEMS" id="space-pages-link"></a><script type="text/x-template" title="logo-config-content"><h2>Space Details</h2><div class="personal-space-logo-hint">Your profile picture is used as the logo for your personal space. <a href="/users/profile/editmyprofilepicture.action" target="_blank">Change your profile picture</a>.</div></script></div></div><div class="space-tools-section"><div id="space-tools-menu-additional-items" class="hidden"><div data-label="Browse pages" data-class="" data-href="/pages/reorderpages.action?key=CEMS">Browse pages</div></div><button id="space-tools-menu-trigger"  class=" aui-dropdown2-trigger aui-button aui-button-subtle tipsy-enabled aui-dropdown2-trigger-arrowless " aria-controls="space-tools-menu" aria-haspopup="true" role="button" data-aui-trigger><span class="aui-icon aui-icon-small aui-iconfont-configure">Configure</span><span class="aui-button-label">Space tools</span><span class="aui-icon "></span></button><div id="space-tools-menu" class="aui-dropdown2 aui-style-default space-tools-dropdown" role="menu" hidden data-aui-alignment="top left"></div><a href="#" role="button" class="expand-collapse-trigger aui-icon aui-icon-small aui-iconfont-chevron-double-left" aria-expanded="true"></a></div>
+                    
+                        			</div>
+    		</div>
+        <!-- \#header -->
+
+            
+    
+        <main role="main" id="main" class=" aui-page-panel">
+                        <div id="main-header">
+                        
+    <div id="navigation" class="content-navigation view" role="region" aria-label="Page tools">
+                    <ul class="ajs-menu-bar">
+                                            
+        <li class="normal ajs-menu-item">
+        <a id="action-menu-link" class="action aui-dropdown2-trigger-arrowless aui-button aui-button-subtle ajs-menu-title aui-dropdown2-trigger" href="#" aria-haspopup="true" aria-label="More options" aria-owns="action-menu" data-container="#navigation">
+            <span>
+                                    <span class="aui-icon aui-icon-small aui-iconfont-more" aria-label="More options"></span>
+                                
+            </span>
+        </a>         <div id="action-menu" class="aui-dropdown2 aui-style-default"  role="menu" aria-labelledby="action-menu-link" >
+                            <div class="aui-dropdown2-section">
+                    <ul  id="action-menu-primary"                          class="section-primary first"                         role="presentation" >
+                                                    <li
+                    role="presentation"
+            >
+
+    
+        
+    
+                                                                        
+    
+    
+            <a  id="view-attachments-link"                href="/pages/viewpageattachments.action?pageId=340778958"
+                rel="nofollow"
+                class="action-view-attachments"
+                 accessKey="t"                 title="View Attachments"                                                 role="menuitem"                >
+
+                        <span>
+                                A<u>t</u>tachments (54)
+            </span>        </a>
+    </li>
+                                                <li
+                    role="presentation"
+            >
+
+    
+        
+    
+                                                                        
+    
+    
+            <a  id="action-view-history-link"                href="/pages/viewpreviousversions.action?pageId=340778958"
+                rel="nofollow"
+                class="action-view-history"
+                                 title=""                                                 role="menuitem"                >
+
+                        <span>
+                                Page History
+            </span>        </a>
+    </li>
+                                        </ul>
+                </div>
+                            <div class="aui-dropdown2-section">
+                    <ul  id="action-menu-secondary"                          class="section-secondary"                         role="presentation" >
+                                                    <li
+                    role="presentation"
+            >
+
+    
+            
+    
+                                                                        
+    
+    
+            <a  id="view-resolved-comments"                href="#"
+                rel="nofollow"
+                class=""
+                                 title=""                                                 role="menuitem"                >
+
+                        <span>
+                                Resolved comments
+            </span>        </a>
+    </li>
+                                                <li
+                    role="presentation"
+            >
+
+    
+        
+    
+                                                                        
+    
+    
+            <a  id="view-page-info-link"                href="/pages/viewinfo.action?pageId=340778958"
+                rel="nofollow"
+                class="action-view-info"
+                                 title=""                                                 role="menuitem"                >
+
+                        <span>
+                                Page Information
+            </span>        </a>
+    </li>
+                                                <li
+                    role="presentation"
+            >
+
+    
+        
+    
+                                                                        
+    
+    
+            <a  id="view-in-hierarchy-link"                href="/pages/reorderpages.action?key=CEMS&amp;openId=340778958#selectedPageInHierarchy"
+                rel="nofollow"
+                class=""
+                                 title=""                                                 role="menuitem"                >
+
+                        <span>
+                                View in Hierarchy
+            </span>        </a>
+    </li>
+                                                <li
+                    role="presentation"
+            >
+
+    
+        
+    
+                                                                        
+    
+    
+            <a  id="action-view-source-link"                href="/plugins/viewsource/viewpagesrc.action?pageId=340778958"
+                rel="nofollow"
+                class="action-view-source popup-link"
+                                 title=""                                                 role="menuitem"                >
+
+                        <span>
+                                View Source
+            </span>        </a>
+    </li>
+                                                <li
+                    role="presentation"
+            >
+
+    
+        
+    
+                                                                        
+    
+    
+            <a  id="action-export-pdf-link"                href="/spaces/flyingpdf/pdfpageexport.action?pageId=340778958"
+                rel="nofollow"
+                class=""
+                                 title=""                                                 role="menuitem"                >
+
+                        <span>
+                                Export to PDF
+            </span>        </a>
+    </li>
+                                                <li
+                    role="presentation"
+            >
+
+    
+        
+    
+                                                                        
+    
+    
+            <a  id="action-export-word-link"                href="/exportword?pageId=340778958"
+                rel="nofollow"
+                class="action-export-word"
+                                 title=""                                                 role="menuitem"                >
+
+                        <span>
+                                Export to Word
+            </span>        </a>
+    </li>
+                                        </ul>
+                </div>
+                            <div class="aui-dropdown2-section">
+                    <ul  id="action-menu-modify"                          class="section-modify"                         role="presentation" >
+                                                    <li
+                    role="presentation"
+            >
+
+    
+        
+    
+                                                                        
+    
+    
+            <a  id="displayed-status-inline-comments"                href="/pages/viewpage.action?pageId=340778958"
+                rel="nofollow"
+                class=""
+                                 title=""                                                 role="menuitem"                >
+
+                        <span>
+                                Hide Inline Comments
+            </span>        </a>
+    </li>
+                                        </ul>
+                </div>
+                    </div>
+    </li>
+            </ul>
+    </div>
+
+            
+            <div id="title-heading" class="pagetitle with-breadcrumbs">
+                
+                                    <div id="breadcrumb-section">
+                        
+    
+    
+    <nav aria-label="Breadcrumbs">
+        <ol id="breadcrumbs">
+                                                            
+                                
+            <li class="first" >
+                                
+                                    <span class=""><a href="/collector/pages.action?key=CEMS">Pages</a></span>
+                                                                                                                                                <li id="ellipsis" title="Show all breadcrumbs"><button class="elipsis-button" aria-label="Show all breadcrumbs"><strong>&#8230;</strong></button></li>
+                                                            
+                                
+            <li class="hidden-crumb" >
+                                
+                                    <span class=""><a href="/display/CEMS/Copernicus+Emergency+Management+Service+-+CEMS+Home">Copernicus Emergency Management Service - CEMS Home</a></span>
+                                                                                                                                        
+                                
+            <li class="hidden-crumb" >
+                                
+                                    <span class=""><a href="/display/CEMS/CEMS-Flood">CEMS-Flood</a></span>
+                                                                                                                                        
+                                
+            <li class="hidden-crumb" >
+                                
+                                    <span class=""><a href="/display/CEMS/Global+Flood+Awareness+System">Global Flood Awareness System</a></span>
+                                                                                                                                        
+                                
+            <li class="hidden-crumb" >
+                                
+                                    <span class=""><a href="/display/CEMS/GloFAS+operational+system">GloFAS operational system</a></span>
+                                                                                                                                        
+                                
+            <li class="hidden-crumb" >
+                                
+                                    <span class=""><a href="/display/CEMS/GloFAS+versioning+system">GloFAS versioning system</a></span>
+                                                                                                                    
+                                
+            <li>
+                                
+                                    <span class=""><a href="/display/CEMS/GloFAS+v4.0">GloFAS v4.0</a></span>
+                                                                                                    </ol>
+    </nav>
+
+
+                    </div>
+                
+                
+                
+            <div id="page-metadata-banner"><ul class="banner"><li id="system-content-items" class="noprint"><a href="" title="Unrestricted" id="content-metadata-page-restrictions-hidden" class="hidden"></a><a href="/pages/viewpageattachments.action?pageId=340778958&amp;metadataLink=true" title="54 attachments" id="content-metadata-attachments" class="aui-icon aui-icon-small aui-iconfont-attachment"></a></li><li class="page-metadata-item noprinthas-button"  id="content-metadata-jira-wrapper"><a href="" title="" id="content-metadata-jira" class="aui-button aui-button-subtle content-metadata-jira tipsy-disabled hidden"><span>Jira links</span></a></li></ul></div>
+        
+
+                <h1 id="title-text" class="with-breadcrumbs">
+                                                <a href="/display/CEMS/GloFAS+v4+general+hydrological+model+performance">GloFAS v4 general hydrological model performance</a>
+                                    </h1>
+            </div>
+        </div><!-- \#main-header -->
+        
+        
+
+        <div id="sidebar-container">
+                                                </div><!-- \#sidebar-container -->
+
+        
+    
+
+        
+
+
+
+
+            
+    
+
+                                
+    
+
+    
+    
+        
+    
+    
+                    
+    
+
+    
+
+    
+            
+        
+
+    
+    
+
+    
+            
+        
+
+
+
+    
+<div id="content" class="page view">
+    
+
+
+<div id="action-messages">
+                        </div>
+
+
+
+            <script type="text/x-template" title="searchResultsGrid">
+    <table class="aui">
+        <thead>
+            <tr class="header">
+                <th class="search-result-title">Page Title</th>
+                <th class="search-result-space">Space</th>
+                <th class="search-result-date">Updated</th>
+            </tr>
+        </thead>
+    </table>
+</script>
+<script type="text/x-template" title="searchResultsGridCount">
+    <p class="search-result-count">{0}</p>
+</script>
+<script type="text/x-template" title="searchResultsGridRow">
+    <tr class="search-result">
+        <td class="search-result-title"><a href="{1}" class="content-type-{2}"><span>{0}</span></a></td>
+        <td class="search-result-space"><a class="space" href="/display/{4}/" title="{3}">{3}</a></td>
+        <td class="search-result-date"><span class="date" title="{6}">{5}</span></td>
+    </tr>
+</script>
+        
+    
+            
+
+        
+                            
+    
+
+                    
+
+        
+        <div class="page-metadata">
+    <ul>
+        <li class="page-metadata-modification-info">
+            
+        
+    
+    
+        
+    
+        
+            
+            Created by <span class='author'>     <a href="    /display/~moi
+"
+            aria-label="created by Ervin Zsoter"                       class="url fn"
+                            >Ervin Zsoter</a></span>, last modified on <a class='last-modified' aria-label='modified on Nov 04, 2024, select to show changes' title='Show changes' href='/pages/diffpagesbyversion.action?pageId=340778958&amp;selectedPageVersions=42&amp;selectedPageVersions=43'>Nov 04, 2024</a>
+            </li>
+    </ul>
+</div>
+        
+                                            
+        <div id="main-content" class="wiki-content">
+                           
+        <div class="contentLayout2">
+<div class="columnLayout single" data-layout="single">
+<div class="cell normal" data-type="normal">
+<div class="innerCell">
+<p style="text-align: right;"><span class="confluence-embedded-file-wrapper image-right-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image image-right" draggable="false" height="102" src="/download/attachments/340755428/GloFAS%20%2B%20JRC_Aug2023.png?version=1&amp;modificationDate=1692083408004&amp;api=v2" data-image-src="/download/attachments/340755428/GloFAS%20%2B%20JRC_Aug2023.png?version=1&amp;modificationDate=1692083408004&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348786902" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="GloFAS + JRC_Aug2023.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340755428" data-linked-resource-container-version="33" alt=""></span></p></div>
+</div>
+</div>
+<div class="columnLayout single" data-layout="single">
+<div class="cell normal" data-type="normal">
+<div class="innerCell">
+<h1 id="GloFASv4generalhydrologicalmodelperformance-Introduction"><span style="color: rgb(0,51,102);">Introduction</span></h1><p>The GloFAS v4.0 hydrological model performance was evaluated in the model calibration context in <a href="/display/CEMS/GloFAS+v4+calibration+hydrological+model+performance">GloFAS v4 calibration hydrological model performance</a>, using only the 1995 stations involved in the calibration, verified using the full longterm run (produced within the calibration excercise) and the KGE and the three component scores.</p><p>On this page, the model performance is analysed over the final v4.0 reanalysis time series (<a href="https://cds.climate.copernicus.eu/cdsapp#!/dataset/cems-glofas-historical?tab=overview" class="external-link" rel="nofollow">https://cds.climate.copernicus.eu/cdsapp#!/dataset/cems-glofas-historical?tab=overview</a>; which is not expected to be noticeably different to the one used in the calibration evaluation). This v4.0 simulation is then compared to the previous v3.1 simulation. A major change in the new v4.0 is the higher resolution with 3 arcmin resolution river network, instead of the earlier 6 arcmin in v3.1. On the plots below the teo GloFAs model version is denoted as GloFAS-6m-Lisflood (v3.1) and GloFAS-3m-Lisflood (v4.0).</p><p>Details on methodologies of the station selection and other aspects of the verification, including the used metrics, are available on the verification methodology page (<a href="/pages/viewpage.action?pageId=340759257">place holder GloFAS hydrological performance verification methodology</a>).</p><h1 id="GloFASv4generalhydrologicalmodelperformance-Executivesummary"><span>Executive summary</span></h1><p><span>The general hydrological model performance verification was based on a network of 2293 catchments with at least 1 year of observations, including two subsets of either the fully calibrated stations and the non-calibrated stations, both with no larger reservoir or lake influences. Although this network provides a relatively good global coverage, still some areas of the world are poorly observed with no or very few stations, or too short observation records. The verification analysis can be summarised by few main conclusions:</span></p><ul><li><span>The new higher resolution v4.0 simulation shows a large skill improvement with the KGE increasing by about 0.22 (KGE range 1 to minus infinity,with typical KGE range of 0.4-0.9, although very low KGE values, well below 0, are also possible for very poorly simulated catchments) on average, with the median increasing from 0.31 to 0.65, when all possible stations are considered. The detailed analysis highlights that when only the calibrated stations are considered in both model versions, the improvement is a more moderate 0.08, while with the non-calibrated (in either models) stations it is a higher 0.82 KGE increase, although most likely on occasionally very low KGE reference in v3.1. This suggests, that the improvements in v4.0 do not just come from the better model with higher resolution and better underlying state maps (which is shown by the calibration comparison), or the obviously better performance in v4.0 due to the much large number of calibration stations, i.e. 1995 vs 1226, but will also come from improvements over non-calibrated catchments, thanks to the new parameter regionalisation approach. </span></li><li><span>GloFAS v4.0 hugely improved the bias errors in the reanalysis simulation by about 0.22 on average (bias ranges from -1 to infinity, with typical values not far from 0), with even higher improvements in the non-calibrated station network. However, there are still very large bias errors remaining in quite many areas in the tropical or subtropical band of the world in v4.0. These catchments can show bias ratio errors with at least doubling the observed mean in the simulation. The large bias error differences seem to be the dominant factor in determining the changes (dominantly improvements) in KGE.</span></li><li><span>The variability errors in the simulation got also largely improved by v4.0 by about 0.07 (variability has the same value range as bias) on average, with still some larger variability errors remaining mainly in the tropical areas, relatively similar to the bias behaviour, just with less extreme error levels.</span></li><li><span>The correlation aspect of the simulation shows a lot of geographical variability in the v4.0 vs v3.1 differences, but still correlation does not seem to improve in v4.0 on average. There is basically no noticeable change in the median correlation values of the verified stations.  </span></li><li><span>The timing error also shows large geographical variability, similarly to the correlation, but the error statistics highlight generally no or only very little timing improvement in v4.0. </span></li></ul><h1 id="GloFASv4generalhydrologicalmodelperformance-Observationavailability"><span>Observation availability</span></h1><p><span>All stations are considered in this general analysis, which have at least 1 year of good enough quality observation data in the 1979-2021 period (while it was at least 4 years for the calibration), supplemented also with a separate station network without larger noticeable impact of reservoirs or lakes. In total, 2293 <span style="color: rgb(0,51,102);">stations were considered for the general v4.0 verification with all stations (Figuyre 1, left column), 996 for the v4.0 vs v3.1 model comparison with stations used in both calibrations (Figure 1, middle column) and also a third set with 233 stations that were not used in either calibration</span>s (Figure 1, 3rd right column). The later two station networks did not include those stations that had larger reservoir or lake impact.</span></p><p><span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="150" src="/download/attachments/340778958/obs_availability_Global_glofas_v4_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692876788584&amp;api=v2" data-image-src="/download/attachments/340778958/obs_availability_Global_glofas_v4_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692876788584&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348792855" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="obs_availability_Global_glofas_v4_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="150" src="/download/attachments/340778958/obs_availability_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692971671824&amp;api=v2" data-image-src="/download/attachments/340778958/obs_availability_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692971671824&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348794181" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="obs_availability_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="150" src="/download/attachments/340778958/obs_availability_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692971700479&amp;api=v2" data-image-src="/download/attachments/340778958/obs_availability_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692971700479&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348794182" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="obs_availability_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><br/><em>Figure 1. Number of years of available river discharge observations in the 1979-2021 reanalysis period with the full station list, the calibration station list and the non-calibration station list.</em></span></p><h1 id="GloFASv4generalhydrologicalmodelperformance-Generalv4.0performance"><span>General v4.0 performance</span></h1><h4 id="GloFASv4generalhydrologicalmodelperformance-KGE"><span>KGE</span></h4><p>The generic GloFAS v4.0 model performance is measured by the modified Kling Gupta efficiency (KGE) in Figure 2. High skill (above 0.7) is shown over much of the higher latitude areas and also some southest Asian and central south American areas. The lowest KGE, including even some catchments with no skill at all (below -0.41), are mainly spread across some tropical areas, often in central southern USA and Mexico and some areas in Africa, often in the drier climate.</p><p><span><em><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="250" src="/download/attachments/340778958/maps_Global_kge_Gfas4.0-3m-24h_glofas_v4_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692726077209&amp;api=v2" data-image-src="/download/attachments/340778958/maps_Global_kge_Gfas4.0-3m-24h_glofas_v4_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692726077209&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348791797" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="maps_Global_kge_Gfas4.0-3m-24h_glofas_v4_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><br/>Figure 2. KGE of the GloFAS v4.0 simulation.</em></span></p><h4 id="GloFASv4generalhydrologicalmodelperformance-Bias,variabilityandcorrelation"><span>Bias, variability and correlation</span></h4><p>The KGE's component scores (Figure 3-4-5.) highlight that much of the lower KGE skill comes from the often high and mainly positive bias, and also larger variability errors. The bias ratio is over 1 for a lot of catchments in the tropical belt (please note, in this version of bias 0 is the optimal value), which means the simulation average is more than double the observation average value (i.e. twice as high as it should be). On the other hand, the variability error tend to be negatively oriented and many tropical catchment see too low variability in the simulations, often 1/3 less than in the observations (-0.33 to -0.5) or even at least 50% less than it should be according to the observations (darkest red).</p><p>The correlation is more homogeneous, even though many of the low KGE areas also show low correlation, with exceptions, such as the upstream part of the Niger river basin, or some catchments in the Nile basin, which show high correlation but at the same time really high positive bias and some larger variability errors. </p><p><span><em><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="250" width="643" src="/download/attachments/340778958/maps_Global_pbias_Gfas4.0-3m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692900346627&amp;api=v2" data-image-src="/download/attachments/340778958/maps_Global_pbias_Gfas4.0-3m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692900346627&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348793284" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="maps_Global_pbias_Gfas4.0-3m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><br/>Figure 3. Bias ratio error of the GloFAS v4.0 simulation.</em></span></p><p><span><em><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="250" src="/download/attachments/340778958/maps_Global_var_Gfas4.0-3m-24h_glofas_v4_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692726140551&amp;api=v2" data-image-src="/download/attachments/340778958/maps_Global_var_Gfas4.0-3m-24h_glofas_v4_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692726140551&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348791799" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="maps_Global_var_Gfas4.0-3m-24h_glofas_v4_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><br/>Figure 4. Variability ratio error of the GloFAS v4.0 simulation.</em></span></p><p><span><em><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="250" src="/download/attachments/340778958/maps_Global_pcorr_Gfas4.0-3m-24h_glofas_v4_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692726162305&amp;api=v2" data-image-src="/download/attachments/340778958/maps_Global_pcorr_Gfas4.0-3m-24h_glofas_v4_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692726162305&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348791800" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="maps_Global_pcorr_Gfas4.0-3m-24h_glofas_v4_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><br/>Figure 5. Pearson correlation of the GloFAS v4.0 simulation.</em></span></p><h4 id="GloFASv4generalhydrologicalmodelperformance-Timing"><span>Timing</span></h4><p>The timing error shows quite a lot of areal variability (Figure 6). Some of this probably comes from the potentially short sample period, which makes the verification scores less robust. Also, some larger errors in large variability areas can come from the type of catchments which have lower quality simulation, combined with less clear signal distribution, i.e. no clear peak/trough structure, which can result in no or little correlation change by time-lagging the simulation.</p><p>Still, some pattern emerges and generally the errors are more negative than positive, i.e. the GloFAS v4.0 river discharge simulation is too early in the signal, so peaks happen earlier than in the observations. This is the case in many of the catchments in the higher latitudes, in Amazonia or in Australia. In terms of magnitude, the larger errors mean 5-10 days or even over 10 days timing problem.</p><p><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image" draggable="false" height="250" src="/download/attachments/340778958/maps_Global_timing_Gfas4.0-3m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692900392329&amp;api=v2" data-image-src="/download/attachments/340778958/maps_Global_timing_Gfas4.0-3m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692900392329&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348793285" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="maps_Global_timing_Gfas4.0-3m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><br/><span><em>Figure 6. Timing error of the GloFAS v4.0 simulation.</em></span></p><h1 id="GloFASv4generalhydrologicalmodelperformance-Generalv4.0vsv3.1performancecomparison"><span>General v4.0 vs v3.1 performance comparison</span></h1><p><span>When comparing the v4.0 performance with the previous v3.1 one, we provide 3 flavours of the comparison, one which uses all possible stations, regardless of the lake and reservoir impact and two which includes only points that has maximum small reservoir or lake influence. One of these two is for the calibration comparison, i.e. with points used in both v4 and v3 calibrations, while the other is with only points that were used in neither of the calibrations.</span></p><h4 id="GloFASv4generalhydrologicalmodelperformance-KGE.1"><span>KGE</span></h4><p><span>The new higher resolution of v4.0 GloFAS outperforms the earlier v3.1 almost everywhere (Figure 7). Exceptions are mainly in eastern USA, Amazonia and western Europe. In other areas, apart form the odd catchments, v4.0 is better, or largely better. In many of the tropical catchments and also in central/southern North America the KGE improvement is larger than 0.5 over a very large area. The cumulative KGE distributions highlight that including all stations, the median improves from about 0.31 to 0.65, with +0.22 as the median of the KGE differences. Moreover, while about 25% of catchments in v3.1 had KGE below -1, in v4.0 this has decreased to only 7%.</span></p><p><span>When considering only stations that were used in both v4 and v3 calibrations and here we also exclude the stations with larger reservoir or lake influence (2nd column in Figure 7), the geographical distribution of KGE differences is similar to the full picture in the 1st column of Figure 7, but with this selection of stations the difference looks more modest. Here differences can only come from better calibration methodologies and better general model quality, such as the higher resolution, the better river network and other improved features, such as better soil maps and similar improvements in v4. The KGE median improvement decreases to 0.68 to 0.77, with +0.08 as the median value of the KGE differences, which is still very noticeable.</span></p><p><span>Another aspect of the v4 vs v3 comparison is the non-calibrated catchments, which were used in neither of model calibrations. For these areas, the v4 model had some major improvements by transferring the calibrated parameters to non-calibrated catchments by a regionalisation method. Indeed, v4.0 shows much higher KGE, in general, over these non-calibrated catchments, with only a very few catchment exceptions. The median of the 233 catchments in this category improves from -1.02 to +0.125, with +0.82 as the median of the KGE differences.</span></p><p><span>It is clear, the general hydrological improvement is noticeable for the common calibration stations, but much larger for the non-calibration stations, quite possibly highlighting the impact of the regionalisation.</span></p><p><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="150" src="/download/attachments/340778958/diffmaps_Global_kge_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png?version=2&amp;modificationDate=1692890727276&amp;api=v2" data-image-src="/download/attachments/340778958/diffmaps_Global_kge_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png?version=2&amp;modificationDate=1692890727276&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348793022" data-linked-resource-version="2" data-linked-resource-type="attachment" data-linked-resource-default-alias="diffmaps_Global_kge_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="150" src="/download/attachments/340778958/diffmaps_Global_kge_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_19790101-20211231.png?version=2&amp;modificationDate=1692890008598&amp;api=v2" data-image-src="/download/attachments/340778958/diffmaps_Global_kge_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_19790101-20211231.png?version=2&amp;modificationDate=1692890008598&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348792436" data-linked-resource-version="2" data-linked-resource-type="attachment" data-linked-resource-default-alias="diffmaps_Global_kge_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="150" src="/download/attachments/340778958/diffmaps_Global_kge_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_19790101-20211231.png?version=2&amp;modificationDate=1692890036358&amp;api=v2" data-image-src="/download/attachments/340778958/diffmaps_Global_kge_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_19790101-20211231.png?version=2&amp;modificationDate=1692890036358&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348792444" data-linked-resource-version="2" data-linked-resource-type="attachment" data-linked-resource-default-alias="diffmaps_Global_kge_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span></p><p><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="250" src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_kge_19790101-20211231.png?version=1&amp;modificationDate=1692890754702&amp;api=v2" data-image-src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_kge_19790101-20211231.png?version=1&amp;modificationDate=1692890754702&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348793090" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_kge_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="250" src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_kge_19790101-20211231.png?version=4&amp;modificationDate=1692890098746&amp;api=v2" data-image-src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_kge_19790101-20211231.png?version=4&amp;modificationDate=1692890098746&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348792446" data-linked-resource-version="4" data-linked-resource-type="attachment" data-linked-resource-default-alias="cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_kge_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="250" src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_kge_19790101-20211231.png?version=4&amp;modificationDate=1692890121238&amp;api=v2" data-image-src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_kge_19790101-20211231.png?version=4&amp;modificationDate=1692890121238&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348792445" data-linked-resource-version="4" data-linked-resource-type="attachment" data-linked-resource-default-alias="cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_kge_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><br/><span><em>Figure 7. KGE error difference maps between GloFAS v4.0 and v3.1 simulations (top row) and cumulative distributions of KGE for both v4.0 and v3.1. Using all all points (1st column), using only calibration points for both models without larger reservoir or lake influence (2nd column) and non-calibration points for both models without larger reservoir or lake influence (3rd column).</em></span></p><h4 id="GloFASv4generalhydrologicalmodelperformance-Bias"><span>Bias</span></h4><p><span>The bias, measured by the 0-centred version of the KGE's bias ratio component (bias), is very clearly largely contributing to the improved KGE by drastically reduced bias errors in v4.0 (Figure 8). The first row in Figure 8 shows the difference in absvar, the absolute value of bias, as the bias error magnitude difference between v4.0 and v3.1. The large impact of the bias is generally the same with all station versions, the full list (Figure 8, 1st column), the calibrated (Figure 8 2nd column) or non-calibrated station networks (Figure 8 3rd column). The geographical distribution of the errors is very similar to the KGE's picture in Figure 7, with the tropics in general showing very large bias improvement, often more than halving the bias ratio error of v3.1 by v4.0.</span></p><p><span>The cumulative distributions of the bias highlight that the bias error is generally getting lower in v4.0, seemingly everywhere. In fact, the distribution of the actual bias difference values (not shown here) highlight that about 85% of the catchments indeed has lower bias ratio error in v4.0 than in v3.1. Figure 7 (2nd row) also highlight that the high median value of 0.39 in v3.1 decreased to only 0.05 in v4.0 (see Figure 7, 2nd row, 1st graph), with -0.22 as the median of the absbias difference values (the graph is not shown here). This confirms that the new v4 model delivers an almost optimal bias in global average sense, and that the improvement in the bias error magnitude (measured by absbias) is a very large -0.22 on the basis of all stations that could be verified. </span><span>The same bias median values are 0.14 to 0.02 for the calibration stations, with -0.09 as the median of the absbias difference</span><span>, while 1.92 to 0.40, with -0.88 as the median of the absbias differences for the non-calibrated case. This confirms the same picture seen for the KGE, with the calibrated stations showing much smaller improvement in bias than the non-calibrated stations.</span></p><p><span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="150" src="/download/attachments/340778958/diffmaps_Global_abspbias_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png?version=2&amp;modificationDate=1692900456287&amp;api=v2" data-image-src="/download/attachments/340778958/diffmaps_Global_abspbias_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png?version=2&amp;modificationDate=1692900456287&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348793172" data-linked-resource-version="2" data-linked-resource-type="attachment" data-linked-resource-default-alias="diffmaps_Global_abspbias_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="150" src="/download/attachments/340778958/diffmaps_Global_abspbias_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_19790101-20211231.png?version=3&amp;modificationDate=1692900507783&amp;api=v2" data-image-src="/download/attachments/340778958/diffmaps_Global_abspbias_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_19790101-20211231.png?version=3&amp;modificationDate=1692900507783&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348792437" data-linked-resource-version="3" data-linked-resource-type="attachment" data-linked-resource-default-alias="diffmaps_Global_abspbias_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="150" src="/download/attachments/340778958/diffmaps_Global_abspbias_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_19790101-20211231.png?version=2&amp;modificationDate=1692900551310&amp;api=v2" data-image-src="/download/attachments/340778958/diffmaps_Global_abspbias_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_19790101-20211231.png?version=2&amp;modificationDate=1692900551310&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348793175" data-linked-resource-version="2" data-linked-resource-type="attachment" data-linked-resource-default-alias="diffmaps_Global_abspbias_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span></span></p><p><span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image" draggable="false" height="250" src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_pbias_19790101-20211231.png?version=1&amp;modificationDate=1692952497111&amp;api=v2" data-image-src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_pbias_19790101-20211231.png?version=1&amp;modificationDate=1692952497111&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348793395" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_pbias_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image" draggable="false" height="250" src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_pbias_19790101-20211231.png?version=1&amp;modificationDate=1692952523063&amp;api=v2" data-image-src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_pbias_19790101-20211231.png?version=1&amp;modificationDate=1692952523063&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348793396" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_pbias_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image" draggable="false" height="250" src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_pbias_19790101-20211231.png?version=1&amp;modificationDate=1692952544110&amp;api=v2" data-image-src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_pbias_19790101-20211231.png?version=1&amp;modificationDate=1692952544110&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348793397" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_pbias_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><br/></span><span><em>Figure 8. Abspbias error difference maps between GloFAS v4.0 and v3.1 simulations (top row) and cumulative distributions of bias for both v4.0 and v3.1 (bottom row). Using all all points (1st column), using only calibration points for both models without larger reservoir or lake influence (2nd column) and non-calibration points for both models without larger reservoir or lake influence (3rd column).</em></span></p><h4 id="GloFASv4generalhydrologicalmodelperformance-Variability"><span>Variability</span></h4><p>The variability, measured by the 0-centred version of the KGE's variability ratio component, shows a quite homogeneous geographical distribution globally (Figure 9, top row). Improvement by v4.0, i.e. negative var difference, is the overwhelming picture, other than for the non-calibrated stations, which seem more mixed. There is not really any emerging area with a clear cluster of better variability in v3.1 (i.e. blue dots). It is also clear, that the variability improvement is smaller than the bias improvement seen in Figure 8, there are much less dark red stations in Figure 9 than we had in Figure 8.</p><p>The cumulative distributions of var confirm these conclusions. The purple curve (v4.0) is very clearly more centred on the 0 optimal variability line (centre of the graphs), a little less so with the calibrated stations only, and more with all the stations. However, the non-calibrated stations behave differently, with not too much difference, reflecting the rather mixed picture we saw in the absvar difference map in Figure 9.</p><p>The median var value change from -0.10 to -0.03 in v4.0, with -0.07 as the median of the absvar differences for the all-station case. For the calibration stations the improvement is from -0.06 to -0.02, with -0.04 as the median of the absvar differences, while for the non-calibrated stations it is from -0.24 to -0.15, with -0.05 as the median of the absvar differences. These number also confirm that the variability error improved in v4.0, but less than the bias errors improved in Figure 8. Moreover, the difference between calibrated and non-calibrated catchments is again less pronounced than it was for the bias case.</p><p><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="150" src="/download/attachments/340778958/diffmaps_Global_absvar_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692952102213&amp;api=v2" data-image-src="/download/attachments/340778958/diffmaps_Global_absvar_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692952102213&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348793386" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="diffmaps_Global_absvar_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="150" src="/download/attachments/340778958/diffmaps_Global_absvar_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_19790101-20211231.png?version=2&amp;modificationDate=1692952134455&amp;api=v2" data-image-src="/download/attachments/340778958/diffmaps_Global_absvar_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_19790101-20211231.png?version=2&amp;modificationDate=1692952134455&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348792438" data-linked-resource-version="2" data-linked-resource-type="attachment" data-linked-resource-default-alias="diffmaps_Global_absvar_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="150" src="/download/attachments/340778958/diffmaps_Global_absvar_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692952171243&amp;api=v2" data-image-src="/download/attachments/340778958/diffmaps_Global_absvar_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692952171243&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348793388" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="diffmaps_Global_absvar_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span></p><p><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image" draggable="false" height="250" src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_var_19790101-20211231.png?version=1&amp;modificationDate=1692952280005&amp;api=v2" data-image-src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_var_19790101-20211231.png?version=1&amp;modificationDate=1692952280005&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348793390" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_var_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image" draggable="false" height="250" src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_var_19790101-20211231.png?version=1&amp;modificationDate=1692952368387&amp;api=v2" data-image-src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_var_19790101-20211231.png?version=1&amp;modificationDate=1692952368387&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348793392" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_var_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image" draggable="false" height="250" src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_var_19790101-20211231.png?version=2&amp;modificationDate=1692954422504&amp;api=v2" data-image-src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_var_19790101-20211231.png?version=2&amp;modificationDate=1692954422504&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348793394" data-linked-resource-version="2" data-linked-resource-type="attachment" data-linked-resource-default-alias="cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_var_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><br/><span><em>Figure 9. Absvar error difference maps between GloFAS v4.0 and v3.1 simulations (top row) and cumulative distributions of var for both v4.0 and v3.1 (bottom row). Using all all points (1st column), using only calibration points for both models without larger reservoir or lake influence (2nd column) and non-calibration points for both models without larger reservoir or lake influence (3rd column).</em></span></p><h4 id="GloFASv4generalhydrologicalmodelperformance-Correlation"><span>Correlation</span></h4><p>The correlation shows a very mixed picture globally, with slightly more positive than negative catchments (Figure 10, top row). The most prominent area with a correlation improvemnt cluster is in central North-America. The mixed picture is similar for all three station selections (in the three columns).</p><p>The cumulative distributions confirms that v4.0 provides only marginal improvement over v3.1 in correlation. For the high correlations v3.1 seems to be even very slightly better, while v4.0 is noticeably better for low to medium correlations. For the calibrated stations this the difference is even less, while for the non-calibrated stations v3.1 actually seems to be better. It seems the up and downs of the simulations could not really be improved very noticeably by the v4 model.</p><p>Regarding the actual correlation values, the median changes from 0.748 to 0.759 in v4.0, with 0.000 as the median of the correlation differences for the all-station case, i.e. no change on average at all. For the calibration stations, the improvement is from 0.817 to 0.816 (so actually even very slight decrease), with -0.002 as the median of the correlation differences, while for the non-calibrated stations it is from 0.672 to 0.629, with -0.006 as the median of the correlation differences. These number also confirm that the correlation aspect of the river discharge simulation in v4.0 did improve only marginally when measured using all stations, while the calibration station comparison shows no change at all and the non-calibration comparison shows rather some small deterioration.</p><p><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="150" src="/download/attachments/340778958/diffmaps_Global_pcorr_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692957054178&amp;api=v2" data-image-src="/download/attachments/340778958/diffmaps_Global_pcorr_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692957054178&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348793522" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="diffmaps_Global_pcorr_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="150" src="/download/attachments/340778958/diffmaps_Global_pcorr_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692960628030&amp;api=v2" data-image-src="/download/attachments/340778958/diffmaps_Global_pcorr_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692960628030&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348793570" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="diffmaps_Global_pcorr_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="150" src="/download/attachments/340778958/diffmaps_Global_pcorr_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692960660052&amp;api=v2" data-image-src="/download/attachments/340778958/diffmaps_Global_pcorr_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692960660052&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348793573" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="diffmaps_Global_pcorr_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span></p><p><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="250" width="335" src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_pcorr_19790101-20211231.png?version=1&amp;modificationDate=1692960732749&amp;api=v2" data-image-src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_pcorr_19790101-20211231.png?version=1&amp;modificationDate=1692960732749&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348793576" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_pcorr_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="250" width="331" src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_pcorr_19790101-20211231.png?version=1&amp;modificationDate=1692960777649&amp;api=v2" data-image-src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_pcorr_19790101-20211231.png?version=1&amp;modificationDate=1692960777649&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348793579" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_pcorr_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="250" src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_pcorr_19790101-20211231.png?version=1&amp;modificationDate=1692960803031&amp;api=v2" data-image-src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_pcorr_19790101-20211231.png?version=1&amp;modificationDate=1692960803031&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348793580" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_pcorr_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><br/><span><em>Figure 10. Correlation error difference maps between GloFAS v4.0 and v3.1 simulations (top row) and cumulative distributions of correlation for both v4.0 and v3.1 (bottom row). Using all all points (1st column), using only calibration points for both models without larger reservoir or lake influence (2nd column) and non-calibration points for both models without larger reservoir or lake influence (3rd column).</em></span></p><h4 id="GloFASv4generalhydrologicalmodelperformance-Timing.1"><span>Timing</span></h4><p>The timing error shows a lot of geographical variability (Figure 11), especially for the full station list, which include a larger number of shorter observation period stations and also stations with large reservoir or lake influence, which can make the timing error less robust and more difficult to interpret. This way, the calibration version (middle column) provides a safer version to look for patterns. Indeed, one can see that lot of catchments in Amazonia got worse in v4.0, but also quite a few in Russia, or in southest Asia. On the contrary, eastern south America and central USA are areas where the typical change is better v4.0 timing.</p><p>The cumulative distributions of the timing error itself highlight some interesting behaviour. Because the timing error changes only in the increment of 1 (day), the median is less meaningful. Still, it is obvious that the purple v4.0 curve is consequently to the left of the orange v3.1 curve, meaning that v4.0 has made the simulation noticeably earlier. In this regard, v4.0 got maybe a bit worse, as the proportion of 1-day error increased slightly, while the 0-day error decreased slightly compared with v3.1.</p><p>In terms of numbers, it is better to consider the mean, which in case of the timing error will be more meaningful, as it is capped at 60 days, so it can not really go extremely high, which can happen with for example KGE (very negative) or bias (very positive), making the mean non-representative. The full station list delivers average timing error for v3.1 of -1.68 and abstiming of 5.40, which changes to -2.26 and 5.04 for v4.0. For the purely calibration stations these number are -0.86 and 3.03 to -2.70 and 3.26, while for the non-calibration stations they are -1.29 and 6.92 to 0.40 and 7.85. These number clearly confirm, that v4.0 has slightly more negative timing errors than v3.1, and also suggest, given that the calibration group shows small deterioration, while the full group highlights small improvement in the magnitude of the errors, that there is probably no significant difference between v3.1 and v4.0 or we can not really show it with the timing metric used and more importantly the available observation time series.</p><p><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="150" src="/download/attachments/340778958/diffmaps_Global_abstiming_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692972355482&amp;api=v2" data-image-src="/download/attachments/340778958/diffmaps_Global_abstiming_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692972355482&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348794190" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="diffmaps_Global_abstiming_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="150" src="/download/attachments/340778958/diffmaps_Global_abstiming_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_19790101-20211231.png?version=2&amp;modificationDate=1692972383729&amp;api=v2" data-image-src="/download/attachments/340778958/diffmaps_Global_abstiming_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_19790101-20211231.png?version=2&amp;modificationDate=1692972383729&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348792439" data-linked-resource-version="2" data-linked-resource-type="attachment" data-linked-resource-default-alias="diffmaps_Global_abstiming_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="150" src="/download/attachments/340778958/diffmaps_Global_abstiming_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692972417268&amp;api=v2" data-image-src="/download/attachments/340778958/diffmaps_Global_abstiming_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_19790101-20211231.png?version=1&amp;modificationDate=1692972417268&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348794192" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="diffmaps_Global_abstiming_Gfas4.0-3m-24h-Gfas3.1-6m-24h_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span></span></p><p><span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image" draggable="false" height="250" src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_timing_19790101-20211231.png?version=1&amp;modificationDate=1692972467393&amp;api=v2" data-image-src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_timing_19790101-20211231.png?version=1&amp;modificationDate=1692972467393&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348794194" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_fixedpoints_nomin3_stations_1year_timing_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image" draggable="false" height="250" src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_timing_19790101-20211231.png?version=1&amp;modificationDate=1692972503223&amp;api=v2" data-image-src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_timing_19790101-20211231.png?version=1&amp;modificationDate=1692972503223&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348794195" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublecalib2022_stations_1year_timing_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image" draggable="false" height="250" src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_timing_19790101-20211231.png?version=1&amp;modificationDate=1692972553501&amp;api=v2" data-image-src="/download/attachments/340778958/cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_timing_19790101-20211231.png?version=1&amp;modificationDate=1692972553501&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348794196" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="cumdist_all_Global_comp_glofas_v4_vs_v3_1979-2021_glofas_doublenoncalib2022_stations_1year_timing_19790101-20211231.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="340778958" data-linked-resource-container-version="43" alt=""></span><br/><em>Figure 11. Abstiming error difference maps between GloFAS v4.0 and v3.1 simulations (top row) and cumulative distributions of timing error for both v4.0 and v3.1 (bottom row). Using all all points (1st column), using only calibration points for both models without larger reservoir or lake influence (2nd column) and non-calibration points for both models without larger reservoir or lake influence (3rd column).</em></span></p></div>
+</div>
+</div>
+</div>
+
+                
+        
+    
+        </div>
+
+                        
+    
+
+
+
+<div id="labels-section" class="pageSection group">
+    <div class="labels-section-content content-column" entityid="340778958" entitytype="page">
+	<div class="labels-content">
+		
+    <ul class="label-list label-list-right ">
+                    
+        <li class="aui-label " data-label-id="368149305"><a class="aui-label-split-main" href="/label/CEMS/owned-single-by-moi" rel="tag">owned-single-by-moi</a></li>
+            </ul>
+
+    </div>
+</div>
+</div>
+        
+		
+            
+
+
+
+
+            
+        
+
+
+
+
+
+
+
+
+                        
+    
+<div id="comments-section" class="pageSection group">
+        
+    
+
+
+
+</div>
+        
+
+
+                
+    
+            
+</div>
+
+    
+
+    
+
+
+
+
+    
+    
+
+    
+    
+    
+
+
+    
+<div id="space-tools-web-items" class="hidden">
+                <div data-label="Overview" data-href="/spaces/viewspacesummary.action?key=CEMS">Overview</div>
+            <div data-label="Community Forums" data-href="/plugins/forums/config/space/spaceForumList.action?key=CEMS">Community Forums</div>
+            <div data-label="Content Tools" data-href="/pages/reorderpages.action?key=CEMS">Content Tools</div>
+    </div>
+        
+
+
+
+            </main><!-- \#main -->
+            
+    
+    
+        
+            
+            
+
+<div id="footer" role="contentinfo">
+    <section class="footer-body">
+
+                                                    
+        
+
+        <ul id="poweredby">
+            <li class="noprint">Powered by <a href="https://www.atlassian.com/software/confluence" class="hover-footer-link" rel="nofollow">Atlassian Confluence</a> <span id='footer-build-information'>8.5.27</span> <span id='footer-cluster-node'>(confluence-1: 546752f1)</span></li>
+            <li class="print-only">Printed by Atlassian Confluence 8.5.27</li>
+            <li class="noprint"><a href="https://support.atlassian.com/confluence-server/" class="hover-footer-link" rel="nofollow">Report a bug</a></li>
+            <li class="noprint"><a href="https://www.atlassian.com/company" class="hover-footer-link" rel="nofollow">Atlassian News</a></li>
+        </ul>
+
+        
+
+        <div id="footer-logo"><a href="https://www.atlassian.com/" rel="nofollow">Atlassian</a></div>
+
+                    
+        
+    </section>
+</div>
+
+    
+</div>
+
+</div><!-- \#full-height-container -->
+</div><!-- \#page -->
+
+    <span style="display:none;" id="confluence-server-performance">{"serverDuration": 478, "requestCorrelationId": "2f11545511192c79"}</span>
+</body>
+</html>
+    

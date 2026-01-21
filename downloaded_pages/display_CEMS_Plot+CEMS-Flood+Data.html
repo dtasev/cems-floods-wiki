@@ -1,0 +1,1424 @@
+    
+
+<!DOCTYPE html>
+<html lang="en-GB" >
+<head>
+                            <title>Plot CEMS-Flood Data - Copernicus Emergency Management Service - CEMS - ECMWF Confluence Wiki</title>
+    
+        
+
+                        
+    
+                        
+    
+
+                
+    
+    <meta http-equiv="X-UA-Compatible" content="IE=EDGE,chrome=IE7">
+<meta charset="UTF-8">
+<meta id="confluence-context-path" name="confluence-context-path" content="">
+<meta id="confluence-base-url" name="confluence-base-url" content="https://confluence.ecmwf.int">
+
+    <meta id="atlassian-token" name="atlassian-token" content="d6a3f286b0919a8ddc92d60910cfb9e5793f64c6">
+
+<meta id="confluence-cluster-node-id" name="confluence-cluster-node-id" value="546752f1">
+<meta id="confluence-cluster-node-name" name="confluence-cluster-node-name" value="confluence-1">
+
+<meta id="confluence-space-key" name="confluence-space-key" content="CEMS">
+<script type="text/javascript">
+        var contextPath = '';
+</script>
+
+    
+
+    <meta name="confluence-request-time" content="1768993695269">
+        
+    
+        
+            <meta name="ajs-use-keyboard-shortcuts" content="true">
+            <meta name="ajs-is-confluence-admin" content="false">
+            <meta name="ajs-connection-timeout" content="10000">
+            <meta name="ajs-k15t-cxp-pdf-native-export-available" content="false">
+            <script type="text/x-template" title="gliffy-webpanel-footer">
+        <div class="gliffy-webpanel-footer"><span></span></div>
+</script>
+
+
+            <style>.ia-fixed-sidebar, .ia-splitter-left {width: 285px;}.theme-default .ia-splitter #main {margin-left: 285px;}.ia-fixed-sidebar {visibility: hidden;}</style>
+            <meta name="ajs-discovered-plugin-features" content="$discoveredList">
+            <meta name="ajs-keyboardshortcut-hash" content="e04d7479382a33f846ca5f97f7044308">
+            <meta id="team-calendars-has-jira-link" content="true">
+            <meta name="ajs-team-calendars-display-time-format" content="displayTimeFormat12">
+            <meta id="team-calendars-display-week-number" content="false">
+            <meta id="team-calendars-user-timezone" content="Etc/UTC">
+            <script type="text/x-template" id="team-calendars-messages" title="team-calendars-messages"><fieldset class="i18n hidden"><input type="hidden" name="calendar3.month.long.july" value="July"><input type="hidden" name="calendar3.day.short.wednesday" value="Wed"><input type="hidden" name="calendar3.day.short.thursday" value="Thu"><input type="hidden" name="calendar3.month.short.march" value="Mar"><input type="hidden" name="calendar3.month.long.april" value="April"><input type="hidden" name="calendar3.month.long.october" value="October"><input type="hidden" name="calendar3.month.long.august" value="August"><input type="hidden" name="calendar3.month.short.july" value="Jul"><input type="hidden" name="calendar3.month.short.may" value="May"><input type="hidden" name="calendar3.month.short.november" value="Nov"><input type="hidden" name="calendar3.day.long.friday" value="Friday"><input type="hidden" name="calendar3.day.long.sunday" value="Sunday"><input type="hidden" name="calendar3.day.long.saturday" value="Saturday"><input type="hidden" name="calendar3.month.short.april" value="Apr"><input type="hidden" name="calendar3.day.long.wednesday" value="Wednesday"><input type="hidden" name="calendar3.month.long.december" value="December"><input type="hidden" name="calendar3.month.short.october" value="Oct"><input type="hidden" name="calendar3.day.long.monday" value="Monday"><input type="hidden" name="calendar3.month.short.june" value="Jun"><input type="hidden" name="calendar3.day.short.monday" value="Mon"><input type="hidden" name="calendar3.day.short.tuesday" value="Tue"><input type="hidden" name="calendar3.day.short.saturday" value="Sat"><input type="hidden" name="calendar3.month.long.march" value="March"><input type="hidden" name="calendar3.month.long.june" value="June"><input type="hidden" name="calendar3.month.short.february" value="Feb"><input type="hidden" name="calendar3.month.short.august" value="Aug"><input type="hidden" name="calendar3.month.short.december" value="Dec"><input type="hidden" name="calendar3.day.short.sunday" value="Sun"><input type="hidden" name="calendar3.month.long.february" value="February"><input type="hidden" name="calendar3.day.long.tuesday" value="Tuesday"><input type="hidden" name="calendar3.month.long.may" value="May"><input type="hidden" name="calendar3.month.long.september" value="September"><input type="hidden" name="calendar3.month.long.november" value="November"><input type="hidden" name="calendar3.month.short.january" value="Jan"><input type="hidden" name="calendar3.month.short.september" value="Sept"><input type="hidden" name="calendar3.day.long.thursday" value="Thursday"><input type="hidden" name="calendar3.month.long.january" value="January"><input type="hidden" name="calendar3.day.short.friday" value="Fri"></fieldset></script>
+            <meta name="ajs-emojis-allow-current-user-upload-emojis" content="true">
+<meta name="ajs-emojis-max-upload-file-size" content="1">
+
+            <meta name="ajs-k15t-cxp-word-native-export-available" content="false">
+            
+    
+    
+            <meta name="ajs-page-title" content="Plot CEMS-Flood Data">
+            <meta name="ajs-latest-published-page-title" content="Plot CEMS-Flood Data">
+            <meta name="ajs-space-name" content="Copernicus Emergency Management Service - CEMS">
+            <meta name="ajs-page-id" content="242067485">
+            <meta name="ajs-latest-page-id" content="242067485">
+            <meta name="ajs-content-type" content="page">
+            <meta name="ajs-parent-page-title" content="Working with CEMS-Flood Data">
+            <meta name="ajs-parent-page-id" content="242067479">
+            <meta name="ajs-space-key" content="CEMS">
+            <meta name="ajs-max-number-editors" content="12">
+            <meta name="ajs-macro-placeholder-timeout" content="5000">
+            <meta name="ajs-jira-metadata-count" content="-1">
+            <meta name="ajs-from-page-title" content="">
+            <meta name="ajs-can-remove-page" content="false">
+            <meta name="ajs-can-remove-page-hierarchy" content="false">
+            <meta name="ajs-browse-page-tree-mode" content="view">
+            <meta name="ajs-shared-drafts" content="true">
+            <meta name="ajs-context-path" content="">
+            <meta name="ajs-base-url" content="https://confluence.ecmwf.int">
+            <meta name="ajs-version-number" content="8.5.27">
+            <meta name="ajs-build-number" content="9012">
+            <meta name="ajs-remote-user" content="">
+            <meta name="ajs-remote-user-key" content="">
+            <meta name="ajs-remote-user-has-licensed-access" content="false">
+            <meta name="ajs-remote-user-has-browse-users-permission" content="false">
+            <meta name="ajs-current-user-fullname" content="">
+            <meta name="ajs-current-user-avatar-uri-reference" content="/images/icons/profilepics/anonymous.svg">
+            <meta name="ajs-static-resource-url-prefix" content="">
+            <meta name="ajs-global-settings-attachment-max-size" content="240857593">
+            <meta name="ajs-global-settings-quick-search-enabled" content="true">
+            <meta name="ajs-user-locale" content="en_GB">
+            <meta name="ajs-user-timezone-offset" content="0">
+            <meta name="ajs-enabled-dark-features" content="com.atlassian.profiling.ita.metrics.deny,confluence.in.product.diagnostics.deny,site-wide.shared-drafts,site-wide.synchrony,clc.quick.create,confluence.view.edit.transition,cql.search.screen,confluence-inline-comments-resolved,http.session.registrar,nps.survey.inline.dialog,confluence.efi.onboarding.new.templates,atlassian.cdn.static.assets,pdf-preview,previews.sharing,previews.versions,file-annotations,confluence.efi.onboarding.rich.space.content,collaborative-audit-log,confluence.reindex.improvements,previews.conversion-service,editor.ajax.save,crowd.sync.nested.groups.group.membership.changes.batching.enabled,read.only.mode,graphql,previews.trigger-all-file-types,atlassian.authentication.sso.fallback.to.cached.user.when.operation.failed,attachment.extracted.text.extractor,lucene.caching.filter,confluence.table.resizable,notification.batch,previews.sharing.pushstate,confluence-inline-comments-rich-editor,tc.tacca.dacca,topicEventPublisher,confluence.reindex.audit,site-wide.synchrony.opt-in,atlassian.webresource.twophase.js.i18n.disabled,confluence.denormalisedpermissions,file-annotations.likes,gatekeeper-ui-v2,v2.content.name.searcher,confluence.search.improvements.ranking,crowd.event.transformer.directory.manager.cache,mobile.supported.version,confluence.reindex.spaces,confluence.fast-xml-backup-restore,pulp,crowd.sync.delete.user.memberships.batching.enabled,confluence-inline-comments,confluence-inline-comments-dangling-comment,quick-reload-inline-comments-flags,confluence.retention.rules">
+            <meta name="ajs-atl-token" content="d6a3f286b0919a8ddc92d60910cfb9e5793f64c6">
+            <meta name="ajs-confluence-flavour" content="VANILLA">
+            <meta name="ajs-user-date-pattern" content="dd MMM yyyy">
+            <meta name="ajs-access-mode" content="READ_WRITE">
+            <meta name="ajs-render-mode" content="READ_WRITE">
+            <meta name="ajs-same-site-cookie-default-policy" content="Lax">
+            <meta name="ajs-date.format" content="MMM dd, yyyy">
+    
+    <link rel="shortcut icon" href="/s/-669eyn/9012/5nz6x6/124/_/favicon.ico">
+    <link rel="icon" type="image/x-icon" href="/s/-669eyn/9012/5nz6x6/124/_/favicon.ico">
+
+<link rel="search" type="application/opensearchdescription+xml" href="/opensearch/osd.action" title="ECMWF Confluence Wiki"/>
+    
+                    
+            <meta name="ajs-create-issue-metadata-show-discovery" content="false">
+            
+
+    <script>
+window.WRM=window.WRM||{};window.WRM._unparsedData=window.WRM._unparsedData||{};window.WRM._unparsedErrors=window.WRM._unparsedErrors||{};
+WRM._unparsedData["com.atlassian.confluence.plugins.confluence-license-banner:confluence-license-banner-resources.license-details"]="{\u0022daysBeforeLicenseExpiry\u0022:0,\u0022daysBeforeMaintenanceExpiry\u0022:0,\u0022showLicenseExpiryBanner\u0022:false,\u0022showMaintenanceExpiryBanner\u0022:false,\u0022renewUrl\u0022:null,\u0022salesUrl\u0022:null}";
+WRM._unparsedData["com.onresolve.confluence.groovy.groovyrunner:pluginInfoSettingsWebResources.settings-data-provider"]="{\u0022helpBaseUrl\u0022:\u0022https://docs.adaptavist.com/sr4c/8.21.0/\u0022,\u0022pluginVersion\u0022:\u00228.21.0\u0022,\u0022buildNumber\u0022:19288,\u0022appKey\u0022:\u0022com.onresolve.confluence.groovy.groovyrunner\u0022,\u0022animationsEnabled\u0022:true,\u0022staticResourcePrefix\u0022:\u0022/s/-669eyn/9012/5nz6x6/_\u0022,\u0022editorSettings\u0022:{\u0022miniMapEnabled\u0022:true,\u0022hapiLinterEnabled\u0022:true}}";
+WRM._unparsedData["com.atlassian.applinks.applinks-plugin:applinks-common-exported.applinks-types"]="{\u0022crowd\u0022:\u0022Crowd\u0022,\u0022confluence\u0022:\u0022Confluence\u0022,\u0022fecru\u0022:\u0022FishEye / Crucible\u0022,\u0022stash\u0022:\u0022Stash\u0022,\u0022jiraMobile\u0022:\u0022Jira DC Mobile Application\u0022,\u0022jira\u0022:\u0022Jira\u0022,\u0022refapp\u0022:\u0022Reference Application\u0022,\u0022bamboo\u0022:\u0022Bamboo\u0022,\u0022confluenceMobile\u0022:\u0022Confluence DC Mobile Application\u0022,\u0022generic\u0022:\u0022Generic Application\u0022}";
+WRM._unparsedData["com.atlassian.confluence.plugins.confluence-feature-discovery-plugin:confluence-feature-discovery-plugin-resources.test-mode"]="false";
+WRM._unparsedData["com.onresolve.confluence.groovy.groovyrunner:enhancedSearchWebResources.enhanced-search-settings-data-provider"]="{\u0022enhancedSearchBinocularEnabled\u0022:true,\u0022enhancedSearchSectionMessagesEnabled\u0022:true}";
+WRM._unparsedData["com.atlassian.applinks.applinks-plugin:applinks-common-exported.entity-types"]="{\u0022singular\u0022:{\u0022refapp.charlie\u0022:\u0022Charlie\u0022,\u0022fecru.project\u0022:\u0022Crucible Project\u0022,\u0022fecru.repository\u0022:\u0022FishEye Repository\u0022,\u0022stash.project\u0022:\u0022Stash Project\u0022,\u0022generic.entity\u0022:\u0022Generic Project\u0022,\u0022confluence.space\u0022:\u0022Confluence Space\u0022,\u0022bamboo.project\u0022:\u0022Bamboo Project\u0022,\u0022jira.project\u0022:\u0022Jira Project\u0022},\u0022plural\u0022:{\u0022refapp.charlie\u0022:\u0022Charlies\u0022,\u0022fecru.project\u0022:\u0022Crucible Projects\u0022,\u0022fecru.repository\u0022:\u0022FishEye Repositories\u0022,\u0022stash.project\u0022:\u0022Stash Projects\u0022,\u0022generic.entity\u0022:\u0022Generic Projects\u0022,\u0022confluence.space\u0022:\u0022Confluence Spaces\u0022,\u0022bamboo.project\u0022:\u0022Bamboo Projects\u0022,\u0022jira.project\u0022:\u0022Jira Projects\u0022}}";
+WRM._unparsedData["com.onresolve.confluence.groovy.groovyrunner:web-item-response-renderer.web-item-actions-data-provider"]="[]";
+WRM._unparsedData["com.atlassian.analytics.analytics-client:programmatic-analytics-init.programmatic-analytics-data-provider"]="false";
+WRM._unparsedData["com.atlassian.plugins.atlassian-plugins-webresource-plugin:context-path.context-path"]="\u0022\u0022";
+WRM._unparsedData["com.atlassian.analytics.analytics-client:policy-update-init.policy-update-data-provider"]="false";
+WRM._unparsedData["com.atlassian.applinks.applinks-plugin:applinks-common-exported.authentication-types"]="{\u0022com.atlassian.applinks.api.auth.types.BasicAuthenticationProvider\u0022:\u0022Basic Access\u0022,\u0022com.atlassian.applinks.api.auth.types.TrustedAppsAuthenticationProvider\u0022:\u0022Trusted Applications\u0022,\u0022com.atlassian.applinks.api.auth.types.CorsAuthenticationProvider\u0022:\u0022CORS\u0022,\u0022com.atlassian.applinks.api.auth.types.OAuthAuthenticationProvider\u0022:\u0022OAuth\u0022,\u0022com.atlassian.applinks.api.auth.types.TwoLeggedOAuthAuthenticationProvider\u0022:\u0022OAuth\u0022,\u0022com.atlassian.applinks.api.auth.types.TwoLeggedOAuthWithImpersonationAuthenticationProvider\u0022:\u0022OAuth\u0022}";
+WRM._unparsedData["com.atlassian.confluence.plugins.confluence-search-ui-plugin:confluence-search-ui-plugin-resources.i18n-data"]="{\u0022search.ui.recent.link.text\u0022:\u0022View more recently visited\u0022,\u0022search.ui.search.results.empty\u0022:\u0022We couldn\u0027\u0027t find anything matching \u005C\u0022{0}\u005C\u0022.\u0022,\u0022search.ui.filter.clear.selected\u0022:\u0022Clear selected items\u0022,\u0022search.ui.content.name.search.items.panel.load.all.top.items.button.text\u0022:\u0022Show more app results...\u0022,\u0022search.ui.filter.contributor.button.text\u0022:\u0022Contributor\u0022,\u0022search.ui.filter.space.current.label\u0022:\u0022CURRENT\u0022,\u0022search.ui.clear.input.button.text\u0022:\u0022Clear text\u0022,\u0022search.ui.search.results.clear.button\u0022:\u0022clear your filters.\u0022,\u0022help.search.ui.link.title\u0022:\u0022Search tips\u0022,\u0022search.ui.container.close.text\u0022:\u0022Close\u0022,\u0022search.ui.filter.date.month.text\u0022:\u0022The past month\u0022,\u0022search.ui.infinite.scroll.button.text\u0022:\u0022More results\u0022,\u0022search.ui.filter.date.button.text\u0022:\u0022Date\u0022,\u0022search.ui.filter.date.week.text\u0022:\u0022The past week\u0022,\u0022search.ui.result.subtitle.calendar\u0022:\u0022Team calendar\u0022,\u0022search.ui.filter.date.heading\u0022:\u0022Last modified within\u0022,\u0022search.ui.filter.space.input.label\u0022:\u0022Find spaces...\u0022,\u0022search.ui.generic.error\u0022:\u0022Something went wrong. Refresh the page, or contact your admin if this keeps happening.\u0022,\u0022search.ui.recent.spaces\u0022:\u0022Recent Spaces\u0022,\u0022search.ui.result.subtitle.space\u0022:\u0022Space\u0022,\u0022search.ui.filter.space.category.input.label\u0022:\u0022Find space categories...\u0022,\u0022search.ui.filter.space.archive.label\u0022:\u0022Search archived spaces\u0022,\u0022search.ui.filter.label\u0022:\u0022filter\u0022,\u0022search.ui.filter.date.all.text\u0022:\u0022Any time\u0022,\u0022search.ui.filter.date.hour.text\u0022:\u0022The past day\u0022,\u0022search.ui.filters.heading\u0022:\u0022Filter by\u0022,\u0022search.ui.filter.label.input.label\u0022:\u0022Find labels...\u0022,\u0022search.ui.recent.items.anonymous\u0022:\u0022Start exploring. Your search results will appear here.\u0022,\u0022search.ui.input.label\u0022:\u0022Search\u0022,\u0022search.ui.input.aria.label\u0022:\u0022Search, when you type, your results will be displayed below.\u0022,\u0022search.ui.search.result\u0022:\u0022{0,choice,1#{0} search result|1\u003c{0} search results}\u0022,\u0022search.ui.filter.label.button.text\u0022:\u0022Label\u0022,\u0022search.ui.container.clear.ariaLabel\u0022:\u0022Clear\u0022,\u0022search.ui.input.alert\u0022:\u0022Hit enter to search\u0022,\u0022search.ui.filter.no.result.text\u0022:\u0022We can\u0027\u0027t find anything matching your search\u0022,\u0022search.ui.result.subtitle.user\u0022:\u0022User profile\u0022,\u0022search.ui.filter.contributor.input.label\u0022:\u0022Find people...\u0022,\u0022search.ui.filter.content.type.button.text\u0022:\u0022Type\u0022,\u0022search.ui.filter.date.year.text\u0022:\u0022The past year\u0022,\u0022search.ui.advanced.search.link.text\u0022:\u0022Advanced search\u0022,\u0022search.ui.filter.space.button.text\u0022:\u0022Space\u0022,\u0022search.ui.search.results.clear.line2\u0022:\u0022Try a different search term or\u0022,\u0022search.ui.filter.space.category.button.text\u0022:\u0022Space category\u0022,\u0022search.ui.search.results.clear.line1\u0022:\u0022We couldn\u0027\u0027t find anything matching your search.\u0022,\u0022search.ui.content.name.search.items.panel.load.all.top.items.admin.button.text\u0022:\u0022Show more settings and app results...\u0022,\u0022search.ui.recent.pages\u0022:\u0022Recently visited\u0022,\u0022search.ui.search.result.anonymous\u0022:\u0022{0,choice,1#{0} search result|1\u003c{0} search results}. Have an account? {1}Log in{2} to expand your search.\u0022,\u0022search.ui.recent.items.empty\u0022:\u0022Start exploring. Pages and spaces you\u0027\u0027ve visited recently will appear here.\u0022,\u0022search.ui.filter.space.init.heading\u0022:\u0022recent spaces\u0022}";
+WRM._unparsedData["com.atlassian.confluence.plugins.synchrony-interop:synchrony-status-banner-loader.synchrony-status"]="false";
+WRM._unparsedData["com.atlassian.applinks.applinks-plugin:applinks-common-exported.applinks-help-paths"]="{\u0022entries\u0022:{\u0022applinks.docs.root\u0022:\u0022https://confluence.atlassian.com/display/APPLINKS-091/\u0022,\u0022applinks.docs.diagnostics.troubleshoot.sslunmatched\u0022:\u0022SSL+and+application+link+troubleshooting+guide\u0022,\u0022applinks.docs.diagnostics.troubleshoot.oauthsignatureinvalid\u0022:\u0022OAuth+troubleshooting+guide\u0022,\u0022applinks.docs.diagnostics.troubleshoot.oauthtimestamprefused\u0022:\u0022OAuth+troubleshooting+guide\u0022,\u0022applinks.docs.delete.entity.link\u0022:\u0022Create+links+between+projects\u0022,\u0022applinks.docs.adding.application.link\u0022:\u0022Link+Atlassian+applications+to+work+together\u0022,\u0022applinks.docs.administration.guide\u0022:\u0022Application+Links+Documentation\u0022,\u0022applinks.docs.oauth.security\u0022:\u0022OAuth+security+for+application+links\u0022,\u0022applinks.docs.troubleshoot.application.links\u0022:\u0022Troubleshoot+application+links\u0022,\u0022applinks.docs.diagnostics.troubleshoot.unknownerror\u0022:\u0022Network+and+connectivity+troubleshooting+guide\u0022,\u0022applinks.docs.configuring.auth.trusted.apps\u0022:\u0022Configuring+Trusted+Applications+authentication+for+an+application+link\u0022,\u0022applinks.docs.diagnostics.troubleshoot.authlevelunsupported\u0022:\u0022OAuth+troubleshooting+guide\u0022,\u0022applinks.docs.diagnostics.troubleshoot.ssluntrusted\u0022:\u0022SSL+and+application+link+troubleshooting+guide\u0022,\u0022applinks.docs.diagnostics.troubleshoot.unknownhost\u0022:\u0022Network+and+connectivity+troubleshooting+guide\u0022,\u0022applinks.docs.delete.application.link\u0022:\u0022Link+Atlassian+applications+to+work+together\u0022,\u0022applinks.docs.adding.project.link\u0022:\u0022Configuring+Project+links+across+Applications\u0022,\u0022applinks.docs.link.applications\u0022:\u0022Link+Atlassian+applications+to+work+together\u0022,\u0022applinks.docs.diagnostics.troubleshoot.oauthproblem\u0022:\u0022OAuth+troubleshooting+guide\u0022,\u0022applinks.docs.diagnostics.troubleshoot.migration\u0022:\u0022Update+application+links+to+use+OAuth\u0022,\u0022applinks.docs.relocate.application.link\u0022:\u0022Link+Atlassian+applications+to+work+together\u0022,\u0022applinks.docs.administering.entity.links\u0022:\u0022Create+links+between+projects\u0022,\u0022applinks.docs.upgrade.application.link\u0022:\u0022OAuth+security+for+application+links\u0022,\u0022applinks.docs.diagnostics.troubleshoot.connectionrefused\u0022:\u0022Network+and+connectivity+troubleshooting+guide\u0022,\u0022applinks.docs.configuring.auth.oauth\u0022:\u0022OAuth+security+for+application+links\u0022,\u0022applinks.docs.insufficient.remote.permission\u0022:\u0022OAuth+security+for+application+links\u0022,\u0022applinks.docs.configuring.application.link.auth\u0022:\u0022OAuth+security+for+application+links\u0022,\u0022applinks.docs.diagnostics\u0022:\u0022Application+links+diagnostics\u0022,\u0022applinks.docs.configured.authentication.types\u0022:\u0022OAuth+security+for+application+links\u0022,\u0022applinks.docs.adding.entity.link\u0022:\u0022Create+links+between+projects\u0022,\u0022applinks.docs.diagnostics.troubleshoot.unexpectedresponse\u0022:\u0022Network+and+connectivity+troubleshooting+guide\u0022,\u0022applinks.docs.configuring.auth.basic\u0022:\u0022Configuring+Basic+HTTP+Authentication+for+an+Application+Link\u0022,\u0022applinks.docs.diagnostics.troubleshoot.authlevelmismatch\u0022:\u0022OAuth+troubleshooting+guide\u0022}}";
+if(window.WRM._dataArrived)window.WRM._dataArrived();</script>
+<link rel="stylesheet" href="/s/9209a9a3e59ab59605bc9ac817086224-CDN/-669eyn/9012/5nz6x6/a457db8c1e38eaf16523a263cbba0733/_/download/contextbatch/css/_super,-com.atlassian.plugins.atlassian-plugins-webresource-rest:data-collector-perf-observer/batch.css" data-wrm-key="_super,-com.atlassian.plugins.atlassian-plugins-webresource-rest:data-collector-perf-observer" data-wrm-batch-type="context" media="all">
+<link rel="stylesheet" href="/s/4467e4fcbca67a7b657822babb0a03da-CDN/-669eyn/9012/5nz6x6/2a6743a9941d117dc3194635cfdd3964/_/download/contextbatch/css/atl.confluence.plugins.pagetree-desktop,main,viewcontent,atl.general,page,atl.comments,-_super/batch.css?cefp_collab_enabled=true&amp;cefp_ed_perm=false&amp;cefp_is_admin=false&amp;highlightactions=true&amp;hostenabled=true" data-wrm-key="atl.confluence.plugins.pagetree-desktop,main,viewcontent,atl.general,page,atl.comments,-_super" data-wrm-batch-type="context" media="all">
+<link rel="stylesheet" href="/s/4467e4fcbca67a7b657822babb0a03da-CDN/-669eyn/9012/5nz6x6/2a6743a9941d117dc3194635cfdd3964/_/download/contextbatch/css/atl.confluence.plugins.pagetree-desktop,main,viewcontent,atl.general,page,atl.comments,-_super/batch.css?cefp_collab_enabled=true&amp;cefp_ed_perm=false&amp;cefp_is_admin=false&amp;highlightactions=true&amp;hostenabled=true&amp;media=print" media="print" data-wrm-key="atl.confluence.plugins.pagetree-desktop,main,viewcontent,atl.general,page,atl.comments,-_super" data-wrm-batch-type="context">
+<link rel="stylesheet" href="/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-669eyn/9012/5nz6x6/7.2.4/_/download/batch/com.adaptavist.confluence.contentFormattingMacros:aui-message-resources/com.adaptavist.confluence.contentFormattingMacros:aui-message-resources.css" data-wrm-key="com.adaptavist.confluence.contentFormattingMacros:aui-message-resources" data-wrm-batch-type="resource" media="all">
+<link rel="stylesheet" href="/s/-669eyn/9012/5nz6x6/3/_/styles/colors.css?spaceKey=CEMS" media="all">
+<script data-wrm-key="com.atlassian.plugins.atlassian-plugins-webresource-rest:data-collector-perf-observer" data-wrm-batch-type="resource" data-initially-rendered>
+!function(){"use strict";if("PerformanceObserver"in window){const e=[];window.__observedResources=e;const r=e=>"script"===e?"script":"css";new PerformanceObserver((n=>{n.getEntries().filter((({initiatorType:e,name:r})=>{const n="script"===e||((e,r)=>"link"===e&&"css"===new URL(r).pathname.split(".").pop())(e,r),i=new URL(location.href).origin===new URL(r).origin;return n&&i})).forEach((({name:n,transferSize:i,encodedBodySize:s,initiatorType:o})=>{e.push([i,s,n,r(o)])}))})).observe({type:"resource"})}}();
+
+</script>
+<script src="/s/3c97c2ee298ff2ecb825cb18c387d526-CDN/-669eyn/9012/5nz6x6/a457db8c1e38eaf16523a263cbba0733/_/download/contextbatch/js/_super,-com.atlassian.plugins.atlassian-plugins-webresource-rest:data-collector-perf-observer/batch.js?locale=en-GB" data-wrm-key="_super,-com.atlassian.plugins.atlassian-plugins-webresource-rest:data-collector-perf-observer" data-wrm-batch-type="context" data-initially-rendered></script>
+<script src="/s/35582587e4a8a5d24e66448bd8a8129a-CDN/-669eyn/9012/5nz6x6/2a6743a9941d117dc3194635cfdd3964/_/download/contextbatch/js/atl.confluence.plugins.pagetree-desktop,main,viewcontent,atl.general,page,atl.comments,-_super/batch.js?cefp_collab_enabled=true&amp;cefp_ed_perm=false&amp;cefp_is_admin=false&amp;highlightactions=true&amp;hostenabled=true&amp;locale=en-GB" data-wrm-key="atl.confluence.plugins.pagetree-desktop,main,viewcontent,atl.general,page,atl.comments,-_super" data-wrm-batch-type="context" data-initially-rendered></script>
+<script src="/s/d41d8cd98f00b204e9800998ecf8427e-CDN/-669eyn/9012/5nz6x6/7.2.4/_/download/batch/com.adaptavist.confluence.contentFormattingMacros:aui-message-resources/com.adaptavist.confluence.contentFormattingMacros:aui-message-resources.js" data-wrm-key="com.adaptavist.confluence.contentFormattingMacros:aui-message-resources" data-wrm-batch-type="resource" data-initially-rendered></script>
+<script type="module">WRM.requireLazily(["wr!com.atlassian.plugins.atlassian-plugins-webresource-rest:data-collector-async"])</script>
+    
+
+        
+    
+
+        
+        <meta name="ajs-site-title" content="ECMWF Confluence Wiki" />
+            
+    <!-- Google Tag Manager -->
+<noscript>
+<iframe src="//www.googletagmanager.com/ns.html?id=GTM-P5T597" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-P5T597');</script>
+<!-- End Google Tag Manager -->
+
+    
+                <link rel="canonical" href="https://confluence.ecmwf.int/display/CEMS/Plot+CEMS-Flood+Data">
+        <link rel="shortlink" href="https://confluence.ecmwf.int/x/HahtDg">
+    <meta name="wikilink" content="[CEMS:Plot CEMS-Flood Data]">
+    <meta name="page-version" content="59">
+    <meta name="ajs-page-version" content="59">
+
+</head>
+
+    
+<body      id="com-atlassian-confluence" class="theme-default  aui-layout aui-theme-default">
+
+        
+            <div id='stp-licenseStatus-banner'></div>
+    <div id="page">
+<div id="full-height-container">
+    <div id="header-precursor">
+        <div class="cell">
+            
+                            </div>
+    </div>
+        
+
+
+
+
+
+<header id="header" role="banner">
+            <a class="aui-skip-link" href="https://confluence.ecmwf.int/login.action?os_destination=%2Fdisplay%2FCEMS%2FPlot%252BCEMS-Flood%252BData" tabindex="1">Log in</a>
+        <nav class="aui-header aui-dropdown2-trigger-group" aria-label="Site"><div class="aui-header-inner"><div class="aui-header-before"><button class=" aui-dropdown2-trigger app-switcher-trigger aui-dropdown2-trigger-arrowless" aria-controls="app-switcher" aria-haspopup="true" role="button" data-aui-trigger href="#app-switcher"><span class="aui-icon aui-icon-small aui-iconfont-appswitcher">Linked Applications</span></button><div id="app-switcher" class="aui-dropdown2 aui-style-default" role="menu" hidden data-is-user-admin="false" data-is-switcher="true"><div class="app-switcher-loading">Loading&hellip;</div></div></div><div class="aui-header-primary"><span id="logo" class="aui-header-logo aui-header-logo-custom"><a href="/" aria-label="Go to home page"><img src="/download/attachments/425986/atl.site.logo?version=7&amp;modificationDate=1663254847993&amp;api=v2" alt="ECMWF Confluence Wiki" /></a></span><ul class="aui-nav">
+                            <li>
+            
+    
+        
+<a  id="space-directory-link" href="/spacedirectory/view.action"  class=" aui-nav-imagelink"   title="Spaces">
+            <span>Spaces</span>
+    </a>
+        </li>
+                                <li class="aui-buttons">
+            </li>
+</ul>
+</div><div class="aui-header-secondary"><ul class="aui-nav">
+                        <li>
+        <div id="search-ui" class="aui-quicksearch dont-default-focus header-quicksearch"><button id="quick-search-query-button" aria-label="Search" aria-haspopup= "dialog" aria-controls="search_drawer" ></button><input id="quick-search-query" title="Search" aria-label="Search" placeholder="Search" type="text" aria-haspopup= "dialog" aria-controls="search_drawer" /><div id="quick-search-alert" role="alert">Hit enter to search</div><aui-spinner size="small"></aui-spinner></div>
+    </li>
+        <li>
+            
+        <a id="help-menu-link" role="button" class="aui-nav-link aui-dropdown2-trigger aui-dropdown2-trigger-arrowless" href="#" aria-haspopup="true" aria-owns="help-menu-link-content" title="Help">
+        <span class="aui-icon aui-icon-small aui-iconfont-question-filled">Help</span>
+    </a>
+    <nav id="help-menu-link-content" class="aui-dropdown2 aui-style-default" >
+                    <div class="aui-dropdown2-section">
+                                    <strong></strong>
+                                <ul role="menu"
+                     role="menu"                    aria-label="Help"                    id="help-menu-link-pages"                    class="aui-list-truncate section-pages first">
+                                            <li role="presentation">
+        
+            
+<a role="menuitem"  id="confluence-help-link" href="https://docs.atlassian.com/confluence/docs-85/" class="    "      title="Visit the Confluence documentation home"  target="_blank"
+>
+        Online Help
+</a>
+</li>
+                                            <li role="presentation">
+    
+                
+<a role="menuitem"  id="keyboard-shortcuts-link" href="#" class="    "      title="View available keyboard shortcuts" >
+        Keyboard Shortcuts
+</a>
+</li>
+                                            <li role="presentation">
+    
+            
+<a role="menuitem"  id="feed-builder-link" href="/dashboard/configurerssfeed.action" class="    "      title="Create your custom RSS feed." >
+        Feed Builder
+</a>
+</li>
+                                            <li role="presentation">
+    
+            
+<a role="menuitem"  id="whats-new-menu-link" href="https://confluence.atlassian.com/display/DOC/Confluence+8.5+Release+Notes" class="    "      title="" >
+        What’s new
+</a>
+</li>
+                                            <li role="presentation">
+    
+                
+<a role="menuitem"  id="gadget-directory-link" href="#" class="   user-item administration-link "      title="Browse gadgets provided by Confluence" >
+        Available Gadgets
+</a>
+</li>
+                                            <li role="presentation">
+    
+            
+<a role="menuitem"  id="confluence-about-link" href="/aboutconfluencepage.action" class="    "      title="Get more information about Confluence" >
+        About Confluence
+</a>
+</li>
+                                    </ul>
+            </div>
+            </nav>
+    
+    </li>
+        <li>
+                
+    
+    </li>
+        <li>
+            
+    </li>
+        <li>
+                                            <li>
+        
+            
+<a role="menuitem"  id="login-link" href="/login.action?os_destination=%2Fdisplay%2FCEMS%2FPlot%252BCEMS-Flood%252BData" class="   user-item login-link "      title="" >
+        Log in
+</a>
+</li>
+                        
+    </li>
+    </ul>
+</div></div><!-- .aui-header-inner--><aui-header-end></aui-header-end></nav><!-- .aui-header -->
+    <br class="clear">
+</header>
+    
+
+    
+    	<div class="ia-splitter">
+    		<div class="ia-splitter-left">
+    			<div class="ia-fixed-sidebar" role="complementary" aria-label=sidebar>
+                                            
+                            <div class="acs-side-bar ia-scrollable-section"><div class="acs-side-bar-space-info tipsy-enabled" data-configure-tooltip="Edit space details"><div class="avatar"><div class="space-logo" data-key="CEMS" data-name="Copernicus Emergency Management Service - CEMS" data-entity-type="confluence.space"><div class="avatar-img-container"><div class="avatar-img-wrapper"><a href="/display/CEMS/Copernicus+Emergency+Management+Service+-+CEMS+Home" title="Copernicus Emergency Management Service - CEMS"><img class="avatar-img" src="/download/attachments/235634505/CEMS?version=1&amp;modificationDate=1669723080550&amp;api=v2" alt="Copernicus Emergency Management Service - CEMS"></a></div></div></div></div><div class="space-information-container"><div class="name"><a href="/display/CEMS/Copernicus+Emergency+Management+Service+-+CEMS+Home" title="Copernicus Emergency Management Service - CEMS">Copernicus Emergency Management Service - CEMS</a></div><div class="flyout-handle icon aui-icon aui-icon-small aui-iconfont-edit"></div></div></div><div class="acs-side-bar-content"><div class="acs-nav-wrapper"><div class="acs-nav" data-has-create-permission="false" data-quick-links-state="null" data-page-tree-state="show" data-nav-type="page-tree"><div class="acs-nav-sections"><div class="main-links-section "><ul class="acs-nav-list"><li class="acs-nav-item wiki current-item" aria-current="true" data-collector-key="spacebar-pages"><a class="acs-nav-item-link tipsy-enabled" href="/collector/pages.action?key=CEMS" data-collapsed-tooltip="Pages"><span class="icon"></span><span class="acs-nav-item-label">Pages</span></a></li></ul></div><div class="quick-links-wrapper"></div></div></div></div><div class="ia-secondary-container tipsy-enabled" data-tree-type="page-tree"><div class="ia-secondary-header"><h2 class="ia-secondary-header-title page-tree"><span class="icon"></span><span class="label">Page tree</span></h2></div><div class="ia-secondary-content"><div class="plugin_pagetree conf-macro output-inline" data-hasbody="false" data-macro-name="pagetree">
+
+        
+        
+    <ul role="list" class="plugin_pagetree_children_list plugin_pagetree_children_list_noleftspace">
+        <div class="plugin_pagetree_children">
+        </div>
+    </ul>
+
+    <fieldset class="hidden">
+        <input type="hidden" name="treeId" value=""/>
+        <input type="hidden" name="treeRequestId" value="/plugins/pagetree/naturalchildren.action?decorator=none&amp;excerpt=false&amp;sort=position&amp;reverse=false&amp;disableLinks=false&amp;expandCurrent=true&amp;placement=sidebar"/>
+        <input type="hidden" name="treePageId" value="242067485"/>
+
+        <input type="hidden" name="noRoot" value="false"/>
+        <input type="hidden" name="rootPageId" value="235634506"/>
+
+        <input type="hidden" name="rootPage" value=""/>
+        <input type="hidden" name="startDepth" value="0"/>
+        <input type="hidden" name="spaceKey" value="CEMS"/>
+
+        <input type="hidden" name="i18n-pagetree.loading" value="Loading..."/>
+        <input type="hidden" name="i18n-pagetree.error.permission" value="Unable to load page tree. It seems that you do not have permission to view the root page."/>
+        <input type="hidden" name="i18n-pagetree.eeror.general" value="There was a problem retrieving the page tree. Please check the server log file for more information."/>
+        <input type="hidden" name="loginUrl" value="/login.action?os_destination=%2Fpages%2Fviewpage.action%3FspaceKey%3DCEMS%26title%3DPlot%2BCEMS-Flood%2BData&amp;permissionViolation=true"/>
+        <input type="hidden" name="mobile" value="false"/>
+        <input type="hidden" name="placement" value="sidebar"/>
+
+                <fieldset class="hidden">
+                                                <input type="hidden" name="ancestorId" value="242067479"/>
+                                    <input type="hidden" name="ancestorId" value="242067350"/>
+                                    <input type="hidden" name="ancestorId" value="288346124"/>
+                                    <input type="hidden" name="ancestorId" value="239344446"/>
+                                    <input type="hidden" name="ancestorId" value="235634506"/>
+                                    </fieldset>
+    </fieldset>
+</div></div></div></div><div class="hidden"><a href="/collector/pages.action?key=CEMS" id="space-pages-link"></a><script type="text/x-template" title="logo-config-content"><h2>Space Details</h2><div class="personal-space-logo-hint">Your profile picture is used as the logo for your personal space. <a href="/users/profile/editmyprofilepicture.action" target="_blank">Change your profile picture</a>.</div></script></div></div><div class="space-tools-section"><div id="space-tools-menu-additional-items" class="hidden"><div data-label="Browse pages" data-class="" data-href="/pages/reorderpages.action?key=CEMS">Browse pages</div></div><button id="space-tools-menu-trigger"  class=" aui-dropdown2-trigger aui-button aui-button-subtle tipsy-enabled aui-dropdown2-trigger-arrowless " aria-controls="space-tools-menu" aria-haspopup="true" role="button" data-aui-trigger><span class="aui-icon aui-icon-small aui-iconfont-configure">Configure</span><span class="aui-button-label">Space tools</span><span class="aui-icon "></span></button><div id="space-tools-menu" class="aui-dropdown2 aui-style-default space-tools-dropdown" role="menu" hidden data-aui-alignment="top left"></div><a href="#" role="button" class="expand-collapse-trigger aui-icon aui-icon-small aui-iconfont-chevron-double-left" aria-expanded="true"></a></div>
+                    
+                        			</div>
+    		</div>
+        <!-- \#header -->
+
+            
+    
+        <main role="main" id="main" class=" aui-page-panel">
+                        <div id="main-header">
+                        
+    <div id="navigation" class="content-navigation view" role="region" aria-label="Page tools">
+                    <ul class="ajs-menu-bar">
+                                            
+        <li class="normal ajs-menu-item">
+        <a id="action-menu-link" class="action aui-dropdown2-trigger-arrowless aui-button aui-button-subtle ajs-menu-title aui-dropdown2-trigger" href="#" aria-haspopup="true" aria-label="More options" aria-owns="action-menu" data-container="#navigation">
+            <span>
+                                    <span class="aui-icon aui-icon-small aui-iconfont-more" aria-label="More options"></span>
+                                
+            </span>
+        </a>         <div id="action-menu" class="aui-dropdown2 aui-style-default"  role="menu" aria-labelledby="action-menu-link" >
+                            <div class="aui-dropdown2-section">
+                    <ul  id="action-menu-primary"                          class="section-primary first"                         role="presentation" >
+                                                    <li
+                    role="presentation"
+            >
+
+    
+        
+    
+                                                                        
+    
+    
+            <a  id="view-attachments-link"                href="/pages/viewpageattachments.action?pageId=242067485"
+                rel="nofollow"
+                class="action-view-attachments"
+                 accessKey="t"                 title="View Attachments"                                                 role="menuitem"                >
+
+                        <span>
+                                A<u>t</u>tachments (14)
+            </span>        </a>
+    </li>
+                                                <li
+                    role="presentation"
+            >
+
+    
+        
+    
+                                                                        
+    
+    
+            <a  id="action-view-history-link"                href="/pages/viewpreviousversions.action?pageId=242067485"
+                rel="nofollow"
+                class="action-view-history"
+                                 title=""                                                 role="menuitem"                >
+
+                        <span>
+                                Page History
+            </span>        </a>
+    </li>
+                                        </ul>
+                </div>
+                            <div class="aui-dropdown2-section">
+                    <ul  id="action-menu-secondary"                          class="section-secondary"                         role="presentation" >
+                                                    <li
+                    role="presentation"
+            >
+
+    
+            
+    
+                                                                        
+    
+    
+            <a  id="view-resolved-comments"                href="#"
+                rel="nofollow"
+                class=""
+                                 title=""                                                 role="menuitem"                >
+
+                        <span>
+                                Resolved comments
+            </span>        </a>
+    </li>
+                                                <li
+                    role="presentation"
+            >
+
+    
+        
+    
+                                                                        
+    
+    
+            <a  id="view-page-info-link"                href="/pages/viewinfo.action?pageId=242067485"
+                rel="nofollow"
+                class="action-view-info"
+                                 title=""                                                 role="menuitem"                >
+
+                        <span>
+                                Page Information
+            </span>        </a>
+    </li>
+                                                <li
+                    role="presentation"
+            >
+
+    
+        
+    
+                                                                        
+    
+    
+            <a  id="view-in-hierarchy-link"                href="/pages/reorderpages.action?key=CEMS&amp;openId=242067485#selectedPageInHierarchy"
+                rel="nofollow"
+                class=""
+                                 title=""                                                 role="menuitem"                >
+
+                        <span>
+                                View in Hierarchy
+            </span>        </a>
+    </li>
+                                                <li
+                    role="presentation"
+            >
+
+    
+        
+    
+                                                                        
+    
+    
+            <a  id="action-view-source-link"                href="/plugins/viewsource/viewpagesrc.action?pageId=242067485"
+                rel="nofollow"
+                class="action-view-source popup-link"
+                                 title=""                                                 role="menuitem"                >
+
+                        <span>
+                                View Source
+            </span>        </a>
+    </li>
+                                                <li
+                    role="presentation"
+            >
+
+    
+        
+    
+                                                                        
+    
+    
+            <a  id="action-export-pdf-link"                href="/spaces/flyingpdf/pdfpageexport.action?pageId=242067485"
+                rel="nofollow"
+                class=""
+                                 title=""                                                 role="menuitem"                >
+
+                        <span>
+                                Export to PDF
+            </span>        </a>
+    </li>
+                                                <li
+                    role="presentation"
+            >
+
+    
+        
+    
+                                                                        
+    
+    
+            <a  id="action-export-word-link"                href="/exportword?pageId=242067485"
+                rel="nofollow"
+                class="action-export-word"
+                                 title=""                                                 role="menuitem"                >
+
+                        <span>
+                                Export to Word
+            </span>        </a>
+    </li>
+                                        </ul>
+                </div>
+                            <div class="aui-dropdown2-section">
+                    <ul  id="action-menu-modify"                          class="section-modify"                         role="presentation" >
+                                                    <li
+                    role="presentation"
+            >
+
+    
+        
+    
+                                                                        
+    
+    
+            <a  id="displayed-status-inline-comments"                href="/pages/viewpage.action?pageId=242067485"
+                rel="nofollow"
+                class=""
+                                 title=""                                                 role="menuitem"                >
+
+                        <span>
+                                Hide Inline Comments
+            </span>        </a>
+    </li>
+                                        </ul>
+                </div>
+                    </div>
+    </li>
+            </ul>
+    </div>
+
+            
+            <div id="title-heading" class="pagetitle with-breadcrumbs">
+                
+                                    <div id="breadcrumb-section">
+                        
+    
+    
+    <nav aria-label="Breadcrumbs">
+        <ol id="breadcrumbs">
+                                                            
+                                
+            <li class="first" >
+                                
+                                    <span class=""><a href="/collector/pages.action?key=CEMS">Pages</a></span>
+                                                                                                                                                <li id="ellipsis" title="Show all breadcrumbs"><button class="elipsis-button" aria-label="Show all breadcrumbs"><strong>&#8230;</strong></button></li>
+                                                            
+                                
+            <li class="hidden-crumb" >
+                                
+                                    <span class=""><a href="/display/CEMS/Copernicus+Emergency+Management+Service+-+CEMS+Home">Copernicus Emergency Management Service - CEMS Home</a></span>
+                                                                                                                                        
+                                
+            <li class="hidden-crumb" >
+                                
+                                    <span class=""><a href="/display/CEMS/CEMS-Flood">CEMS-Flood</a></span>
+                                                                                                                                        
+                                
+            <li class="hidden-crumb" >
+                                
+                                    <span class=""><a href="/display/CEMS/CEMS-Flood+User+Guide+Corner">CEMS-Flood User Guide Corner</a></span>
+                                                                                                                                        
+                                
+            <li class="hidden-crumb" >
+                                
+                                    <span class=""><a href="/display/CEMS/CEMS-Flood+Data+User+Guide">CEMS-Flood Data User Guide</a></span>
+                                                                                                                    
+                                
+            <li>
+                                
+                                    <span class=""><a href="/display/CEMS/Working+with+CEMS-Flood+Data">Working with CEMS-Flood Data</a></span>
+                                                                                                    </ol>
+    </nav>
+
+
+                    </div>
+                
+                
+                
+            <div id="page-metadata-banner"><ul class="banner"><li id="system-content-items" class="noprint"><a href="" title="Unrestricted" id="content-metadata-page-restrictions-hidden" class="hidden"></a><a href="/pages/viewpageattachments.action?pageId=242067485&amp;metadataLink=true" title="14 attachments" id="content-metadata-attachments" class="aui-icon aui-icon-small aui-iconfont-attachment"></a></li><li class="page-metadata-item noprinthas-button"  id="content-metadata-jira-wrapper"><a href="" title="" id="content-metadata-jira" class="aui-button aui-button-subtle content-metadata-jira tipsy-disabled hidden"><span>Jira links</span></a></li></ul></div>
+        
+
+                <h1 id="title-text" class="with-breadcrumbs">
+                                                <a href="/display/CEMS/Plot+CEMS-Flood+Data">Plot CEMS-Flood Data</a>
+                                    </h1>
+            </div>
+        </div><!-- \#main-header -->
+        
+        
+
+        <div id="sidebar-container">
+                                                </div><!-- \#sidebar-container -->
+
+        
+    
+
+        
+
+
+
+
+            
+    
+
+                                
+    
+
+    
+    
+        
+    
+    
+                    
+    
+
+    
+
+    
+            
+        
+
+    
+    
+
+    
+            
+        
+
+
+
+    
+<div id="content" class="page view">
+    
+
+
+<div id="action-messages">
+                        </div>
+
+
+
+            <script type="text/x-template" title="searchResultsGrid">
+    <table class="aui">
+        <thead>
+            <tr class="header">
+                <th class="search-result-title">Page Title</th>
+                <th class="search-result-space">Space</th>
+                <th class="search-result-date">Updated</th>
+            </tr>
+        </thead>
+    </table>
+</script>
+<script type="text/x-template" title="searchResultsGridCount">
+    <p class="search-result-count">{0}</p>
+</script>
+<script type="text/x-template" title="searchResultsGridRow">
+    <tr class="search-result">
+        <td class="search-result-title"><a href="{1}" class="content-type-{2}"><span>{0}</span></a></td>
+        <td class="search-result-space"><a class="space" href="/display/{4}/" title="{3}">{3}</a></td>
+        <td class="search-result-date"><span class="date" title="{6}">{5}</span></td>
+    </tr>
+</script>
+        
+    
+            
+
+        
+                            
+    
+
+                    
+
+        
+        <div class="page-metadata">
+    <ul>
+        <li class="page-metadata-modification-info">
+            
+        
+    
+    
+        
+    
+        
+            
+            Created by <span class='author'>     <a href="    /display/~moko
+"
+            aria-label="created by Karen O&amp;#39;Regan"                       class="url fn"
+                            >Karen O&#39;Regan</a></span>, last modified by <span class='editor'>     <a href="    /display/~ecm3644
+"
+            aria-label="modified by Mohamed Azhar"                       class="url fn"
+                            >Mohamed Azhar</a></span> on <a class='last-modified' aria-label='modified on Oct 23, 2024, select to show changes' title='Show changes' href='/pages/diffpagesbyversion.action?pageId=242067485&amp;selectedPageVersions=58&amp;selectedPageVersions=59'>Oct 23, 2024</a>
+            </li>
+    </ul>
+</div>
+        
+                                            
+        <div id="main-content" class="wiki-content">
+                           
+        <div class="contentLayout2">
+<div class="columnLayout single" data-layout="single">
+<div class="cell normal" data-type="normal">
+<div class="innerCell">
+<p style="text-align: right;"><span class="confluence-embedded-file-wrapper image-right-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image image-right" draggable="false" height="145" src="/download/attachments/288346124/GloFAS%20%2B%20EFAS_Aug2023.png?version=1&amp;modificationDate=1694794529127&amp;api=v2" data-image-src="/download/attachments/288346124/GloFAS%20%2B%20EFAS_Aug2023.png?version=1&amp;modificationDate=1694794529127&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348810845" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="GloFAS + EFAS_Aug2023.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="288346124" data-linked-resource-container-version="5" alt=""></span></p></div>
+</div>
+</div>
+<div class="columnLayout single" data-layout="single">
+<div class="cell normal" data-type="normal">
+<div class="innerCell">
+<div class="aui-message contentf-msgbox shadowed aui-message-generic conf-macro output-block" data-hasbody="true" data-macro-name="auimessage">
+    <p class="title">
+                                
+                <span class="aui-icon icon-generic"></span>
+                                        <strong>Important information on CEMS Data Access via CDS</strong>
+            </p>
+    <p></p><p style="text-align: left;">ECMWF has implemented a new state-of-the-art data access infrastructure to host the Climate and Atmospheric Data Stores (CDS and ADS, respectively). All layers of the infrastructure are being modernised: the front-end web interface, the back-end software engine, and the underlying cloud infrastructure hosting the service and core data repositories.</p><p style="text-align: left;">As part of this development, a&nbsp;<strong>new data store</strong>&nbsp;for the&nbsp;<a class="external-link" href="https://emergency.copernicus.eu/" rel="nofollow">Copernicus Emergency Management Service</a>&nbsp;(CEMS) has been created. The&nbsp;<strong>CEMS Early Warning Data Store (EWDS)</strong>&nbsp;will host all the historical and forecast information for floods and forest fires at European and Global levels. Users are encouraged to migrate their accounts and scripts to the new EWDS Beta&nbsp;<strong>before 26 September 2024,</strong>&nbsp;when the system will become operational.</p><p style="text-align: left;">For more information,&nbsp;<strong><a class="external-link" href="https://confluence.ecmwf.int/pages/viewpage.action?pageId=428248687" rel="nofollow">Please read: CEMS Early Warning Data Store (EWDS) coming soon!</a></strong></p><p></p>
+</div><p><br/></p><div class="aui-message contentf-msgbox shadowed aui-message-error conf-macro output-block" data-hasbody="true" data-macro-name="auimessage">
+    <p class="title">
+                                
+                <span class="aui-icon icon-error"></span>
+                                        <strong>Warning</strong>
+            </p>
+    <p></p><p><span style="color: rgb(23,43,77);">Updates to the EWDS documentation are ongoing as the implementation takes place. <strong>Scripts and examples on this page are under review&nbsp;</strong></span><strong>and may not be fully functional yet for the EWDS</strong><span style="color: rgb(23,43,77);">, so please be patient.</span></p><p><span style="color: rgb(23,43,77);">Please&nbsp;<span style="color: rgb(255,0,0);"><strong>send your feedback and/or report any issue/bug</strong></span>&nbsp;you may have encountered while using the new CDS/ADS/EWDS infrastructure by raising an enquiry ticket through our dedicated<span>&nbsp;</span>&nbsp;<a class="external-link" href="https://jira.ecmwf.int/plugins/servlet/desk/portal/1/create/202" rel="nofollow">Support Portal</a>&nbsp;(ECMWF login required) - make sure you select&nbsp;<u><span style="color: rgb(0,51,102);">&quot;Yes&quot;</span></u>&nbsp;to the question&nbsp;<span style="color: rgb(107,119,140);"><u>Is this request related to CDS-beta/ADS-beta/CEMS-EW-beta?<span>&nbsp;</span></u><span style="color: rgb(51,51,51);">on the Support Portal request form - this will help the Support team with triaging enquiries more efficiently.</span></span></span></p><p></p>
+</div><p><br/></p><div class="conf-macro output-block" data-hasbody="true" data-macro-name="toc-zone"><style type="text/css">/*<![CDATA[*/
+div.rbtoc1768993695329 {padding: 0px;}
+div.rbtoc1768993695329 ul {margin-left: 0px;}
+div.rbtoc1768993695329 li {margin-left: 0px;padding-left: 0px;}
+
+/*]]>*/</style><div class="toc-macro rbtoc1768993695329">
+<ul class="toc-indentation">
+
+</ul>
+</div><p></p><div class="toc-macro client-side-toc-macro conf-macro output-block" data-headerelements="H1,H2,H3,H4,H5,H6,H7" data-hasbody="false" data-macro-name="toc"></div><p></p><style type="text/css">/*<![CDATA[*/
+div.rbtoc1768993695329 {padding: 0px;}
+div.rbtoc1768993695329 ul {margin-left: 0px;}
+div.rbtoc1768993695329 li {margin-left: 0px;padding-left: 0px;}
+
+/*]]>*/</style><div class="toc-macro rbtoc1768993695329">
+<ul class="toc-indentation">
+
+</ul>
+</div></div><h1 id="PlotCEMSFloodData-SetupthePythonenvironment">Set up the Python environment</h1><p>Activate the conda environment and install the additional Phython package</p><div class="code panel pdl conf-macro output-block" style="border-width: 1px;" data-hasbody="true" data-macro-name="code"><div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>install required packages</b></div><div class="codeContent panelContent pdl">
+<pre class="syntaxhighlighter-pre" data-syntaxhighlighter-params="brush: bash; gutter: false; theme: Emacs" data-theme="Emacs"># activate the local environment. 
+conda activate myenv
+
+# install the required packages
+conda install cartopy matplotlib
+
+# and the cdsapi
+pip install cdsapi
+
+</pre>
+</div></div><h1 id="PlotCEMSFloodData-VisualizeEFASproducts"><span style="color: rgb(255,153,0);"><strong>Visualize EFAS products</strong></span></h1><h2 id="PlotCEMSFloodData-Retrievedata"><strong><span style="color: rgb(0,128,0);">Retrieve data</span></strong></h2><p>These exercises require EFAS <a href="https://confluence.ecmwf.int/display/CEMS/Model+Output" rel="nofollow">model output parameters</a> and <a href="https://confluence.ecmwf.int/display/CEMS/Auxiliary+Data" rel="nofollow">auxiliary data</a>. You can retrieve them using the <a href="https://confluence.ecmwf.int/display/CEMS/EWDS+API" rel="nofollow">EWDS API</a>, as described in the code blocks below:</p><h3 id="PlotCEMSFloodData-Modeloutputs"><span style="color: rgb(0,0,255);"><strong>Model outputs</strong></span></h3><div class="code panel pdl conf-macro output-block" style="border-width: 1px;" data-hasbody="true" data-macro-name="code">
+ <div class="codeHeader panelHeader pdl hide-border-bottom" style="border-bottom-width: 1px;">
+  <b class="code-title">Historical river discharge</b><span class="collapse-source expand-control" style="display:none;"><span class="expand-control-icon icon">&nbsp;</span><span class="expand-control-text">Expand source</span></span><span class="collapse-spinner-wrapper"></span>
+ </div>
+ <div class="codeContent panelContent pdl hide-toolbar">
+  <pre class="syntaxhighlighter-pre" data-syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence; collapse: true" data-theme="Confluence">import cdsapi
+ 
+c = cdsapi.Client()
+DATASET='efas-historical'
+request = {
+      &quot;hday&quot;: [&quot;15&quot;,&quot;16&quot;,&quot;17&quot;,&quot;18&quot;],
+      &quot;hmonth&quot;: &quot;11&quot;,
+      &quot;hyear&quot;: &quot;2020&quot;,
+      &quot;model_levels&quot;: &quot;surface_level&quot;,
+      &quot;system_version&quot;: &quot;version_5_0&quot;,
+      &quot;time&quot;: [&quot;00:00&quot;,&quot;06:00&quot;,&quot;18:00&quot;],
+      &quot;variable&quot;: &quot;river_discharge_in_the_last_6_hours&quot;,
+      &quot;data_format&quot;: &quot;netcdf&quot;,
+      &quot;download_format&quot;: &quot;unarchived&quot;
+}
+c.retrieve(DATASET,request).download('clim_2020111500.nc')</pre>
+ </div>
+</div><div class="code panel pdl conf-macro output-block" style="border-width: 1px;" data-hasbody="true" data-macro-name="code">
+ <div class="codeHeader panelHeader pdl hide-border-bottom" style="border-bottom-width: 1px;">
+  <b class="code-title">Forecast river discharge</b><span class="collapse-source expand-control" style="display:none;"><span class="expand-control-icon icon">&nbsp;</span><span class="expand-control-text">Expand source</span></span><span class="collapse-spinner-wrapper"></span>
+ </div>
+ <div class="codeContent panelContent pdl hide-toolbar">
+  <pre class="syntaxhighlighter-pre" data-syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence; collapse: true" data-theme="Confluence">import cdsapi
+ 
+c = cdsapi.Client()
+DATASET = 'efas-forecast'
+REQUEST = {
+        'originating_centre': 'ecmwf',
+        'product_type': 'ensemble_perturbed_forecasts',
+        'variable': 'river_discharge_in_the_last_6_hours',
+        'model_levels': 'surface_level',
+        'year': '2020',
+        'month': '11',
+        'day': '15',
+        'time': '00:00',
+        'leadtime_hour': [
+            '6', '12', '18',
+            '24', '30', '36',
+            '42', '48', '54',
+            '60', '66', '72',
+        ],
+        &quot;data_format&quot;: &quot;netcdf&quot;,
+        &quot;download_format&quot;: &quot;unarchived&quot;
+    }
+c.retrieve(DATASET,REQUEST).download('eue_2020111500.nc')</pre>
+ </div>
+</div><div class="code panel pdl conf-macro output-block" style="border-width: 1px;" data-hasbody="true" data-macro-name="code">
+ <div class="codeHeader panelHeader pdl hide-border-bottom" style="border-bottom-width: 1px;">
+  <b class="code-title">Forecast volumetric soil moisture and soil depth</b><span class="collapse-source expand-control" style="display:none;"><span class="expand-control-icon icon">&nbsp;</span><span class="expand-control-text">Expand source</span></span><span class="collapse-spinner-wrapper"></span>
+ </div>
+ <div class="codeContent panelContent pdl hide-toolbar">
+  <pre class="syntaxhighlighter-pre" data-syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence; collapse: true" data-theme="Confluence">import cdsapi
+ 
+c = cdsapi.Client()    
+
+DATASET='efas-forecast'
+REQUEST={
+        'originating_centre': 'ecmwf',
+        'product_type': 'high_resolution_forecast',
+        'variable': [
+            'volumetric_soil_moisture'
+        ],
+        'model_levels': 'soil_levels',
+        'year': '2019',
+        'month': '01',
+        'day': '30',
+        'time': '00:00',
+        'leadtime_hour': [
+            '6', '12', '18',
+            '24', '30', '36',
+            '42', '48', '54',
+            '60', '66', '72',
+        ],
+        'soil_level': [
+            '1', '2', '3',
+        ],
+        'data_format':'netcdf',
+        'download_format':'unarchived'
+}
+c.retrieve(DATASET,REQUEST).download('eud_2019013000.nc')</pre>
+ </div>
+</div><div class="code panel pdl conf-macro output-block" style="border-width: 1px;" data-hasbody="true" data-macro-name="code">
+ <div class="codeHeader panelHeader pdl hide-border-bottom" style="border-bottom-width: 1px;">
+  <b class="code-title">Forecast snow depth water equivalent</b><span class="collapse-source expand-control" style="display:none;"><span class="expand-control-icon icon">&nbsp;</span><span class="expand-control-text">Expand source</span></span><span class="collapse-spinner-wrapper"></span>
+ </div>
+ <div class="codeContent panelContent pdl hide-toolbar">
+  <pre class="syntaxhighlighter-pre" data-syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence; collapse: true" data-theme="Confluence">import cdsapi
+ 
+c = cdsapi.Client()      
+ 
+# forecast snow depth water equivalent
+DATASET='efas-forecast'
+REQUEST={
+        'format': 'netcdf',
+        'originating_centre': 'ecmwf',
+        'variable': 'snow_depth_water_equivalent',
+        'product_type': 'control_forecast',
+        'model_levels': 'surface_level',
+        'year': '2021',
+        'month': '01',
+        'day': '30',
+        'time': '00:00',
+        'leadtime_hour': [
+            '6', '12', '18',
+            '24', '30', '36',
+            '42', '48', '54',
+            '60', '66', '72',
+            '78', '84', '90',
+            '96', '102',
+        ],
+        'data_format':'netcdf',
+        'download_format':'unarchived'
+    }
+c.retrieve(DATASET,REQUEST).download('esd_2021013000.nc')</pre>
+ </div>
+</div><h3 id="PlotCEMSFloodData-Auxiliarydata"><span style="color: rgb(0,0,255);"><strong>Auxiliary data</strong></span></h3><div class="confluence-information-macro confluence-information-macro-information conf-macro output-block" data-hasbody="true" data-macro-name="info"><span class="aui-icon aui-icon-small aui-iconfont-info confluence-information-macro-icon"></span><div class="confluence-information-macro-body"><p class="auto-cursor-target">One can download the auxiliary data by simplying requesting the data through a CDS API request.</p><p class="auto-cursor-target">Note that area sub-selection is not currently possible for the auxiliary (or time-invariant) data. Therefore any 'area' included in the CDS API request will be ignored and the data downloaded will cover the full EFAS domain.</p><div class="code panel pdl conf-macro output-block" style="border-width: 1px;" data-hasbody="true" data-macro-name="code">
+ <div class="codeHeader panelHeader pdl hide-border-bottom" style="border-bottom-width: 1px;">
+  <b class="code-title">Retrieving a single auxiliary file</b><span class="collapse-source expand-control" style="display:none;"><span class="expand-control-icon icon">&nbsp;</span><span class="expand-control-text">Expand source</span></span><span class="collapse-spinner-wrapper"></span>
+ </div>
+ <div class="codeContent panelContent pdl hide-toolbar">
+  <pre class="syntaxhighlighter-pre" data-syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence; collapse: true" data-theme="Confluence">import cdsapi
+ 
+c = cdsapi.Client()
+ 
+dataset = &quot;efas-forecast&quot;
+request = {
+    &quot;system_version&quot;: [&quot;operational&quot;],
+    &quot;variable&quot;: [&quot;elevation_v5_0&quot;],
+    &quot;model_levels&quot;: &quot;surface_level&quot;,
+    &quot;data_format&quot;: &quot;netcdf&quot;,
+    &quot;download_format&quot;: &quot;zip&quot;
+}
+
+client = cdsapi.Client()
+client.retrieve(dataset, request).download('upstream_area_v5_0.nc')</pre>
+ </div>
+</div><p><br/></p><div class="code panel pdl conf-macro output-block" style="border-width: 1px;" data-hasbody="true" data-macro-name="code">
+ <div class="codeHeader panelHeader pdl hide-border-bottom" style="border-bottom-width: 1px;">
+  <b class="code-title">Retrieve multiple auxiliary files</b><span class="collapse-source expand-control" style="display:none;"><span class="expand-control-icon icon">&nbsp;</span><span class="expand-control-text">Expand source</span></span><span class="collapse-spinner-wrapper"></span>
+ </div>
+ <div class="codeContent panelContent pdl hide-toolbar">
+  <pre class="syntaxhighlighter-pre" data-syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence; collapse: true" data-theme="Confluence">import cdsapi
+
+dataset = &quot;efas-forecast&quot;
+request = {
+    &quot;variable&quot;: [
+        &quot;soil_depth_v5_0&quot;,
+        &quot;field_capacity_v5_0&quot;,
+        &quot;wilting_point_v5_0&quot;
+    ],
+    &quot;model_levels&quot;: &quot;soil_levels&quot;,
+    &quot;soil_level&quot;: [&quot;2&quot;],
+    &quot;data_format&quot;: &quot;netcdf&quot;,
+    &quot;download_format&quot;: &quot;zip&quot;
+}
+
+client = cdsapi.Client()
+client.retrieve(dataset, request).download('auxiliary.zip')</pre>
+ </div>
+</div><p>And then unzip the auxiliary.zip</p><div class="code panel pdl conf-macro output-block" style="border-width: 1px;" data-hasbody="true" data-macro-name="code"><div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>unzip</b></div><div class="codeContent panelContent pdl">
+<pre class="syntaxhighlighter-pre" data-syntaxhighlighter-params="brush: bash; gutter: false; theme: Emacs" data-theme="Emacs">$ unzip auxiliary.zip
+
+Archive:  auxiliary.zip
+ extracting: sd_2_4.0.nc
+ extracting: thmax_2_4.0.nc
+ extracting: thmin_2_4.0.nc
+
+</pre>
+</div></div></div></div><p><br/></p><h2 id="PlotCEMSFloodData-Plotmapdischarge"><span style="color: rgb(0,128,0);"><strong>Plot map discharge</strong></span></h2><div class="code panel pdl conf-macro output-block" style="border-width: 1px;" data-hasbody="true" data-macro-name="code">
+ <div class="codeHeader panelHeader pdl hide-border-bottom" style="border-bottom-width: 1px;">
+  <b class="code-title">Discharge map</b><span class="collapse-source expand-control" style="display:none;"><span class="expand-control-icon icon">&nbsp;</span><span class="expand-control-text">Expand source</span></span><span class="collapse-spinner-wrapper"></span>
+ </div>
+ <div class="codeContent panelContent pdl hide-toolbar">
+  <pre class="syntaxhighlighter-pre" data-syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence; collapse: true" data-theme="Confluence">import matplotlib.pyplot as plt
+import cartopy.crs as ccrs
+import cartopy.feature as cf
+import xarray as xr
+
+var_name = &quot;dis06&quot;
+
+# Open the dataset (assuming it's already in WGS84)
+ds = xr.open_dataset('./clim_2020111500.nc')
+print(ds)
+cmap = plt.cm.get_cmap('jet').copy()
+cmap.set_under('white')
+
+# Using the default PlateCarree projection (WGS84)
+crs = ccrs.PlateCarree()
+
+# Set filter for visualizing only discharge above a threshold
+vmin = 20
+
+# Select the variable at a specific time step
+ds = ds[var_name].isel(valid_time=1)
+
+# Plot map discharge &gt; 20 m&sup3;/s
+fig, ax = plt.subplots(1, 1, subplot_kw={'projection': crs}, figsize=(20, 20))
+ax.gridlines(crs=crs, linestyle=&quot;-&quot;)
+ax.coastlines()
+ax.add_feature(cf.BORDERS)
+sc = ds.plot(ax=ax, cmap=cmap, vmin=vmin, add_colorbar=False)
+ax.set_title(f'{ds.long_name} &gt; {vmin} $m^3/s$')
+cbar = plt.colorbar(sc, shrink=.5)
+cbar.set_label(ds.GRIB_name)
+
+plt.show()</pre>
+ </div>
+</div><p><br/></p><p><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image" draggable="false" height="400" src="/download/attachments/242067485/dis06.png?version=2&amp;modificationDate=1729183864843&amp;api=v2" data-image-src="/download/attachments/242067485/dis06.png?version=2&amp;modificationDate=1729183864843&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="462897560" data-linked-resource-version="2" data-linked-resource-type="attachment" data-linked-resource-default-alias="dis06.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="242067485" data-linked-resource-container-version="59" alt=""></span></p><p><br/></p><h2 id="PlotCEMSFloodData-PlotSoilWetnessIndexMap"><span style="color: rgb(0,128,0);"><strong>Plot Soil Wetness Index Map</strong></span></h2><ul style="list-style-type: square;"><li class="auto-cursor-target">The Soil Wetness Index is provided by EFAS starting from 30/05/2024, so we won't need to calculate it after that date. However, for data before that date, we will need to calculate the Soil Wetness Index using the following script. Please note that this process may require a significant amount of memory and time.</li></ul><p><br/></p><div class="code panel pdl conf-macro output-block" style="border-width: 1px;" data-hasbody="true" data-macro-name="code">
+ <div class="codeHeader panelHeader pdl hide-border-bottom" style="border-bottom-width: 1px;">
+  <b class="code-title">Soil Wetness Index Map</b><span class="collapse-source expand-control" style="display:none;"><span class="expand-control-icon icon">&nbsp;</span><span class="expand-control-text">Expand source</span></span><span class="collapse-spinner-wrapper"></span>
+ </div>
+ <div class="codeContent panelContent pdl hide-toolbar">
+  <pre class="syntaxhighlighter-pre" data-syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence; collapse: true" data-theme="Confluence">import xarray as xr
+import matplotlib.pyplot as plt
+import cartopy.crs as ccrs
+import cartopy.feature as cf
+import numpy as np
+
+# Load the wilting point ,field capacity and soil depth datasets
+thmin1 = xr.open_dataset('./thmin_1_5.0.nc')
+thmin2 = xr.open_dataset('./thmin_2_5.0.nc')
+thmin3 = xr.open_dataset('./thmin_3_5.0.nc')
+thmax1 = xr.open_dataset('./thmax_1_5.0.nc')
+thmax2 = xr.open_dataset('./thmax_2_5.0.nc')
+thmax3 = xr.open_dataset('./thmax_3_5.0.nc')
+sd1 = xr.open_dataset('./sd_1_5.0.nc')
+sd2 = xr.open_dataset('./sd_2_5.0.nc')
+sd3 = xr.open_dataset('./sd_3_5.0.nc')
+
+# load the EFAS volumetric soil moisture dataset
+ds = xr.open_dataset('./eud_2019013000.nc')
+
+# Create a custom color map function
+def make_cmap(colors, position=None):
+    import matplotlib as mpl
+    if position is None:
+        position = np.linspace(0, 1, len(colors))
+    cdict = {'red': [], 'green': [], 'blue': []}
+    for pos, color in zip(position, colors):
+        cdict['red'].append((pos, color[0]/255, color[0]/255))
+        cdict['green'].append((pos, color[1]/255, color[1]/255))
+        cdict['blue'].append((pos, color[2]/255, color[2]/255))
+    return mpl.colors.LinearSegmentedColormap('custom_cmap', cdict)
+
+# Calculate the mean volumetric soil moisture across all steps and layers
+mean_vsw = ds.vsw.mean(dim='step')
+th1 = mean_vsw.sel(soilLayer=1)
+th2 = mean_vsw.sel(soilLayer=2)
+
+# Retrieve soil depth values (assuming the values are stored correctly)
+sd1_vals = sd1.soil_depth_1
+sd2_vals = sd2.soil_depth_2
+
+# Compute wilting point and field capacity
+thmin = (thmin1.wilting_point_1 * sd1_vals + thmin2.wilting_point_2 * sd2_vals) / (sd1_vals + sd2_vals)
+thmax = (thmax1.field_capacity_1 * sd1_vals + thmax2.field_capacity_2 * sd2_vals) / (sd1_vals + sd2_vals)
+
+# Compute total soil moisture across layers
+smtot = (th1 * sd1_vals + th2 * sd2_vals) / (sd1_vals + sd2_vals)
+
+# Compute the Soil Wetness Index
+SM = ((smtot - thmin) / (thmax - thmin))
+
+ds['SM'] = SM
+
+# Define the custom colormap
+colors = [(64, 0, 3), (133, 8, 3), (249, 0, 0), (250, 106, 0), (249, 210, 0),
+          (189, 248, 255), (92, 138, 255), (0, 98, 255), (0, 0, 255), (0, 0, 88)]
+position = [0, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1]
+cmap = make_cmap(colors, position)
+
+# Use PlateCarree projection (WGS84)
+crs = ccrs.PlateCarree()
+
+# Plot the Soil Wetness Index
+fig, ax = plt.subplots(1, 1, subplot_kw={'projection': crs}, figsize=(15, 15))
+ax.gridlines(crs=crs, linestyle=&quot;-&quot;)
+ax.coastlines()
+ax.add_feature(cf.BORDERS)
+
+# Plot the soil wetness index
+sc = ds['SM'].plot(ax=ax, cmap=cmap, add_colorbar=False)
+cbar = plt.colorbar(sc, shrink=0.5)
+cbar.set_label(&quot;Soil Wetness Index&quot;)
+
+plt.show()</pre>
+ </div>
+</div><p><br/></p><p><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" height="400" src="/download/attachments/242067485/image2022-2-24_11-13-27.png?version=1&amp;modificationDate=1645701232960&amp;api=v2" data-image-src="/download/attachments/242067485/image2022-2-24_11-13-27.png?version=1&amp;modificationDate=1645701232960&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="261066728" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="image2022-2-24_11-13-27.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="242067485" data-linked-resource-container-version="59" alt=""></span></p><p><br/></p><ul><li>Plot Soil Wetness Index provided by EFAS</li></ul><p><br/></p><div class="code panel pdl conf-macro output-block" style="border-width: 1px;" data-hasbody="true" data-macro-name="code">
+ <div class="codeHeader panelHeader pdl hide-border-bottom" style="border-bottom-width: 1px;">
+  <b class="code-title">Soil Wetness Index</b><span class="collapse-source expand-control" style="display:none;"><span class="expand-control-icon icon">&nbsp;</span><span class="expand-control-text">Expand source</span></span><span class="collapse-spinner-wrapper"></span>
+ </div>
+ <div class="codeContent panelContent pdl hide-toolbar">
+  <pre class="syntaxhighlighter-pre" data-syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence; collapse: true" data-theme="Confluence">import xarray as xr
+import matplotlib.pyplot as plt
+import cartopy.crs as ccrs
+import cartopy.feature as cf
+import numpy as np
+
+ds = xr.open_dataset('./Soil-Wetness-Index.nc')
+print(ds)
+
+def make_cmap(colors, position=None):
+    import matplotlib as mpl
+    if position is None:
+        position = np.linspace(0, 1, len(colors))
+    cdict = {'red': [], 'green': [], 'blue': []}
+    for pos, color in zip(position, colors):
+        cdict['red'].append((pos, color[0]/255, color[0]/255))
+        cdict['green'].append((pos, color[1]/255, color[1]/255))
+        cdict['blue'].append((pos, color[2]/255, color[2]/255))
+    return mpl.colors.LinearSegmentedColormap('custom_cmap', cdict)
+
+
+# Define the custom colormap
+colors = [(64, 0, 3), (133, 8, 3), (249, 0, 0), (250, 106, 0), (249, 210, 0),
+          (189, 248, 255), (92, 138, 255), (0, 98, 255), (0, 0, 255), (0, 0, 88)]
+position = [0, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1]
+cmap = make_cmap(colors, position)
+
+# Use PlateCarree projection (WGS84)
+crs = ccrs.PlateCarree()
+
+# Plot the Soil Wetness Index
+fig, ax = plt.subplots(1, 1, subplot_kw={'projection': crs}, figsize=(15, 15))
+ax.gridlines(crs=crs, linestyle=&quot;-&quot;)
+ax.coastlines()
+ax.add_feature(cf.BORDERS)
+
+sc = ds['swir'].plot(ax=ax, cmap=cmap, add_colorbar=False)
+cbar = plt.colorbar(sc, shrink=0.5)
+cbar.set_label(&quot;Soil Wetness Index&quot;)
+
+plt.show()
+
+</pre>
+ </div>
+</div><h2 id="PlotCEMSFloodData-"><span style="color: rgb(0,128,0);"><strong><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image" draggable="false" height="400" src="/download/attachments/242067485/soil-wetness-index.PNG?version=1&amp;modificationDate=1729184984364&amp;api=v2" data-image-src="/download/attachments/242067485/soil-wetness-index.PNG?version=1&amp;modificationDate=1729184984364&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="462897578" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="soil-wetness-index.PNG" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="242067485" data-linked-resource-container-version="59" alt=""></span></strong></span></h2><h2 id="PlotCEMSFloodData-PlotSnowdepthwaterequivalentmap"><span style="color: rgb(0,128,0);"><strong>Plot Snow depth water equivalent map</strong></span></h2><div class="code panel pdl conf-macro output-block" style="border-width: 1px;" data-hasbody="true" data-macro-name="code">
+ <div class="codeHeader panelHeader pdl hide-border-bottom" style="border-bottom-width: 1px;">
+  <b class="code-title">Snow Depth Water Equivalent</b><span class="collapse-source expand-control" style="display:none;"><span class="expand-control-icon icon">&nbsp;</span><span class="expand-control-text">Expand source</span></span><span class="collapse-spinner-wrapper"></span>
+ </div>
+ <div class="codeContent panelContent pdl hide-toolbar">
+  <pre class="syntaxhighlighter-pre" data-syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence; collapse: true" data-theme="Confluence">import xarray as xr
+ds = xr.open_dataset('./esd_2021013000.nc')
+
+ds.sd.plot(col=&quot;step&quot;,col_wrap=4, robust=True)</pre>
+ </div>
+</div><pre> <span class="confluence-embedded-file-wrapper"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" src="/download/attachments/242067485/image2022-2-24_15-21-33.png?version=1&amp;modificationDate=1645716119319&amp;api=v2" data-image-src="/download/attachments/242067485/image2022-2-24_15-21-33.png?version=1&amp;modificationDate=1645716119319&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="261067090" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="image2022-2-24_15-21-33.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="242067485" data-linked-resource-container-version="59" alt=""></span></pre><hr/><h1 id="PlotCEMSFloodData-VisualizeGloFASproducts"><span style="color: rgb(255,153,0);"><strong>Visualize GloFAS products</strong></span></h1><p>Also for this exercise, we are going to retrieve data from the <a href="https://confluence.ecmwf.int/display/CEMS/EWDS+API" rel="nofollow">EWDS API</a>, as described in the code blocks below:</p><h2 id="PlotCEMSFloodData-Retrievedata.1"><span style="color: rgb(0,128,0);"><strong>Retrieve data</strong></span></h2><p>The script shows how to retrieve the control reforecasts product from 2003 to 2022, relative to the reference year 2023, for two station coordinates, one on the river network of the Thames and the other one on the Po river.</p><p> It's not possible to download only one cell of data , we have to provide and area .In the following script we are adding 0.05 degree to the station coordinates to get the surrounding area of the station . And for a correct interpretation of the data it's better to compare the uparea of the station with the uparea file provided .</p><div class="code panel pdl conf-macro output-block" style="border-width: 1px;" data-hasbody="true" data-macro-name="code">
+ <div class="codeHeader panelHeader pdl hide-border-bottom" style="border-bottom-width: 1px;">
+  <b class="code-title">Retrieve ~20 years of reforecasts for two locations</b><span class="collapse-source expand-control" style="display:none;"><span class="expand-control-icon icon">&nbsp;</span><span class="expand-control-text">Expand source</span></span><span class="collapse-spinner-wrapper"></span>
+ </div>
+ <div class="codeContent panelContent pdl hide-toolbar">
+  <pre class="syntaxhighlighter-pre" data-syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence; collapse: true" data-theme="Confluence">import cdsapi
+from datetime import datetime, timedelta
+
+def get_monthsdays():
+    start, end = datetime(2023, 3, 27), datetime(2023,12, 31) # reference year 2024
+    days = [start + timedelta(days=i) for i in range((end - start).days + 1)]
+    monthday = [d.strftime(&quot;%m-%d&quot;).split(&quot;-&quot;) for d in days if d.weekday() in [0, 3]]
+    return monthday
+
+if __name__ == '__main__':
+    c = cdsapi.Client()
+    # set station coordinates (lat,lon)
+    COORDS = {
+        &quot;Thames&quot;: [51.35, -0.45],
+        &quot;Po&quot;: [44.85, 11.65]
+    }
+
+    adjustment = 0.05
+    bbox_dict = {}
+    for station, (lat, lon) in COORDS.items():
+        bbox = [
+            lat + adjustment,  # North (Latitude + adjustment)
+            lon - adjustment,  # West (Longitude - adjustment)
+            lat - adjustment,  # South (Latitude - adjustment)
+            lon + adjustment   # East (Longitude + adjustment)
+        ]
+        bbox_dict[station] = bbox
+    DATASET='cems-glofas-reforecast'
+    # select date index corresponding to the event 
+    MONTHSDAYS = get_monthsdays()
+    
+    YEARS  = ['%d'%(y) for y in range(2003,2023)] 
+    
+    LEADTIMES = ['%d'%(l) for l in range(24,1104,24)]
+    
+    # loop over date index (just 1 in this case)
+    for md in MONTHSDAYS:
+        
+        month = md[0].lower()
+        day = md[1]
+        
+        # loop over station coordinates
+        for station, bbox in bbox_dict.items():
+            print(bbox)
+            REQUEST= {
+                            'system_version': [&quot;version_4_0&quot;],
+                            'variable': 'river_discharge_in_the_last_24_hours',
+                            'hydrological_model': 'lisflood',
+                            'product_type': 'control_reforecast',
+                            'area': bbox,
+                            'hyear': YEARS,
+                            'hmonth': month,
+                            'hday': day,
+                            'leadtime_hour': LEADTIMES,
+                            'data_format': &quot;grib2&quot;,
+                            'download_format': &quot;zip&quot;
+                             }
+            c.retrieve(DATASET, REQUEST).download(f'{DATASET}_{station}_{month}_{day}.zip')</pre>
+ </div>
+</div><p class="auto-cursor-target">This second script shows how to retrieve a point time series reforecast on the river Thames for a single forecast reference time, specifically the 11th of July 2007.</p><div class="code panel pdl conf-macro output-block" style="border-width: 1px;" data-hasbody="true" data-macro-name="code">
+ <div class="codeHeader panelHeader pdl hide-border-bottom" style="border-bottom-width: 1px;">
+  <b class="code-title">Retrieve reforecast flood event on the Thames in July 2007</b><span class="collapse-source expand-control" style="display:none;"><span class="expand-control-icon icon">&nbsp;</span><span class="expand-control-text">Expand source</span></span><span class="collapse-spinner-wrapper"></span>
+ </div>
+ <div class="codeContent panelContent pdl hide-toolbar">
+  <pre class="syntaxhighlighter-pre" data-syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence; collapse: true" data-theme="Confluence">import cdsapi
+from datetime import datetime, timedelta
+
+if __name__ == '__main__':
+    c = cdsapi.Client()
+    COORDS = {
+        &quot;Thames&quot;: [51.35, -0.45],
+    }
+    adjustment = 0.05
+    bbox_dict = {}
+    for station, (lat, lon) in COORDS.items():
+        bbox = [
+            lat + adjustment,  # North (Latitude + adjustment)
+            lon - adjustment,  # West (Longitude - adjustment)
+            lat - adjustment,  # South (Latitude - adjustment)
+            lon + adjustment   # East (Longitude + adjustment)
+        ]
+        bbox_dict[station] = bbox
+    YEAR  = '2007'
+    MONTH='03'
+    DAY='27'
+    LEADTIMES = ['%d'%(l) for l in range(24,1128,24)]
+    # loop over station coordinates
+    for station, bbox in bbox_dict.items():
+            DATASET='cems-glofas-reforecast'
+            REQUEST={
+                    'system_version': [&quot;version_4_0&quot;],
+                    'variable': 'river_discharge_in_the_last_24_hours',
+                    'hydrological_model': 'lisflood',
+                    'product_type': [
+                                &quot;ensemble_perturbed_reforecast&quot;,
+                                &quot;control_reforecast&quot;
+                            ],
+                    'area': bbox,
+                    'hyear': YEAR,
+                    'hmonth': MONTH,
+                    'hday': DAY,
+                    'leadtime_hour': LEADTIMES,
+                    'data_format': &quot;grib2&quot;,
+                    'download_format': &quot;zip&quot;
+                }
+            c.retrieve(DATASET, REQUEST).download(f'{DATASET}_{station}_{YEAR}_{MONTH}_{DAY}.zip')
+
+</pre>
+ </div>
+</div><h2 id="PlotCEMSFloodData-Plot~20yearsofreforecasttimeseriesfrompointcoordinates"><span style="color: rgb(0,128,0);"><strong>Plot ~20 years of reforecast time series from point coordinates</strong></span></h2><div class="code panel pdl conf-macro output-block" style="border-width: 1px;" data-hasbody="true" data-macro-name="code">
+ <div class="codeHeader panelHeader pdl hide-border-bottom">
+  <b class="code-title"></b><span class="collapse-source expand-control" style="display:none;"><span class="expand-control-icon icon">&nbsp;</span><span class="expand-control-text">Expand source</span></span><span class="collapse-spinner-wrapper"></span>
+ </div>
+ <div class="codeContent panelContent pdl hide-toolbar">
+  <pre class="syntaxhighlighter-pre" data-syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence; collapse: true" data-theme="Confluence">import xarray as xr
+import numpy as np
+import matplotlib.pyplot as plt
+
+YEARS = range(2004,2024)
+
+ds = xr.open_dataset(&quot;glofas_reforecast_Po_january_03.grib&quot;,engine=&quot;cfgrib&quot;)
+da = ds.sel(latitude=44.8962,longitude=11.64, method='nearest').dis24
+print(da)
+
+n = len(YEARS) 
+colors = plt.cm.jet(np.linspace(0,1,n))
+ls = [&quot;-&quot;,&quot;--&quot;,&quot;:&quot;]
+
+fig,ax = plt.subplots(1,1,figsize=(16,8))
+
+steps = list(range(24,da.shape[1]*24+24,24))
+
+for i,year in enumerate(YEARS):
+    y = da.sel(time=f&quot;{year}-01-01&quot;).values
+    ax.plot(steps,y,label=f&quot;{year}-01-01&quot;,color=colors[i],ls=ls[i%3])
+    plt.legend(bbox_to_anchor=(0.9,-0.1),ncol=7)
+
+ax.set_xlim([0,steps[-1]])
+ax.set_xlabel(&quot;leadtime hours&quot;)
+ax.set_ylabel(&quot;m**3 s**-1&quot;)
+
+plt.title(f&quot;Po river discharge at ({float(da.latitude.values):.2f}, {float(da.longitude.values):.2f})&quot;)</pre>
+ </div>
+</div><p class="auto-cursor-target"><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image" draggable="false" height="400" src="/download/attachments/242067485/glofas_reforecast_Po.png?version=1&amp;modificationDate=1729628916647&amp;api=v2" data-image-src="/download/attachments/242067485/glofas_reforecast_Po.png?version=1&amp;modificationDate=1729628916647&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="462535234" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="glofas_reforecast_Po.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="242067485" data-linked-resource-container-version="59" alt=""></span></p><p><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image" draggable="false" height="400" src="/download/attachments/242067485/glofas_reforecast_thames.png?version=1&amp;modificationDate=1729634302640&amp;api=v2" data-image-src="/download/attachments/242067485/glofas_reforecast_thames.png?version=1&amp;modificationDate=1729634302640&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="462535239" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="glofas_reforecast_thames.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="242067485" data-linked-resource-container-version="59" alt=""></span></p><h2 id="PlotCEMSFloodData-Plotreforecastensemblemembers&#39;timeseriesforahistoricfloodevent"><strong><span style="color: rgb(0,128,0);">Plot reforecast ensemble members' time series for a historic flood event</span></strong></h2><p>In July 2007, a series of flooding events hit the UK, in particular in some areas of the upper Thames catchment. Up to 120 mm of rain fell between the 19th and 20th of July.</p><p><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image confluence-content-image-border" draggable="false" width="960" src="/download/attachments/242067485/image2021-5-5_18-6-35.png?version=1&amp;modificationDate=1645606137401&amp;api=v2" data-image-src="/download/attachments/242067485/image2021-5-5_18-6-35.png?version=1&amp;modificationDate=1645606137401&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="261065585" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="image2021-5-5_18-6-35.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="242067485" data-linked-resource-container-version="59" alt=""></span></p><div class="code panel pdl conf-macro output-block" style="border-width: 1px;" data-hasbody="true" data-macro-name="code"><div class="codeHeader panelHeader pdl" style="border-bottom-width: 1px;"><b>Plot</b></div><div class="codeContent panelContent pdl">
+<pre class="syntaxhighlighter-pre" data-syntaxhighlighter-params="brush: py; gutter: false; theme: Confluence" data-theme="Confluence">import xarray as xr
+import pandas as pd
+import matplotlib.pyplot as plt
+import matplotlib.dates as mdates
+from datetime import datetime,timedelta
+
+forecast_reference_time = datetime(2007,7,11)
+
+# read perturbed ensembles (dataType:pf)
+ds = xr.open_dataset(&quot;glofas_reforecast_Thames_july_11.grib&quot;,engine=&quot;cfgrib&quot;,backend_kwargs={'filter_by_keys':{'dataType': 'pf'}})
+da = ds.sel(latitude=51.3969,longitude=-0.4017, method='nearest').dis24
+
+# read control (dataType:cf)
+cds = xr.open_dataset(&quot;glofas_reforecast_Thames_july_11.grib&quot;,engine=&quot;cfgrib&quot;,backend_kwargs={'filter_by_keys':{'dataType': 'cf'}})
+cda = cds.sel(latitude=51.3969,longitude=-0.4017, method='nearest').dis24
+
+start = forecast_reference_time
+end = start + timedelta(45)
+time = pd.date_range(start,end)
+
+# plotting parameters
+ls = [&quot;-&quot;,&quot;--&quot;,&quot;:&quot;]
+locator = mdates.AutoDateLocator(minticks=2, maxticks=46)
+formatter = mdates.DateFormatter(&quot;%b-%d&quot;)
+
+# plot
+
+fig,ax = plt.subplots(1,1,figsize=(16,8))
+ax.plot(time,cda.values,label=f&quot;control&quot;,color=&quot;red&quot;)
+for i,number in enumerate(range(0,10)):
+    y = da.isel(number=number).values
+    ax.plot(time,y,label=f&quot;ensemble {number}&quot;,color=colors[i],ls=ls[i%3])
+    plt.legend(bbox_to_anchor=(1,1),ncol=2)
+
+ax.axvspan(datetime(2007,7,19), datetime(2007,7,21), alpha=0.3, color='blue') # highlight event
+ax.set_xlabel(&quot;date&quot;)
+ax.set_ylabel(&quot;m**3 s**-1&quot;)
+ax.xaxis.set_major_locator(locator)
+ax.xaxis.set_major_formatter(formatter)
+ax.set_xlim([time[0],time[-1]])
+plt.annotate(&quot;peak\nrainfall\nevent&quot;,(datetime(2007,7,19,3),85),rotation=0)
+plt.xticks(rotation=70)
+plt.title(f&quot;Forecast reference time: 11-07-2007 - Thames river discharge at {float(da.latitude.values),round(float(da.longitude.values-360),2)}&quot;)</pre>
+</div></div><p class="auto-cursor-target"><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image" draggable="false" height="400" src="/download/attachments/242067485/Thames_Historical_July_2007.PNG?version=1&amp;modificationDate=1729685834487&amp;api=v2" data-image-src="/download/attachments/242067485/Thames_Historical_July_2007.PNG?version=1&amp;modificationDate=1729685834487&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="462901952" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="Thames_Historical_July_2007.PNG" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="242067485" data-linked-resource-container-version="59" alt=""></span></p></div>
+</div>
+</div>
+</div>
+
+                
+        
+    
+        </div>
+
+                        
+    
+
+
+
+<div id="labels-section" class="pageSection group">
+    <div class="labels-section-content content-column" entityid="242067485" entitytype="page">
+	<div class="labels-content">
+		
+    <ul class="label-list label-list-right ">
+                    
+        <li class="aui-label " data-label-id="368149265"><a class="aui-label-split-main" href="/label/CEMS/owned-single-by-moko" rel="tag">owned-single-by-moko</a></li>
+            </ul>
+
+    </div>
+</div>
+</div>
+        
+		
+            
+
+
+
+
+            
+        
+
+
+
+
+
+
+
+
+                        
+    
+<div id="comments-section" class="pageSection group">
+        
+    
+
+
+
+</div>
+        
+
+
+                
+    
+            
+</div>
+
+    
+
+    
+
+
+
+
+    
+    
+
+    
+    
+    
+
+
+    
+<div id="space-tools-web-items" class="hidden">
+                <div data-label="Overview" data-href="/spaces/viewspacesummary.action?key=CEMS">Overview</div>
+            <div data-label="Community Forums" data-href="/plugins/forums/config/space/spaceForumList.action?key=CEMS">Community Forums</div>
+            <div data-label="Content Tools" data-href="/pages/reorderpages.action?key=CEMS">Content Tools</div>
+    </div>
+        
+
+
+
+            </main><!-- \#main -->
+            
+    
+    
+        
+            
+            
+
+<div id="footer" role="contentinfo">
+    <section class="footer-body">
+
+                                                    
+        
+
+        <ul id="poweredby">
+            <li class="noprint">Powered by <a href="https://www.atlassian.com/software/confluence" class="hover-footer-link" rel="nofollow">Atlassian Confluence</a> <span id='footer-build-information'>8.5.27</span> <span id='footer-cluster-node'>(confluence-1: 546752f1)</span></li>
+            <li class="print-only">Printed by Atlassian Confluence 8.5.27</li>
+            <li class="noprint"><a href="https://support.atlassian.com/confluence-server/" class="hover-footer-link" rel="nofollow">Report a bug</a></li>
+            <li class="noprint"><a href="https://www.atlassian.com/company" class="hover-footer-link" rel="nofollow">Atlassian News</a></li>
+        </ul>
+
+        
+
+        <div id="footer-logo"><a href="https://www.atlassian.com/" rel="nofollow">Atlassian</a></div>
+
+                    
+        
+    </section>
+</div>
+
+    
+</div>
+
+</div><!-- \#full-height-container -->
+</div><!-- \#page -->
+
+    <span style="display:none;" id="confluence-server-performance">{"serverDuration": 334, "requestCorrelationId": "1c0f7a83f4f79ba7"}</span>
+</body>
+</html>
+    

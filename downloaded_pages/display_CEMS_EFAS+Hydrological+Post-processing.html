@@ -1,0 +1,881 @@
+    
+
+<!DOCTYPE html>
+<html lang="en-GB" >
+<head>
+                            <title>EFAS Hydrological Post-processing - Copernicus Emergency Management Service - CEMS - ECMWF Confluence Wiki</title>
+    
+        
+
+                        
+    
+                        
+    
+
+                
+    
+    <meta http-equiv="X-UA-Compatible" content="IE=EDGE,chrome=IE7">
+<meta charset="UTF-8">
+<meta id="confluence-context-path" name="confluence-context-path" content="">
+<meta id="confluence-base-url" name="confluence-base-url" content="https://confluence.ecmwf.int">
+
+    <meta id="atlassian-token" name="atlassian-token" content="ed4dd8b8e86242858247655c9dea5449b005ce1a">
+
+<meta id="confluence-cluster-node-id" name="confluence-cluster-node-id" value="546752f1">
+<meta id="confluence-cluster-node-name" name="confluence-cluster-node-name" value="confluence-1">
+
+<meta id="confluence-space-key" name="confluence-space-key" content="CEMS">
+<script type="text/javascript">
+        var contextPath = '';
+</script>
+
+    
+
+    <meta name="confluence-request-time" content="1768993865843">
+        
+    
+        
+            <meta name="ajs-use-keyboard-shortcuts" content="true">
+            <meta name="ajs-is-confluence-admin" content="false">
+            <meta name="ajs-connection-timeout" content="10000">
+            <meta name="ajs-k15t-cxp-pdf-native-export-available" content="false">
+            <script type="text/x-template" title="gliffy-webpanel-footer">
+        <div class="gliffy-webpanel-footer"><span></span></div>
+</script>
+
+
+            <style>.ia-fixed-sidebar, .ia-splitter-left {width: 285px;}.theme-default .ia-splitter #main {margin-left: 285px;}.ia-fixed-sidebar {visibility: hidden;}</style>
+            <meta name="ajs-discovered-plugin-features" content="$discoveredList">
+            <meta name="ajs-keyboardshortcut-hash" content="e04d7479382a33f846ca5f97f7044308">
+            <meta id="team-calendars-has-jira-link" content="true">
+            <meta name="ajs-team-calendars-display-time-format" content="displayTimeFormat12">
+            <meta id="team-calendars-display-week-number" content="false">
+            <meta id="team-calendars-user-timezone" content="Etc/UTC">
+            <script type="text/x-template" id="team-calendars-messages" title="team-calendars-messages"><fieldset class="i18n hidden"><input type="hidden" name="calendar3.month.long.july" value="July"><input type="hidden" name="calendar3.day.short.wednesday" value="Wed"><input type="hidden" name="calendar3.day.short.thursday" value="Thu"><input type="hidden" name="calendar3.month.short.march" value="Mar"><input type="hidden" name="calendar3.month.long.april" value="April"><input type="hidden" name="calendar3.month.long.october" value="October"><input type="hidden" name="calendar3.month.long.august" value="August"><input type="hidden" name="calendar3.month.short.july" value="Jul"><input type="hidden" name="calendar3.month.short.may" value="May"><input type="hidden" name="calendar3.month.short.november" value="Nov"><input type="hidden" name="calendar3.day.long.friday" value="Friday"><input type="hidden" name="calendar3.day.long.sunday" value="Sunday"><input type="hidden" name="calendar3.day.long.saturday" value="Saturday"><input type="hidden" name="calendar3.month.short.april" value="Apr"><input type="hidden" name="calendar3.day.long.wednesday" value="Wednesday"><input type="hidden" name="calendar3.month.long.december" value="December"><input type="hidden" name="calendar3.month.short.october" value="Oct"><input type="hidden" name="calendar3.day.long.monday" value="Monday"><input type="hidden" name="calendar3.month.short.june" value="Jun"><input type="hidden" name="calendar3.day.short.monday" value="Mon"><input type="hidden" name="calendar3.day.short.tuesday" value="Tue"><input type="hidden" name="calendar3.day.short.saturday" value="Sat"><input type="hidden" name="calendar3.month.long.march" value="March"><input type="hidden" name="calendar3.month.long.june" value="June"><input type="hidden" name="calendar3.month.short.february" value="Feb"><input type="hidden" name="calendar3.month.short.august" value="Aug"><input type="hidden" name="calendar3.month.short.december" value="Dec"><input type="hidden" name="calendar3.day.short.sunday" value="Sun"><input type="hidden" name="calendar3.month.long.february" value="February"><input type="hidden" name="calendar3.day.long.tuesday" value="Tuesday"><input type="hidden" name="calendar3.month.long.may" value="May"><input type="hidden" name="calendar3.month.long.september" value="September"><input type="hidden" name="calendar3.month.long.november" value="November"><input type="hidden" name="calendar3.month.short.january" value="Jan"><input type="hidden" name="calendar3.month.short.september" value="Sept"><input type="hidden" name="calendar3.day.long.thursday" value="Thursday"><input type="hidden" name="calendar3.month.long.january" value="January"><input type="hidden" name="calendar3.day.short.friday" value="Fri"></fieldset></script>
+            <meta name="ajs-emojis-allow-current-user-upload-emojis" content="true">
+<meta name="ajs-emojis-max-upload-file-size" content="1">
+
+            <meta name="ajs-k15t-cxp-word-native-export-available" content="false">
+            
+    
+    
+            <meta name="ajs-page-title" content="EFAS Hydrological Post-processing">
+            <meta name="ajs-latest-published-page-title" content="EFAS Hydrological Post-processing">
+            <meta name="ajs-space-name" content="Copernicus Emergency Management Service - CEMS">
+            <meta name="ajs-page-id" content="265028099">
+            <meta name="ajs-latest-page-id" content="265028099">
+            <meta name="ajs-content-type" content="page">
+            <meta name="ajs-parent-page-title" content="EFAS medium-range forecasting">
+            <meta name="ajs-parent-page-id" content="265028096">
+            <meta name="ajs-space-key" content="CEMS">
+            <meta name="ajs-max-number-editors" content="12">
+            <meta name="ajs-macro-placeholder-timeout" content="5000">
+            <meta name="ajs-jira-metadata-count" content="-1">
+            <meta name="ajs-from-page-title" content="">
+            <meta name="ajs-can-remove-page" content="false">
+            <meta name="ajs-can-remove-page-hierarchy" content="false">
+            <meta name="ajs-browse-page-tree-mode" content="view">
+            <meta name="ajs-shared-drafts" content="true">
+            <meta name="ajs-context-path" content="">
+            <meta name="ajs-base-url" content="https://confluence.ecmwf.int">
+            <meta name="ajs-version-number" content="8.5.27">
+            <meta name="ajs-build-number" content="9012">
+            <meta name="ajs-remote-user" content="">
+            <meta name="ajs-remote-user-key" content="">
+            <meta name="ajs-remote-user-has-licensed-access" content="false">
+            <meta name="ajs-remote-user-has-browse-users-permission" content="false">
+            <meta name="ajs-current-user-fullname" content="">
+            <meta name="ajs-current-user-avatar-uri-reference" content="/images/icons/profilepics/anonymous.svg">
+            <meta name="ajs-static-resource-url-prefix" content="">
+            <meta name="ajs-global-settings-attachment-max-size" content="240857593">
+            <meta name="ajs-global-settings-quick-search-enabled" content="true">
+            <meta name="ajs-user-locale" content="en_GB">
+            <meta name="ajs-user-timezone-offset" content="0">
+            <meta name="ajs-enabled-dark-features" content="com.atlassian.profiling.ita.metrics.deny,confluence.in.product.diagnostics.deny,site-wide.shared-drafts,site-wide.synchrony,clc.quick.create,confluence.view.edit.transition,cql.search.screen,confluence-inline-comments-resolved,http.session.registrar,nps.survey.inline.dialog,confluence.efi.onboarding.new.templates,atlassian.cdn.static.assets,pdf-preview,previews.sharing,previews.versions,file-annotations,confluence.efi.onboarding.rich.space.content,collaborative-audit-log,confluence.reindex.improvements,previews.conversion-service,editor.ajax.save,crowd.sync.nested.groups.group.membership.changes.batching.enabled,read.only.mode,graphql,previews.trigger-all-file-types,atlassian.authentication.sso.fallback.to.cached.user.when.operation.failed,attachment.extracted.text.extractor,lucene.caching.filter,confluence.table.resizable,notification.batch,previews.sharing.pushstate,confluence-inline-comments-rich-editor,tc.tacca.dacca,topicEventPublisher,confluence.reindex.audit,site-wide.synchrony.opt-in,atlassian.webresource.twophase.js.i18n.disabled,confluence.denormalisedpermissions,file-annotations.likes,gatekeeper-ui-v2,v2.content.name.searcher,confluence.search.improvements.ranking,crowd.event.transformer.directory.manager.cache,mobile.supported.version,confluence.reindex.spaces,confluence.fast-xml-backup-restore,pulp,crowd.sync.delete.user.memberships.batching.enabled,confluence-inline-comments,confluence-inline-comments-dangling-comment,quick-reload-inline-comments-flags,confluence.retention.rules">
+            <meta name="ajs-atl-token" content="ed4dd8b8e86242858247655c9dea5449b005ce1a">
+            <meta name="ajs-confluence-flavour" content="VANILLA">
+            <meta name="ajs-user-date-pattern" content="dd MMM yyyy">
+            <meta name="ajs-access-mode" content="READ_WRITE">
+            <meta name="ajs-render-mode" content="READ_WRITE">
+            <meta name="ajs-same-site-cookie-default-policy" content="Lax">
+            <meta name="ajs-date.format" content="MMM dd, yyyy">
+    
+    <link rel="shortcut icon" href="/s/-669eyn/9012/5nz6x6/124/_/favicon.ico">
+    <link rel="icon" type="image/x-icon" href="/s/-669eyn/9012/5nz6x6/124/_/favicon.ico">
+
+<link rel="search" type="application/opensearchdescription+xml" href="/opensearch/osd.action" title="ECMWF Confluence Wiki"/>
+    
+                    
+            <meta name="ajs-create-issue-metadata-show-discovery" content="false">
+            
+
+    <script>
+window.WRM=window.WRM||{};window.WRM._unparsedData=window.WRM._unparsedData||{};window.WRM._unparsedErrors=window.WRM._unparsedErrors||{};
+WRM._unparsedData["com.atlassian.confluence.plugins.confluence-license-banner:confluence-license-banner-resources.license-details"]="{\u0022daysBeforeLicenseExpiry\u0022:0,\u0022daysBeforeMaintenanceExpiry\u0022:0,\u0022showLicenseExpiryBanner\u0022:false,\u0022showMaintenanceExpiryBanner\u0022:false,\u0022renewUrl\u0022:null,\u0022salesUrl\u0022:null}";
+WRM._unparsedData["com.onresolve.confluence.groovy.groovyrunner:pluginInfoSettingsWebResources.settings-data-provider"]="{\u0022helpBaseUrl\u0022:\u0022https://docs.adaptavist.com/sr4c/8.21.0/\u0022,\u0022pluginVersion\u0022:\u00228.21.0\u0022,\u0022buildNumber\u0022:19288,\u0022appKey\u0022:\u0022com.onresolve.confluence.groovy.groovyrunner\u0022,\u0022animationsEnabled\u0022:true,\u0022staticResourcePrefix\u0022:\u0022/s/-669eyn/9012/5nz6x6/_\u0022,\u0022editorSettings\u0022:{\u0022miniMapEnabled\u0022:true,\u0022hapiLinterEnabled\u0022:true}}";
+WRM._unparsedData["com.atlassian.applinks.applinks-plugin:applinks-common-exported.applinks-types"]="{\u0022crowd\u0022:\u0022Crowd\u0022,\u0022confluence\u0022:\u0022Confluence\u0022,\u0022fecru\u0022:\u0022FishEye / Crucible\u0022,\u0022stash\u0022:\u0022Stash\u0022,\u0022jiraMobile\u0022:\u0022Jira DC Mobile Application\u0022,\u0022jira\u0022:\u0022Jira\u0022,\u0022refapp\u0022:\u0022Reference Application\u0022,\u0022bamboo\u0022:\u0022Bamboo\u0022,\u0022confluenceMobile\u0022:\u0022Confluence DC Mobile Application\u0022,\u0022generic\u0022:\u0022Generic Application\u0022}";
+WRM._unparsedData["com.atlassian.confluence.plugins.confluence-feature-discovery-plugin:confluence-feature-discovery-plugin-resources.test-mode"]="false";
+WRM._unparsedData["com.onresolve.confluence.groovy.groovyrunner:enhancedSearchWebResources.enhanced-search-settings-data-provider"]="{\u0022enhancedSearchBinocularEnabled\u0022:true,\u0022enhancedSearchSectionMessagesEnabled\u0022:true}";
+WRM._unparsedData["com.atlassian.applinks.applinks-plugin:applinks-common-exported.entity-types"]="{\u0022singular\u0022:{\u0022refapp.charlie\u0022:\u0022Charlie\u0022,\u0022fecru.project\u0022:\u0022Crucible Project\u0022,\u0022fecru.repository\u0022:\u0022FishEye Repository\u0022,\u0022stash.project\u0022:\u0022Stash Project\u0022,\u0022generic.entity\u0022:\u0022Generic Project\u0022,\u0022confluence.space\u0022:\u0022Confluence Space\u0022,\u0022bamboo.project\u0022:\u0022Bamboo Project\u0022,\u0022jira.project\u0022:\u0022Jira Project\u0022},\u0022plural\u0022:{\u0022refapp.charlie\u0022:\u0022Charlies\u0022,\u0022fecru.project\u0022:\u0022Crucible Projects\u0022,\u0022fecru.repository\u0022:\u0022FishEye Repositories\u0022,\u0022stash.project\u0022:\u0022Stash Projects\u0022,\u0022generic.entity\u0022:\u0022Generic Projects\u0022,\u0022confluence.space\u0022:\u0022Confluence Spaces\u0022,\u0022bamboo.project\u0022:\u0022Bamboo Projects\u0022,\u0022jira.project\u0022:\u0022Jira Projects\u0022}}";
+WRM._unparsedData["com.onresolve.confluence.groovy.groovyrunner:web-item-response-renderer.web-item-actions-data-provider"]="[]";
+WRM._unparsedData["com.atlassian.analytics.analytics-client:programmatic-analytics-init.programmatic-analytics-data-provider"]="false";
+WRM._unparsedData["com.atlassian.plugins.atlassian-plugins-webresource-plugin:context-path.context-path"]="\u0022\u0022";
+WRM._unparsedData["com.atlassian.analytics.analytics-client:policy-update-init.policy-update-data-provider"]="false";
+WRM._unparsedData["com.atlassian.applinks.applinks-plugin:applinks-common-exported.authentication-types"]="{\u0022com.atlassian.applinks.api.auth.types.BasicAuthenticationProvider\u0022:\u0022Basic Access\u0022,\u0022com.atlassian.applinks.api.auth.types.TrustedAppsAuthenticationProvider\u0022:\u0022Trusted Applications\u0022,\u0022com.atlassian.applinks.api.auth.types.CorsAuthenticationProvider\u0022:\u0022CORS\u0022,\u0022com.atlassian.applinks.api.auth.types.OAuthAuthenticationProvider\u0022:\u0022OAuth\u0022,\u0022com.atlassian.applinks.api.auth.types.TwoLeggedOAuthAuthenticationProvider\u0022:\u0022OAuth\u0022,\u0022com.atlassian.applinks.api.auth.types.TwoLeggedOAuthWithImpersonationAuthenticationProvider\u0022:\u0022OAuth\u0022}";
+WRM._unparsedData["com.atlassian.confluence.plugins.confluence-search-ui-plugin:confluence-search-ui-plugin-resources.i18n-data"]="{\u0022search.ui.recent.link.text\u0022:\u0022View more recently visited\u0022,\u0022search.ui.search.results.empty\u0022:\u0022We couldn\u0027\u0027t find anything matching \u005C\u0022{0}\u005C\u0022.\u0022,\u0022search.ui.filter.clear.selected\u0022:\u0022Clear selected items\u0022,\u0022search.ui.content.name.search.items.panel.load.all.top.items.button.text\u0022:\u0022Show more app results...\u0022,\u0022search.ui.filter.contributor.button.text\u0022:\u0022Contributor\u0022,\u0022search.ui.filter.space.current.label\u0022:\u0022CURRENT\u0022,\u0022search.ui.clear.input.button.text\u0022:\u0022Clear text\u0022,\u0022search.ui.search.results.clear.button\u0022:\u0022clear your filters.\u0022,\u0022help.search.ui.link.title\u0022:\u0022Search tips\u0022,\u0022search.ui.container.close.text\u0022:\u0022Close\u0022,\u0022search.ui.filter.date.month.text\u0022:\u0022The past month\u0022,\u0022search.ui.infinite.scroll.button.text\u0022:\u0022More results\u0022,\u0022search.ui.filter.date.button.text\u0022:\u0022Date\u0022,\u0022search.ui.filter.date.week.text\u0022:\u0022The past week\u0022,\u0022search.ui.result.subtitle.calendar\u0022:\u0022Team calendar\u0022,\u0022search.ui.filter.date.heading\u0022:\u0022Last modified within\u0022,\u0022search.ui.filter.space.input.label\u0022:\u0022Find spaces...\u0022,\u0022search.ui.generic.error\u0022:\u0022Something went wrong. Refresh the page, or contact your admin if this keeps happening.\u0022,\u0022search.ui.recent.spaces\u0022:\u0022Recent Spaces\u0022,\u0022search.ui.result.subtitle.space\u0022:\u0022Space\u0022,\u0022search.ui.filter.space.category.input.label\u0022:\u0022Find space categories...\u0022,\u0022search.ui.filter.space.archive.label\u0022:\u0022Search archived spaces\u0022,\u0022search.ui.filter.label\u0022:\u0022filter\u0022,\u0022search.ui.filter.date.all.text\u0022:\u0022Any time\u0022,\u0022search.ui.filter.date.hour.text\u0022:\u0022The past day\u0022,\u0022search.ui.filters.heading\u0022:\u0022Filter by\u0022,\u0022search.ui.filter.label.input.label\u0022:\u0022Find labels...\u0022,\u0022search.ui.recent.items.anonymous\u0022:\u0022Start exploring. Your search results will appear here.\u0022,\u0022search.ui.input.label\u0022:\u0022Search\u0022,\u0022search.ui.input.aria.label\u0022:\u0022Search, when you type, your results will be displayed below.\u0022,\u0022search.ui.search.result\u0022:\u0022{0,choice,1#{0} search result|1\u003c{0} search results}\u0022,\u0022search.ui.filter.label.button.text\u0022:\u0022Label\u0022,\u0022search.ui.container.clear.ariaLabel\u0022:\u0022Clear\u0022,\u0022search.ui.input.alert\u0022:\u0022Hit enter to search\u0022,\u0022search.ui.filter.no.result.text\u0022:\u0022We can\u0027\u0027t find anything matching your search\u0022,\u0022search.ui.result.subtitle.user\u0022:\u0022User profile\u0022,\u0022search.ui.filter.contributor.input.label\u0022:\u0022Find people...\u0022,\u0022search.ui.filter.content.type.button.text\u0022:\u0022Type\u0022,\u0022search.ui.filter.date.year.text\u0022:\u0022The past year\u0022,\u0022search.ui.advanced.search.link.text\u0022:\u0022Advanced search\u0022,\u0022search.ui.filter.space.button.text\u0022:\u0022Space\u0022,\u0022search.ui.search.results.clear.line2\u0022:\u0022Try a different search term or\u0022,\u0022search.ui.filter.space.category.button.text\u0022:\u0022Space category\u0022,\u0022search.ui.search.results.clear.line1\u0022:\u0022We couldn\u0027\u0027t find anything matching your search.\u0022,\u0022search.ui.content.name.search.items.panel.load.all.top.items.admin.button.text\u0022:\u0022Show more settings and app results...\u0022,\u0022search.ui.recent.pages\u0022:\u0022Recently visited\u0022,\u0022search.ui.search.result.anonymous\u0022:\u0022{0,choice,1#{0} search result|1\u003c{0} search results}. Have an account? {1}Log in{2} to expand your search.\u0022,\u0022search.ui.recent.items.empty\u0022:\u0022Start exploring. Pages and spaces you\u0027\u0027ve visited recently will appear here.\u0022,\u0022search.ui.filter.space.init.heading\u0022:\u0022recent spaces\u0022}";
+WRM._unparsedData["com.atlassian.confluence.plugins.synchrony-interop:synchrony-status-banner-loader.synchrony-status"]="false";
+WRM._unparsedData["com.atlassian.applinks.applinks-plugin:applinks-common-exported.applinks-help-paths"]="{\u0022entries\u0022:{\u0022applinks.docs.root\u0022:\u0022https://confluence.atlassian.com/display/APPLINKS-091/\u0022,\u0022applinks.docs.diagnostics.troubleshoot.sslunmatched\u0022:\u0022SSL+and+application+link+troubleshooting+guide\u0022,\u0022applinks.docs.diagnostics.troubleshoot.oauthsignatureinvalid\u0022:\u0022OAuth+troubleshooting+guide\u0022,\u0022applinks.docs.diagnostics.troubleshoot.oauthtimestamprefused\u0022:\u0022OAuth+troubleshooting+guide\u0022,\u0022applinks.docs.delete.entity.link\u0022:\u0022Create+links+between+projects\u0022,\u0022applinks.docs.adding.application.link\u0022:\u0022Link+Atlassian+applications+to+work+together\u0022,\u0022applinks.docs.administration.guide\u0022:\u0022Application+Links+Documentation\u0022,\u0022applinks.docs.oauth.security\u0022:\u0022OAuth+security+for+application+links\u0022,\u0022applinks.docs.troubleshoot.application.links\u0022:\u0022Troubleshoot+application+links\u0022,\u0022applinks.docs.diagnostics.troubleshoot.unknownerror\u0022:\u0022Network+and+connectivity+troubleshooting+guide\u0022,\u0022applinks.docs.configuring.auth.trusted.apps\u0022:\u0022Configuring+Trusted+Applications+authentication+for+an+application+link\u0022,\u0022applinks.docs.diagnostics.troubleshoot.authlevelunsupported\u0022:\u0022OAuth+troubleshooting+guide\u0022,\u0022applinks.docs.diagnostics.troubleshoot.ssluntrusted\u0022:\u0022SSL+and+application+link+troubleshooting+guide\u0022,\u0022applinks.docs.diagnostics.troubleshoot.unknownhost\u0022:\u0022Network+and+connectivity+troubleshooting+guide\u0022,\u0022applinks.docs.delete.application.link\u0022:\u0022Link+Atlassian+applications+to+work+together\u0022,\u0022applinks.docs.adding.project.link\u0022:\u0022Configuring+Project+links+across+Applications\u0022,\u0022applinks.docs.link.applications\u0022:\u0022Link+Atlassian+applications+to+work+together\u0022,\u0022applinks.docs.diagnostics.troubleshoot.oauthproblem\u0022:\u0022OAuth+troubleshooting+guide\u0022,\u0022applinks.docs.diagnostics.troubleshoot.migration\u0022:\u0022Update+application+links+to+use+OAuth\u0022,\u0022applinks.docs.relocate.application.link\u0022:\u0022Link+Atlassian+applications+to+work+together\u0022,\u0022applinks.docs.administering.entity.links\u0022:\u0022Create+links+between+projects\u0022,\u0022applinks.docs.upgrade.application.link\u0022:\u0022OAuth+security+for+application+links\u0022,\u0022applinks.docs.diagnostics.troubleshoot.connectionrefused\u0022:\u0022Network+and+connectivity+troubleshooting+guide\u0022,\u0022applinks.docs.configuring.auth.oauth\u0022:\u0022OAuth+security+for+application+links\u0022,\u0022applinks.docs.insufficient.remote.permission\u0022:\u0022OAuth+security+for+application+links\u0022,\u0022applinks.docs.configuring.application.link.auth\u0022:\u0022OAuth+security+for+application+links\u0022,\u0022applinks.docs.diagnostics\u0022:\u0022Application+links+diagnostics\u0022,\u0022applinks.docs.configured.authentication.types\u0022:\u0022OAuth+security+for+application+links\u0022,\u0022applinks.docs.adding.entity.link\u0022:\u0022Create+links+between+projects\u0022,\u0022applinks.docs.diagnostics.troubleshoot.unexpectedresponse\u0022:\u0022Network+and+connectivity+troubleshooting+guide\u0022,\u0022applinks.docs.configuring.auth.basic\u0022:\u0022Configuring+Basic+HTTP+Authentication+for+an+Application+Link\u0022,\u0022applinks.docs.diagnostics.troubleshoot.authlevelmismatch\u0022:\u0022OAuth+troubleshooting+guide\u0022}}";
+if(window.WRM._dataArrived)window.WRM._dataArrived();</script>
+<link rel="stylesheet" href="/s/9209a9a3e59ab59605bc9ac817086224-CDN/-669eyn/9012/5nz6x6/a457db8c1e38eaf16523a263cbba0733/_/download/contextbatch/css/_super,-com.atlassian.plugins.atlassian-plugins-webresource-rest:data-collector-perf-observer/batch.css" data-wrm-key="_super,-com.atlassian.plugins.atlassian-plugins-webresource-rest:data-collector-perf-observer" data-wrm-batch-type="context" media="all">
+<link rel="stylesheet" href="/s/4467e4fcbca67a7b657822babb0a03da-CDN/-669eyn/9012/5nz6x6/2a6743a9941d117dc3194635cfdd3964/_/download/contextbatch/css/atl.confluence.plugins.pagetree-desktop,main,viewcontent,atl.general,page,atl.comments,-_super/batch.css?cefp_collab_enabled=true&amp;cefp_ed_perm=false&amp;cefp_is_admin=false&amp;highlightactions=true&amp;hostenabled=true" data-wrm-key="atl.confluence.plugins.pagetree-desktop,main,viewcontent,atl.general,page,atl.comments,-_super" data-wrm-batch-type="context" media="all">
+<link rel="stylesheet" href="/s/4467e4fcbca67a7b657822babb0a03da-CDN/-669eyn/9012/5nz6x6/2a6743a9941d117dc3194635cfdd3964/_/download/contextbatch/css/atl.confluence.plugins.pagetree-desktop,main,viewcontent,atl.general,page,atl.comments,-_super/batch.css?cefp_collab_enabled=true&amp;cefp_ed_perm=false&amp;cefp_is_admin=false&amp;highlightactions=true&amp;hostenabled=true&amp;media=print" media="print" data-wrm-key="atl.confluence.plugins.pagetree-desktop,main,viewcontent,atl.general,page,atl.comments,-_super" data-wrm-batch-type="context">
+<link rel="stylesheet" href="/s/-669eyn/9012/5nz6x6/3/_/styles/colors.css?spaceKey=CEMS" media="all">
+<script data-wrm-key="com.atlassian.plugins.atlassian-plugins-webresource-rest:data-collector-perf-observer" data-wrm-batch-type="resource" data-initially-rendered>
+!function(){"use strict";if("PerformanceObserver"in window){const e=[];window.__observedResources=e;const r=e=>"script"===e?"script":"css";new PerformanceObserver((n=>{n.getEntries().filter((({initiatorType:e,name:r})=>{const n="script"===e||((e,r)=>"link"===e&&"css"===new URL(r).pathname.split(".").pop())(e,r),i=new URL(location.href).origin===new URL(r).origin;return n&&i})).forEach((({name:n,transferSize:i,encodedBodySize:s,initiatorType:o})=>{e.push([i,s,n,r(o)])}))})).observe({type:"resource"})}}();
+
+</script>
+<script src="/s/3c97c2ee298ff2ecb825cb18c387d526-CDN/-669eyn/9012/5nz6x6/a457db8c1e38eaf16523a263cbba0733/_/download/contextbatch/js/_super,-com.atlassian.plugins.atlassian-plugins-webresource-rest:data-collector-perf-observer/batch.js?locale=en-GB" data-wrm-key="_super,-com.atlassian.plugins.atlassian-plugins-webresource-rest:data-collector-perf-observer" data-wrm-batch-type="context" data-initially-rendered></script>
+<script src="/s/35582587e4a8a5d24e66448bd8a8129a-CDN/-669eyn/9012/5nz6x6/2a6743a9941d117dc3194635cfdd3964/_/download/contextbatch/js/atl.confluence.plugins.pagetree-desktop,main,viewcontent,atl.general,page,atl.comments,-_super/batch.js?cefp_collab_enabled=true&amp;cefp_ed_perm=false&amp;cefp_is_admin=false&amp;highlightactions=true&amp;hostenabled=true&amp;locale=en-GB" data-wrm-key="atl.confluence.plugins.pagetree-desktop,main,viewcontent,atl.general,page,atl.comments,-_super" data-wrm-batch-type="context" data-initially-rendered></script>
+<script type="module">WRM.requireLazily(["wr!com.atlassian.plugins.atlassian-plugins-webresource-rest:data-collector-async"])</script>
+    
+
+        
+    
+
+        
+        <meta name="ajs-site-title" content="ECMWF Confluence Wiki" />
+            
+    <!-- Google Tag Manager -->
+<noscript>
+<iframe src="//www.googletagmanager.com/ns.html?id=GTM-P5T597" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-P5T597');</script>
+<!-- End Google Tag Manager -->
+
+    
+                <link rel="canonical" href="https://confluence.ecmwf.int/display/CEMS/EFAS+Hydrological+Post-processing">
+        <link rel="shortlink" href="https://confluence.ecmwf.int/x/AwLMDw">
+    <meta name="wikilink" content="[CEMS:EFAS Hydrological Post-processing]">
+    <meta name="page-version" content="14">
+    <meta name="ajs-page-version" content="14">
+
+</head>
+
+    
+<body      id="com-atlassian-confluence" class="theme-default  aui-layout aui-theme-default">
+
+        
+            <div id='stp-licenseStatus-banner'></div>
+    <div id="page">
+<div id="full-height-container">
+    <div id="header-precursor">
+        <div class="cell">
+            
+                            </div>
+    </div>
+        
+
+
+
+
+
+<header id="header" role="banner">
+            <a class="aui-skip-link" href="https://confluence.ecmwf.int/login.action?os_destination=%2Fdisplay%2FCEMS%2FEFAS%252BHydrological%252BPost-processing" tabindex="1">Log in</a>
+        <nav class="aui-header aui-dropdown2-trigger-group" aria-label="Site"><div class="aui-header-inner"><div class="aui-header-before"><button class=" aui-dropdown2-trigger app-switcher-trigger aui-dropdown2-trigger-arrowless" aria-controls="app-switcher" aria-haspopup="true" role="button" data-aui-trigger href="#app-switcher"><span class="aui-icon aui-icon-small aui-iconfont-appswitcher">Linked Applications</span></button><div id="app-switcher" class="aui-dropdown2 aui-style-default" role="menu" hidden data-is-user-admin="false" data-is-switcher="true"><div class="app-switcher-loading">Loading&hellip;</div></div></div><div class="aui-header-primary"><span id="logo" class="aui-header-logo aui-header-logo-custom"><a href="/" aria-label="Go to home page"><img src="/download/attachments/425986/atl.site.logo?version=7&amp;modificationDate=1663254847993&amp;api=v2" alt="ECMWF Confluence Wiki" /></a></span><ul class="aui-nav">
+                            <li>
+            
+    
+        
+<a  id="space-directory-link" href="/spacedirectory/view.action"  class=" aui-nav-imagelink"   title="Spaces">
+            <span>Spaces</span>
+    </a>
+        </li>
+                                <li class="aui-buttons">
+            </li>
+</ul>
+</div><div class="aui-header-secondary"><ul class="aui-nav">
+                        <li>
+        <div id="search-ui" class="aui-quicksearch dont-default-focus header-quicksearch"><button id="quick-search-query-button" aria-label="Search" aria-haspopup= "dialog" aria-controls="search_drawer" ></button><input id="quick-search-query" title="Search" aria-label="Search" placeholder="Search" type="text" aria-haspopup= "dialog" aria-controls="search_drawer" /><div id="quick-search-alert" role="alert">Hit enter to search</div><aui-spinner size="small"></aui-spinner></div>
+    </li>
+        <li>
+            
+        <a id="help-menu-link" role="button" class="aui-nav-link aui-dropdown2-trigger aui-dropdown2-trigger-arrowless" href="#" aria-haspopup="true" aria-owns="help-menu-link-content" title="Help">
+        <span class="aui-icon aui-icon-small aui-iconfont-question-filled">Help</span>
+    </a>
+    <nav id="help-menu-link-content" class="aui-dropdown2 aui-style-default" >
+                    <div class="aui-dropdown2-section">
+                                    <strong></strong>
+                                <ul role="menu"
+                     role="menu"                    aria-label="Help"                    id="help-menu-link-pages"                    class="aui-list-truncate section-pages first">
+                                            <li role="presentation">
+        
+            
+<a role="menuitem"  id="confluence-help-link" href="https://docs.atlassian.com/confluence/docs-85/" class="    "      title="Visit the Confluence documentation home"  target="_blank"
+>
+        Online Help
+</a>
+</li>
+                                            <li role="presentation">
+    
+                
+<a role="menuitem"  id="keyboard-shortcuts-link" href="#" class="    "      title="View available keyboard shortcuts" >
+        Keyboard Shortcuts
+</a>
+</li>
+                                            <li role="presentation">
+    
+            
+<a role="menuitem"  id="feed-builder-link" href="/dashboard/configurerssfeed.action" class="    "      title="Create your custom RSS feed." >
+        Feed Builder
+</a>
+</li>
+                                            <li role="presentation">
+    
+            
+<a role="menuitem"  id="whats-new-menu-link" href="https://confluence.atlassian.com/display/DOC/Confluence+8.5+Release+Notes" class="    "      title="" >
+        What’s new
+</a>
+</li>
+                                            <li role="presentation">
+    
+                
+<a role="menuitem"  id="gadget-directory-link" href="#" class="   user-item administration-link "      title="Browse gadgets provided by Confluence" >
+        Available Gadgets
+</a>
+</li>
+                                            <li role="presentation">
+    
+            
+<a role="menuitem"  id="confluence-about-link" href="/aboutconfluencepage.action" class="    "      title="Get more information about Confluence" >
+        About Confluence
+</a>
+</li>
+                                    </ul>
+            </div>
+            </nav>
+    
+    </li>
+        <li>
+                
+    
+    </li>
+        <li>
+            
+    </li>
+        <li>
+                                            <li>
+        
+            
+<a role="menuitem"  id="login-link" href="/login.action?os_destination=%2Fdisplay%2FCEMS%2FEFAS%252BHydrological%252BPost-processing" class="   user-item login-link "      title="" >
+        Log in
+</a>
+</li>
+                        
+    </li>
+    </ul>
+</div></div><!-- .aui-header-inner--><aui-header-end></aui-header-end></nav><!-- .aui-header -->
+    <br class="clear">
+</header>
+    
+
+    
+    	<div class="ia-splitter">
+    		<div class="ia-splitter-left">
+    			<div class="ia-fixed-sidebar" role="complementary" aria-label=sidebar>
+                                            
+                            <div class="acs-side-bar ia-scrollable-section"><div class="acs-side-bar-space-info tipsy-enabled" data-configure-tooltip="Edit space details"><div class="avatar"><div class="space-logo" data-key="CEMS" data-name="Copernicus Emergency Management Service - CEMS" data-entity-type="confluence.space"><div class="avatar-img-container"><div class="avatar-img-wrapper"><a href="/display/CEMS/Copernicus+Emergency+Management+Service+-+CEMS+Home" title="Copernicus Emergency Management Service - CEMS"><img class="avatar-img" src="/download/attachments/235634505/CEMS?version=1&amp;modificationDate=1669723080550&amp;api=v2" alt="Copernicus Emergency Management Service - CEMS"></a></div></div></div></div><div class="space-information-container"><div class="name"><a href="/display/CEMS/Copernicus+Emergency+Management+Service+-+CEMS+Home" title="Copernicus Emergency Management Service - CEMS">Copernicus Emergency Management Service - CEMS</a></div><div class="flyout-handle icon aui-icon aui-icon-small aui-iconfont-edit"></div></div></div><div class="acs-side-bar-content"><div class="acs-nav-wrapper"><div class="acs-nav" data-has-create-permission="false" data-quick-links-state="null" data-page-tree-state="show" data-nav-type="page-tree"><div class="acs-nav-sections"><div class="main-links-section "><ul class="acs-nav-list"><li class="acs-nav-item wiki current-item" aria-current="true" data-collector-key="spacebar-pages"><a class="acs-nav-item-link tipsy-enabled" href="/collector/pages.action?key=CEMS" data-collapsed-tooltip="Pages"><span class="icon"></span><span class="acs-nav-item-label">Pages</span></a></li></ul></div><div class="quick-links-wrapper"></div></div></div></div><div class="ia-secondary-container tipsy-enabled" data-tree-type="page-tree"><div class="ia-secondary-header"><h2 class="ia-secondary-header-title page-tree"><span class="icon"></span><span class="label">Page tree</span></h2></div><div class="ia-secondary-content"><div class="plugin_pagetree conf-macro output-inline" data-hasbody="false" data-macro-name="pagetree">
+
+        
+        
+    <ul role="list" class="plugin_pagetree_children_list plugin_pagetree_children_list_noleftspace">
+        <div class="plugin_pagetree_children">
+        </div>
+    </ul>
+
+    <fieldset class="hidden">
+        <input type="hidden" name="treeId" value=""/>
+        <input type="hidden" name="treeRequestId" value="/plugins/pagetree/naturalchildren.action?decorator=none&amp;excerpt=false&amp;sort=position&amp;reverse=false&amp;disableLinks=false&amp;expandCurrent=true&amp;placement=sidebar"/>
+        <input type="hidden" name="treePageId" value="265028099"/>
+
+        <input type="hidden" name="noRoot" value="false"/>
+        <input type="hidden" name="rootPageId" value="235634506"/>
+
+        <input type="hidden" name="rootPage" value=""/>
+        <input type="hidden" name="startDepth" value="0"/>
+        <input type="hidden" name="spaceKey" value="CEMS"/>
+
+        <input type="hidden" name="i18n-pagetree.loading" value="Loading..."/>
+        <input type="hidden" name="i18n-pagetree.error.permission" value="Unable to load page tree. It seems that you do not have permission to view the root page."/>
+        <input type="hidden" name="i18n-pagetree.eeror.general" value="There was a problem retrieving the page tree. Please check the server log file for more information."/>
+        <input type="hidden" name="loginUrl" value="/login.action?os_destination=%2Fpages%2Fviewpage.action%3FspaceKey%3DCEMS%26title%3DEFAS%2BHydrological%2BPost-processing&amp;permissionViolation=true"/>
+        <input type="hidden" name="mobile" value="false"/>
+        <input type="hidden" name="placement" value="sidebar"/>
+
+                <fieldset class="hidden">
+                                                <input type="hidden" name="ancestorId" value="265028096"/>
+                                    <input type="hidden" name="ancestorId" value="265028039"/>
+                                    <input type="hidden" name="ancestorId" value="265028037"/>
+                                    <input type="hidden" name="ancestorId" value="239344446"/>
+                                    <input type="hidden" name="ancestorId" value="235634506"/>
+                                    </fieldset>
+    </fieldset>
+</div></div></div></div><div class="hidden"><a href="/collector/pages.action?key=CEMS" id="space-pages-link"></a><script type="text/x-template" title="logo-config-content"><h2>Space Details</h2><div class="personal-space-logo-hint">Your profile picture is used as the logo for your personal space. <a href="/users/profile/editmyprofilepicture.action" target="_blank">Change your profile picture</a>.</div></script></div></div><div class="space-tools-section"><div id="space-tools-menu-additional-items" class="hidden"><div data-label="Browse pages" data-class="" data-href="/pages/reorderpages.action?key=CEMS">Browse pages</div></div><button id="space-tools-menu-trigger"  class=" aui-dropdown2-trigger aui-button aui-button-subtle tipsy-enabled aui-dropdown2-trigger-arrowless " aria-controls="space-tools-menu" aria-haspopup="true" role="button" data-aui-trigger><span class="aui-icon aui-icon-small aui-iconfont-configure">Configure</span><span class="aui-button-label">Space tools</span><span class="aui-icon "></span></button><div id="space-tools-menu" class="aui-dropdown2 aui-style-default space-tools-dropdown" role="menu" hidden data-aui-alignment="top left"></div><a href="#" role="button" class="expand-collapse-trigger aui-icon aui-icon-small aui-iconfont-chevron-double-left" aria-expanded="true"></a></div>
+                    
+                        			</div>
+    		</div>
+        <!-- \#header -->
+
+            
+    
+        <main role="main" id="main" class=" aui-page-panel">
+                        <div id="main-header">
+                        
+    <div id="navigation" class="content-navigation view" role="region" aria-label="Page tools">
+                    <ul class="ajs-menu-bar">
+                                            
+        <li class="normal ajs-menu-item">
+        <a id="action-menu-link" class="action aui-dropdown2-trigger-arrowless aui-button aui-button-subtle ajs-menu-title aui-dropdown2-trigger" href="#" aria-haspopup="true" aria-label="More options" aria-owns="action-menu" data-container="#navigation">
+            <span>
+                                    <span class="aui-icon aui-icon-small aui-iconfont-more" aria-label="More options"></span>
+                                
+            </span>
+        </a>         <div id="action-menu" class="aui-dropdown2 aui-style-default"  role="menu" aria-labelledby="action-menu-link" >
+                            <div class="aui-dropdown2-section">
+                    <ul  id="action-menu-primary"                          class="section-primary first"                         role="presentation" >
+                                                    <li
+                    role="presentation"
+            >
+
+    
+        
+    
+                                                                        
+    
+    
+            <a  id="view-attachments-link"                href="/pages/viewpageattachments.action?pageId=265028099"
+                rel="nofollow"
+                class="action-view-attachments"
+                 accessKey="t"                 title="View Attachments"                                                 role="menuitem"                >
+
+                        <span>
+                                A<u>t</u>tachments (19)
+            </span>        </a>
+    </li>
+                                                <li
+                    role="presentation"
+            >
+
+    
+        
+    
+                                                                        
+    
+    
+            <a  id="action-view-history-link"                href="/pages/viewpreviousversions.action?pageId=265028099"
+                rel="nofollow"
+                class="action-view-history"
+                                 title=""                                                 role="menuitem"                >
+
+                        <span>
+                                Page History
+            </span>        </a>
+    </li>
+                                        </ul>
+                </div>
+                            <div class="aui-dropdown2-section">
+                    <ul  id="action-menu-secondary"                          class="section-secondary"                         role="presentation" >
+                                                    <li
+                    role="presentation"
+            >
+
+    
+            
+    
+                                                                        
+    
+    
+            <a  id="view-resolved-comments"                href="#"
+                rel="nofollow"
+                class=""
+                                 title=""                                                 role="menuitem"                >
+
+                        <span>
+                                Resolved comments
+            </span>        </a>
+    </li>
+                                                <li
+                    role="presentation"
+            >
+
+    
+        
+    
+                                                                        
+    
+    
+            <a  id="view-page-info-link"                href="/pages/viewinfo.action?pageId=265028099"
+                rel="nofollow"
+                class="action-view-info"
+                                 title=""                                                 role="menuitem"                >
+
+                        <span>
+                                Page Information
+            </span>        </a>
+    </li>
+                                                <li
+                    role="presentation"
+            >
+
+    
+        
+    
+                                                                        
+    
+    
+            <a  id="view-in-hierarchy-link"                href="/pages/reorderpages.action?key=CEMS&amp;openId=265028099#selectedPageInHierarchy"
+                rel="nofollow"
+                class=""
+                                 title=""                                                 role="menuitem"                >
+
+                        <span>
+                                View in Hierarchy
+            </span>        </a>
+    </li>
+                                                <li
+                    role="presentation"
+            >
+
+    
+        
+    
+                                                                        
+    
+    
+            <a  id="action-view-source-link"                href="/plugins/viewsource/viewpagesrc.action?pageId=265028099"
+                rel="nofollow"
+                class="action-view-source popup-link"
+                                 title=""                                                 role="menuitem"                >
+
+                        <span>
+                                View Source
+            </span>        </a>
+    </li>
+                                                <li
+                    role="presentation"
+            >
+
+    
+        
+    
+                                                                        
+    
+    
+            <a  id="action-export-pdf-link"                href="/spaces/flyingpdf/pdfpageexport.action?pageId=265028099"
+                rel="nofollow"
+                class=""
+                                 title=""                                                 role="menuitem"                >
+
+                        <span>
+                                Export to PDF
+            </span>        </a>
+    </li>
+                                                <li
+                    role="presentation"
+            >
+
+    
+        
+    
+                                                                        
+    
+    
+            <a  id="action-export-word-link"                href="/exportword?pageId=265028099"
+                rel="nofollow"
+                class="action-export-word"
+                                 title=""                                                 role="menuitem"                >
+
+                        <span>
+                                Export to Word
+            </span>        </a>
+    </li>
+                                        </ul>
+                </div>
+                            <div class="aui-dropdown2-section">
+                    <ul  id="action-menu-modify"                          class="section-modify"                         role="presentation" >
+                                                    <li
+                    role="presentation"
+            >
+
+    
+        
+    
+                                                                        
+    
+    
+            <a  id="displayed-status-inline-comments"                href="/pages/viewpage.action?pageId=265028099"
+                rel="nofollow"
+                class=""
+                                 title=""                                                 role="menuitem"                >
+
+                        <span>
+                                Hide Inline Comments
+            </span>        </a>
+    </li>
+                                        </ul>
+                </div>
+                    </div>
+    </li>
+            </ul>
+    </div>
+
+            
+            <div id="title-heading" class="pagetitle with-breadcrumbs">
+                
+                                    <div id="breadcrumb-section">
+                        
+    
+    
+    <nav aria-label="Breadcrumbs">
+        <ol id="breadcrumbs">
+                                                            
+                                
+            <li class="first" >
+                                
+                                    <span class=""><a href="/collector/pages.action?key=CEMS">Pages</a></span>
+                                                                                                                                                <li id="ellipsis" title="Show all breadcrumbs"><button class="elipsis-button" aria-label="Show all breadcrumbs"><strong>&#8230;</strong></button></li>
+                                                            
+                                
+            <li class="hidden-crumb" >
+                                
+                                    <span class=""><a href="/display/CEMS/Copernicus+Emergency+Management+Service+-+CEMS+Home">Copernicus Emergency Management Service - CEMS Home</a></span>
+                                                                                                                                        
+                                
+            <li class="hidden-crumb" >
+                                
+                                    <span class=""><a href="/display/CEMS/CEMS-Flood">CEMS-Flood</a></span>
+                                                                                                                                        
+                                
+            <li class="hidden-crumb" >
+                                
+                                    <span class=""><a href="/display/CEMS/European+Flood+Awareness+System">European Flood Awareness System</a></span>
+                                                                                                                                        
+                                
+            <li class="hidden-crumb" >
+                                
+                                    <span class=""><a href="/display/CEMS/EFAS+models+and+procedures">EFAS models and procedures</a></span>
+                                                                                                                    
+                                
+            <li>
+                                
+                                    <span class=""><a href="/display/CEMS/EFAS+medium-range+forecasting">EFAS medium-range forecasting</a></span>
+                                                                                                    </ol>
+    </nav>
+
+
+                    </div>
+                
+                
+                
+            <div id="page-metadata-banner"><ul class="banner"><li id="system-content-items" class="noprint"><a href="" title="Unrestricted" id="content-metadata-page-restrictions-hidden" class="hidden"></a><a href="/pages/viewpageattachments.action?pageId=265028099&amp;metadataLink=true" title="19 attachments" id="content-metadata-attachments" class="aui-icon aui-icon-small aui-iconfont-attachment"></a></li><li class="page-metadata-item noprinthas-button"  id="content-metadata-jira-wrapper"><a href="" title="" id="content-metadata-jira" class="aui-button aui-button-subtle content-metadata-jira tipsy-disabled hidden"><span>Jira links</span></a></li></ul></div>
+        
+
+                <h1 id="title-text" class="with-breadcrumbs">
+                                                <a href="/display/CEMS/EFAS+Hydrological+Post-processing">EFAS Hydrological Post-processing</a>
+                                    </h1>
+            </div>
+        </div><!-- \#main-header -->
+        
+        
+
+        <div id="sidebar-container">
+                                                </div><!-- \#sidebar-container -->
+
+        
+    
+
+        
+
+
+
+
+            
+    
+
+                                
+    
+
+    
+    
+        
+    
+    
+                    
+    
+
+    
+
+    
+            
+        
+
+    
+    
+
+    
+            
+        
+
+
+
+    
+<div id="content" class="page view">
+    
+
+
+<div id="action-messages">
+                        </div>
+
+
+
+            <script type="text/x-template" title="searchResultsGrid">
+    <table class="aui">
+        <thead>
+            <tr class="header">
+                <th class="search-result-title">Page Title</th>
+                <th class="search-result-space">Space</th>
+                <th class="search-result-date">Updated</th>
+            </tr>
+        </thead>
+    </table>
+</script>
+<script type="text/x-template" title="searchResultsGridCount">
+    <p class="search-result-count">{0}</p>
+</script>
+<script type="text/x-template" title="searchResultsGridRow">
+    <tr class="search-result">
+        <td class="search-result-title"><a href="{1}" class="content-type-{2}"><span>{0}</span></a></td>
+        <td class="search-result-space"><a class="space" href="/display/{4}/" title="{3}">{3}</a></td>
+        <td class="search-result-date"><span class="date" title="{6}">{5}</span></td>
+    </tr>
+</script>
+        
+    
+            
+
+        
+                            
+    
+
+                    
+
+        
+        <div class="page-metadata">
+    <ul>
+        <li class="page-metadata-modification-info">
+            
+        
+    
+    
+        
+    
+        
+            
+            Created by <span class='author'>     <a href="    /display/~moko
+"
+            aria-label="created by Karen O&amp;#39;Regan"                       class="url fn"
+                            >Karen O&#39;Regan</a></span>, last modified on <a class='last-modified' aria-label='modified on Aug 27, 2025, select to show changes' title='Show changes' href='/pages/diffpagesbyversion.action?pageId=265028099&amp;selectedPageVersions=13&amp;selectedPageVersions=14'>Aug 27, 2025</a>
+            </li>
+    </ul>
+</div>
+        
+                                            
+        <div id="main-content" class="wiki-content">
+                           
+        <div class="contentLayout2">
+<div class="columnLayout single" data-layout="single">
+<div class="cell normal" data-type="normal">
+<div class="innerCell">
+<p style="text-align: right;"><br/><span class="confluence-embedded-file-wrapper image-right-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image image-right" draggable="false" height="119" src="/download/attachments/265028037/EFAS%20%2B%20JRC_Aug2023.png?version=1&amp;modificationDate=1694105896686&amp;api=v2" data-image-src="/download/attachments/265028037/EFAS%20%2B%20JRC_Aug2023.png?version=1&amp;modificationDate=1694105896686&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="348804797" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="EFAS + JRC_Aug2023.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="265028037" data-linked-resource-container-version="20" alt=""></span></p></div>
+</div>
+</div>
+<div class="columnLayout single" data-layout="single">
+<div class="cell normal" data-type="normal">
+<div class="innerCell">
+<p>The aim of the EFAS post-processing methodology is to adjust the EFAS medium-range ensemble forecasts at specific locations, so they become better predictors of future observed river discharge value. The EFAS post-processing methodology is based on a combination of two post-processing techniques: the Model Conditional Processor (MCP; Todini, 2008) and the Ensemble Model Output Statistics (EMOS; Gneiting et al., 2005) method. The post-processed forecast is represented by a probability distribution that is dependent on observations, the simulation forced by meteorological observations, and forecasts. The output of this process is the 'EFAS Post-processed Hydrograph' (formerly this was called the 'Real-time Hydrograph') which is available in the pop-out windows of static reporting points in the <a href="/display/CEMS/EFAS+Reporting+Points">Reporting Point layer</a> where near real-time and historic river discharge observations are available. Since <a href="/display/CEMS/EFAS+v4.5">EFAS version 4.5</a>, the post-processing has been performed at 6-hourly time steps where possible.</p><p>In EFAS, the post-processing is composed of two parts; the calibration (offline), and the forecast update (online).</p></div>
+</div>
+</div>
+<div class="columnLayout single" data-layout="single">
+<div class="cell normal" data-type="normal">
+<div class="innerCell">
+<h3 id="EFASHydrologicalPostprocessing-Calibration(offline)"><strong>Calibration (offline)</strong></h3><p>The offline calibration of the post-processing is performed twice a year to include the most recent observations.</p><div class="panel conf-macro output-block" style="background-color: beige;border-bottom: 1px solid white;border-width: 0px;" data-hasbody="true" data-macro-name="panel"><div class="panelContent" style="background-color: beige;">
+<h4 id="EFASHydrologicalPostprocessing-Dataforofflinecalibration"><strong>Data for offline calibration</strong></h4><p>The offline calibration requires at least 2-years of river discharge observations (although longer timeseries are preferable) and the simulation forced by meteorological observations for the same time period. Where possible 6-hourly observations and simulations are used (as this allows the forecasts to be post-processed at a 6-hourly timestep in the forecast update part); daily observations are used otherwise and the simulation is aggregated to a daily timestep. For each station, the simulation comes from the most recent LISFLOOD historical run (available <a href="https://cds.climate.copernicus.eu/cdsapp#!/dataset/efas-historical?tab=overview" class="external-link" rel="nofollow">https://cds.climate.copernicus.eu/cdsapp#!/dataset/efas-historical?tab=overview</a>).</p><p>All observations are provided by EFAS data providers and more information on how to provide meteorological and hydrological data to EFAS is available on the <a href="https://www.efas.eu/en/share-your-data-efas" class="external-link" rel="nofollow">EFAS website.</a> New stations are added during the next scheduled offline calibration process.</p>
+</div></div><p>The offline procedure has two main objectives:</p></div>
+</div>
+</div>
+<div class="columnLayout two-equal" data-layout="two-equal">
+<div class="cell normal" data-type="normal">
+<div class="innerCell">
+<h3 id="EFASHydrologicalPostprocessing-1)Estimationofseparateriverdischargedistributionsfortheobservedandsimulatedriverdischargevalues."><strong>1) Estimation of separate river discharge distributions for the observed and simulated river discharge values.</strong></h3><p>This estimation is performed by fitting a Generalised Pareto distribution to the extreme river discharge values and applying a kernel density estimation procedure for the remainder of the distribution (see Figure 1). </p><p><span class="confluence-embedded-file-wrapper image-center-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image image-center" draggable="false" height="250" src="/download/attachments/265028099/kdegpd_fig_1545.png?version=1&amp;modificationDate=1663002649965&amp;api=v2" data-image-src="/download/attachments/265028099/kdegpd_fig_1545.png?version=1&amp;modificationDate=1663002649965&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="288354871" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="kdegpd_fig_1545.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="265028099" data-linked-resource-container-version="14" alt=""></span></p><p style="text-align: left;">Figure 1: An example of the estimated river discharge distribution for a station from the offline calibration. Orange shows the part estimated by the Generalised Pareto distribution. Purple shows the main part of the distribution. Small black lines show the individual river discharge values. Modified from Matthews et al., 2022.</p></div>
+</div>
+<div class="cell normal" data-type="normal">
+<div class="innerCell">
+<h3 id="EFASHydrologicalPostprocessing-2)Estimationofajointprobabilitydistributionofobservationsandsimulationsacrossmultipletimesteps."><strong>2) Estimation of a joint probability distribution of observations and simulations across multiple timesteps</strong>.</h3><p>The joint probability distribution describes the relationship between observed and simulated values at different times over a 55-day period. Figure 2 shows an example of a joint distribution between 2 variables (a simulated variable (model) and an observed variable (reality)). The joint-distribution defined in the offline calibration is between 440 variables for the 6-hourly stations and 110 variables for the daily stations. The joint distributions allows a first estimate to be made of future river discharge observations give the observations and simulation from the past 40 days. </p><p><span class="confluence-embedded-file-wrapper image-center-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image image-center" draggable="false" height="250" src="/download/attachments/265028099/image2020-9-3_9-42-11.png?version=1&amp;modificationDate=1646130941198&amp;api=v2" data-image-src="/download/attachments/265028099/image2020-9-3_9-42-11.png?version=1&amp;modificationDate=1646130941198&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="265028102" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="image2020-9-3_9-42-11.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="265028099" data-linked-resource-container-version="14" alt=""></span></p><p style="text-align: left;">Figure 2: Representation of the joint probability distribution of observations and simulations, from <em>Biondi, Daniela &amp; Todini, Ezio. (2018). Comparing Hydrological Postprocessors Including Ensemble Predictions Into Full Predictive Probability Distribution of Streamflow. Water Resources Research. 10.1029/2017WR022432. <a class="external-link" style="text-decoration: none;" href="https://doi.org/10.1029/2017WR022432" rel="nofollow">https://doi.org/10.1029/2017WR022432</a></em></p></div>
+</div>
+</div>
+<div class="columnLayout single" data-layout="single">
+<div class="cell normal" data-type="normal">
+<div class="innerCell">
+<p style="text-align: left;"><br/></p><p style="text-align: left;">The distributions defined in the offline calibration are used in the forecast update part of the post-processing method. The length of the observation record and the quality of the observations can impact the accuracy of the distributions. Since EFAS version 5.0 the calibration period as well as the maximum and minimum values observed during that period are provided in a table within the <a href="/display/CEMS/EFAS+Reporting+Points">EFAS Reporting Point pop-out window</a>.</p><h3 id="EFASHydrologicalPostprocessing-ForecastUpdate(online)"><strong>Forecast Update (online)</strong></h3><p>The online part of the post-processing method is performed for each station where the offline calibration was successful and near real-time river discharge data are available. Currently, over 1600 stations are post-processed in EFAS.</p><div class="panel conf-macro output-block" style="background-color: beige;border-bottom: 1px solid white;border-width: 0px;" data-hasbody="true" data-macro-name="panel"><div class="panelContent" style="background-color: beige;">
+<h4 id="EFASHydrologicalPostprocessing-Dataforforecastupdatestep"><strong>Data for forecast update step</strong></h4><p>The forecast update step requires the observations, simulation forced with observations, and EFAS ensemble forecasts (ECMWF-ENS, ECMWF-HRES, DWD-HRES, COSMO-LEPS) for the past 40 days (although some leniency is given for missing values). It also requires the current EFAS ensemble forecast (i.e., the forecast that is being post-processed). The distributions defined in the offline calibration are also required. Where possible 6-hourly observations are used and daily observations are used otherwise. However, the offline calibration and the real-time post-processing must use the same timestep.&nbsp;</p><p>Each day observations are extracted from the EFAS hydrological database (maintained by the CEMS Hydrological Data Collection Centre (HYDRO)) at approximately 07:00 UTC for the 00 EFAS cycle and at approximately 21:00 UTC for the 12 EFAS cycle. Therefore, any near real-time observations received after these times will only be included in the following EFAS post-processed forecasts.</p>
+</div></div><p>The forecast update step is further split into 3 steps:</p><ol><li>The joint probability distribution defined in the offline calibration is used to <strong>condition the river discharge distributions defined in the offline calibration on recent river discharge observations</strong> (see Fig. 3a). Using the recent river discharge values in this way restricts the forecast probability distribution to the values that are likely given the recent state of the river. This is the MCP portion of the method and it is used to <strong>correct errors and uncertainty due to the hydrological model.</strong></li><li>The current EFAS ensemble forecast is spread corrected (see Fig. 3b). This is done by calculating the <strong>average spread correction parameter needed to match the spread of the EFAS ensemble forecasts with the root mean square error of the ensemble mean</strong> for the past 40 days. This is the EMOS portion of the method and it is used to <strong>correct uncertainty due to meteorological forcings.</strong></li><li>Steps 1 and 2 results in two probabilistic distributions which are <strong>combined using a Kalman filter</strong> (see Fig.3) . The Kalman filter weights the two distributions from steps 1 and 2 depending on their uncertainty (or spread). This creates a probability distribution that is consistent with recent observations and influenced by the predicted meteorological forcings. </li><li>The EFAS Post-processed Hydrograph product is created (see below). </li></ol><p><span class="confluence-embedded-file-wrapper image-center-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image image-center" draggable="false" height="400" src="/download/attachments/265028099/pp_wiki%20%286%29.png?version=1&amp;modificationDate=1690984468451&amp;api=v2" data-image-src="/download/attachments/265028099/pp_wiki%20%286%29.png?version=1&amp;modificationDate=1690984468451&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="340784673" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="pp_wiki (6).png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="265028099" data-linked-resource-container-version="14" alt=""></span></p><p style="text-align: center;">Figure 3: The forecast update part of the post-processing method uses a) the MCP method and b) the EMOS method. The output from these two methods is combined using the Kalman Filter to produce the 'EFAS Post-processed Hydrograph'.</p></div>
+</div>
+</div>
+<div class="columnLayout single" data-layout="single">
+<div class="cell normal" data-type="normal">
+<div class="innerCell">
+<h3 id="EFASHydrologicalPostprocessing-EFASPost-processedHydrograph">EFAS Post-processed Hydrograph</h3><p>EFAS post-processed forecasts are available for stations with at least 2 years of river discharge data and that provide near real-time river discharge observations to the CEMS Hydrological Data Collection Centre (HYDRO). The post-processed forecast is shown by the 'EFAS Post-processed Hydrograph' product shown in the pop-up window of the '<a href="https://confluence.ecmwf.int/display/COPSRV/EFAS+Reporting+Points" rel="nofollow">Reporting Points</a>' layer. Stations for which the EFAS Post-processed Hydrograph is available are represented by light blue points in the Reporting Points layer.</p><p>The main panel shows the probability distribution (blue shading) for each timestep of the forecast and the recent observations (black dots). Darker blues show values closer to the forecast median. In addition to the hydrograph, the probability of exceedance of up to 6 thresholds are shown as boxplots. <span>The two panels on the right of the main panel show the probability of exceeding the mean annual maximum flow (MHQ; top) and the mean flow (MQ; bottom) thresholds, respectively. These thresholds are calculated from observed river discharge values from the calibration period. The four lower panels show the probability of exceeding up to four thresholds provided to HYDRO by the EFAS hydrological data providers. </span></p><div class="panel conf-macro output-block" style="background-color: AliceBlue;border-width: 1px;" data-hasbody="true" data-macro-name="panel"><div class="panelContent" style="background-color: AliceBlue;">
+<h4 id="EFASHydrologicalPostprocessing-Thresholds"><strong>Thresholds</strong></h4><p>Since EFAS version 5, thresholds from data providers are included in the EFAS Post-processed Hydrograph following the suggestion from EFAS partners during a <a href="https://www.efas.eu/en/news/shaping-future-efas-post-processing" class="external-link" rel="nofollow">workshop at the 17th EFAS Annual Meeting</a>. Up to four river discharge thresholds can be provided and are named in increasing order as TL1(D) to TL4(D). To provide thresholds for a station please contact HYDRO. More details on how to provide hydrological data (including thresholds) to EFAS is available on the <a href="https://www.efas.eu/en/share-your-data-efas" class="external-link" rel="nofollow">EFAS-IS.</a>&nbsp;</p><p>As thresholds are not provided for all stations the MQ and MHQ thresholds are still calculated and shown in the EFAS Post-processed Hydrograph. <span>However, all thresholds are provided in a table shown in the pop-up window of the '</span><a href="https://confluence.ecmwf.int/display/COPSRV/EFAS+Reporting+Points" rel="nofollow">Reporting Points</a><span>' layer to provide greater context for the MQ and MHQ which may differ from those calculated locally due to different calibration periods. All thresholds are updated during the offline calibration process.&nbsp;</span></p>
+</div></div><p><br/></p><p>Two examples are shown below, for stations Wittenberg / Lutherstadt, Elbe in Germany (ID 5) at 6-hourly timesteps, and Beclean, Somesul Mare in Romania (ID 777) at daily timesteps.  </p><p><br/></p><p><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image" draggable="false" width="550" src="/download/attachments/265028099/ppfc_2024021200_5.png?version=1&amp;modificationDate=1710437872319&amp;api=v2" data-image-src="/download/attachments/265028099/ppfc_2024021200_5.png?version=1&amp;modificationDate=1710437872319&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="400498695" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="ppfc_2024021200_5.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="265028099" data-linked-resource-container-version="14" alt=""></span><span class="confluence-embedded-file-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image" draggable="false" width="550" src="/download/attachments/265028099/ppfc_2024021200_777.png?version=1&amp;modificationDate=1710437873302&amp;api=v2" data-image-src="/download/attachments/265028099/ppfc_2024021200_777.png?version=1&amp;modificationDate=1710437873302&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="400498696" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="ppfc_2024021200_777.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="265028099" data-linked-resource-container-version="14" alt=""></span></p><p><span>Figure 4 - Real-time hydrographs for stations Wittenberg / Lutherstadt (left), and Beclean (right).</span></p><p><br/></p><div class="panel conf-macro output-block" style="background-color: honeydew;border-width: 1px;" data-hasbody="true" data-macro-name="panel"><div class="panelContent" style="background-color: honeydew;">
+<p><strong>Post-processing Notice:</strong> Since EFAS v5.4 a notice is shown above the EFAS Post-processed Hydrograph if the ensemble forecast mean exceeds either the 5th percentile or the maximum of the simulated values in the post-processing calibration period for the station. The post-processed forecasts tend to be less accurate for extreme events with a tendency to underestimate the magnitude of peaks, particularly in quickly responding catchments.&nbsp;</p><p><br/><a class="CID0acdb076-0a68-4932-a655-6cd3a9d055f9" rel="nofollow">&nbsp;</a><span class="confluence-embedded-file-wrapper image-center-wrapper"><img class="confluence-embedded-image image-center" draggable="false" src="/download/attachments/265028099/HPP_banner.png?version=1&amp;modificationDate=1739979477622&amp;api=v2" data-image-src="/download/attachments/265028099/HPP_banner.png?version=1&amp;modificationDate=1739979477622&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="505094505" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="HPP_banner.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="265028099" data-linked-resource-container-version="14" alt=""/></span></p>
+</div></div></div>
+</div>
+</div>
+<div class="columnLayout single" data-layout="single">
+<div class="cell normal" data-type="normal">
+<div class="innerCell">
+<h3 id="EFASHydrologicalPostprocessing-KnownIssues">Known Issues</h3><p>The EFAS post-processing method is highly dependent on both the past and near real-time observed and simulated river discharge values. Issues can arise for a forecast cycle if either the observed or simulated river discharge values are much higher than those previously recorded or if an insufficient number of near real-time observations are available at the time the forecast is created.</p><p>If the ensemble forecast predicts river discharge values higher than those recorded in the EFAS historical river discharge simulation, the EFAS Post-processed Hydrograph will show as:</p><p><span class="confluence-embedded-file-wrapper image-center-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image image-center" draggable="false" height="400" src="/download/attachments/265028099/ppfc_fcst_out_of_range.png?version=1&amp;modificationDate=1690984498504&amp;api=v2" data-image-src="/download/attachments/265028099/ppfc_fcst_out_of_range.png?version=1&amp;modificationDate=1690984498504&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="340784676" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="ppfc_fcst_out_of_range.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="265028099" data-linked-resource-container-version="14" alt=""></span></p><p>If the post-processed forecast predicts river discharge values higher than those recorded in the observed record made available to EFAS, the EFAS Post-processed Hydrograph will show as:</p><p style="text-align: center;"><span class="confluence-embedded-file-wrapper image-center-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image image-center" draggable="false" height="400" src="/download/attachments/265028099/ppfc_obs_out_of_range.png?version=1&amp;modificationDate=1690984499046&amp;api=v2" data-image-src="/download/attachments/265028099/ppfc_obs_out_of_range.png?version=1&amp;modificationDate=1690984499046&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="340784677" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="ppfc_obs_out_of_range.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="265028099" data-linked-resource-container-version="14" alt=""></span></p><p>If an insufficient number of near real-time river discharge observations are made available to EFAS, the EFAS Post-processed Hydrograph will show as:</p><p><br/></p><p><span class="confluence-embedded-file-wrapper image-center-wrapper confluence-embedded-manual-size"><img class="confluence-embedded-image image-center" draggable="false" height="400" src="/download/attachments/265028099/ppfc_lack_of_nrt.png?version=1&amp;modificationDate=1690984499106&amp;api=v2" data-image-src="/download/attachments/265028099/ppfc_lack_of_nrt.png?version=1&amp;modificationDate=1690984499106&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="340784678" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="ppfc_lack_of_nrt.png" data-base-url="https://confluence.ecmwf.int" data-linked-resource-content-type="image/png" data-linked-resource-container-id="265028099" data-linked-resource-container-version="14" alt=""></span></p><p>Additionally, erroneous river discharge observation in the offline calibration can cause severe errors in the EFAS post-processed forecasts. We aim to remove all erroneous observations but it is possible that some are missed. Whilst we are continuously trying to improve our quality control procedures, users are encouraged to <a href="https://www.efas.eu/en/form/feedback" class="external-link" rel="nofollow">provide feedback</a> should they identify a station that shows large errors and we will investigate the issue.</p></div>
+</div>
+</div>
+<div class="columnLayout single" data-layout="single">
+<div class="cell normal" data-type="normal">
+<div class="innerCell">
+<h3 id="EFASHydrologicalPostprocessing-References">References</h3><p><span style="color: rgb(34,34,34);"><em>Biondi, Daniela &amp; Todini, Ezio. (2018). Comparing Hydrological Postprocessors Including Ensemble Predictions Into Full Predictive Probability Distribution of Streamflow. Water Resources Research. 10.1029/2017WR022432. <a class="external-link" style="text-decoration: none;" href="https://doi.org/10.1029/2017WR022432" rel="nofollow">https://doi.org/10.1029/2017WR022432</a></em></span></p><p><span style="color: rgb(34,34,34);">Gneiting, T., Raftery, A. E., Westveld, A. H., &amp; Goldman, T. (2005). Calibrated probabilistic forecasting using ensemble model output statistics and minimum CRPS estimation.<span> </span><em style="text-align: left;">Monthly Weather Review</em>,<span> </span><em style="text-align: left;">133</em>(5), 1098-1118.</span></p><p><span style="color: rgb(34,34,34);">Matthews, G., Barnard, C., Cloke, H., Dance, S. L., Jurlina, T., Mazzetti, C., &amp; Prudhomme, C. (2022). Evaluating the impact of post-processing medium-range ensemble streamflow forecasts from the European Flood Awareness System.<span> </span></span><em style="text-align: left;">Hydrology and Earth System Sciences</em><span style="color: rgb(34,34,34);">,<span> </span></span><em style="text-align: left;">26</em><span style="color: rgb(34,34,34);">(11), 2939-2968.</span></p><p><span style="color: rgb(34,34,34);">Todini, E. (2008). A model conditional processor to assess predictive uncertainty in flood forecasting.<span> </span><em style="text-align: left;">International Journal of River Basin Management</em>,<span> </span><em style="text-align: left;">6</em>(2), 123-137.</span></p></div>
+</div>
+</div>
+</div>
+
+                
+        
+    
+        </div>
+
+                        
+    
+
+
+
+<div id="labels-section" class="pageSection group">
+    <div class="labels-section-content content-column" entityid="265028099" entitytype="page">
+	<div class="labels-content">
+		
+    <ul class="label-list label-list-right ">
+                    
+        <li class="aui-label " data-label-id="368149265"><a class="aui-label-split-main" href="/label/CEMS/owned-single-by-moko" rel="tag">owned-single-by-moko</a></li>
+            </ul>
+
+    </div>
+</div>
+</div>
+        
+		
+            
+
+
+
+
+            
+        
+
+
+
+
+
+
+
+
+                        
+    
+<div id="comments-section" class="pageSection group">
+        
+    
+
+
+
+</div>
+        
+
+
+                
+    
+            
+</div>
+
+    
+
+    
+
+
+
+
+    
+    
+
+    
+    
+    
+
+
+    
+<div id="space-tools-web-items" class="hidden">
+                <div data-label="Overview" data-href="/spaces/viewspacesummary.action?key=CEMS">Overview</div>
+            <div data-label="Community Forums" data-href="/plugins/forums/config/space/spaceForumList.action?key=CEMS">Community Forums</div>
+            <div data-label="Content Tools" data-href="/pages/reorderpages.action?key=CEMS">Content Tools</div>
+    </div>
+        
+
+
+
+            </main><!-- \#main -->
+            
+    
+    
+        
+            
+            
+
+<div id="footer" role="contentinfo">
+    <section class="footer-body">
+
+                                                    
+        
+
+        <ul id="poweredby">
+            <li class="noprint">Powered by <a href="https://www.atlassian.com/software/confluence" class="hover-footer-link" rel="nofollow">Atlassian Confluence</a> <span id='footer-build-information'>8.5.27</span> <span id='footer-cluster-node'>(confluence-1: 546752f1)</span></li>
+            <li class="print-only">Printed by Atlassian Confluence 8.5.27</li>
+            <li class="noprint"><a href="https://support.atlassian.com/confluence-server/" class="hover-footer-link" rel="nofollow">Report a bug</a></li>
+            <li class="noprint"><a href="https://www.atlassian.com/company" class="hover-footer-link" rel="nofollow">Atlassian News</a></li>
+        </ul>
+
+        
+
+        <div id="footer-logo"><a href="https://www.atlassian.com/" rel="nofollow">Atlassian</a></div>
+
+                    
+        
+    </section>
+</div>
+
+    
+</div>
+
+</div><!-- \#full-height-container -->
+</div><!-- \#page -->
+
+    <span style="display:none;" id="confluence-server-performance">{"serverDuration": 325, "requestCorrelationId": "0b5ced5f2def2ccf"}</span>
+</body>
+</html>
+    
